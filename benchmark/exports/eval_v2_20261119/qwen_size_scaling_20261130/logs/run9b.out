@@ -1,0 +1,263 @@
+server up Mon Nov 30 08:27:56 UTC 2026
+[1/260] MF0005: ```json [     {"point_2d": [856, 580], "label": "village lies about two miles no
+[2/260] MF0006: ```json [ 	{"type": "box", "bbox": [706, 555, 800, 610]} ] ```
+[3/260] MF0008: {"type": "box", "bbox": [585, 615, 650, 680]}
+[4/260] MF0009: {"type": "box", "bbox": [296, 555, 452, 625]}
+[5/260] MF0011: {"type": "box", "bbox": [450, 550, 650, 650]}
+[6/260] MF0012: {"type": "box", "bbox": [450, 550, 650, 650]}
+[7/260] MF0013: ```json [     {"point_2d": [415, 650], "label": "post in advance of the town"} ]
+[8/260] MF0015: ```json [ 	{"point_2d": [255, 185], "label": "island of Santa Clara"} ] ```
+[9/260] MF0016: ```json [     {"image_id": "Picture 2.jpg", "bbox_2d": [736, 586, 856, 650]} ] `
+[10/260] MF0017: {"type": "line", "points": [[450, 590], [550, 450]]}
+[11/260] MF0018: {"type": "line", "points": [[852, 455], [905, 650]]}
+[12/260] MF0019: {"type": "line", "points": [[650, 450], [750, 650]]}
+[13/260] MF0021: {"type": "box", "bbox": [455, 355, 515, 415]}
+[14/260] MF0022: {"type": "box", "bbox": [655, 455, 750, 550]}
+[15/260] MF0023: {"type": "box", "bbox": [655, 455, 750, 550]}
+[16/260] MF0025: ```json [     {"point_2d": [550, 550], "label": "point_1"} ] ```
+[17/260] MF0026: {"type": "line", "points": [[366, 555], [452, 600], [500, 650], [550, 700], [600
+[18/260] MF0028: {"type": "line", "points": [[250, 650], [650, 650]]}
+[19/260] MF0029: {"type": "line", "points": [[315, 250], [315, 350]]}
+[20/260] MF0030: {"type": "line", "points": [[315, 250], [315, 450]]}
+[21/260] MF0032: ```json [     {"image_id": "Picture 1", "bbox_2d": [450, 250, 650, 450]} ] ```
+[22/260] MF0033: ```json {"type": "box", "bbox": [150, 350, 250, 450]} ```
+[23/260] MF0034: ```json [     {"image_id": "Picture 1.png", "bbox_2d": [450, 650, 550, 750]} ] `
+[24/260] MF0035: ```json {"type": "box", "bbox": [450, 450, 650, 650]} ```
+[25/260] MF0037: ```json [     {"image_id": "Picture 1", "bbox_2d": [650, 65, 850, 180]} ] ```
+[26/260] MF0039: {"type": "box", "bbox": [450, 480, 550, 550]}
+[27/260] MF0040: ```json [     {"image_id": "Picture 1.jpg", "bbox_2d": [150, 550, 350, 650]} ] `
+[28/260] MF0041: ```json {   "type": "box",   "bbox": [     250,     400,     500,     550   ] } 
+[29/260] MF0042: ```json [     {"point_2d": [400, 450], "label": "Vierzehnheiligen"} ] ```
+[30/260] MF0046: ```json {   "type": "point",   "point": [     365,     445   ] } ```
+[31/260] MF0047: ```json {   "type": "box",   "bbox": [450, 350, 650, 550] } ```
+[32/260] MF0048: ```json {   "type": "box",   "bbox": [250, 350, 450, 550] } ```
+[33/260] MF0049: {"type": "box", "bbox": [352, 515, 500, 580]}
+[34/260] MF0050: {"type": "line", "points": [[550, 550], [650, 650]]}
+[35/260] MF0052: {"type": "line", "points": [[250, 600], [450, 550]]}
+[36/260] MF0053: {"type": "box", "bbox": [650, 450, 850, 550]}
+[37/260] MF0054: {"type": "line", "points": [[350, 100], [250, 300]]}
+[38/260] MF0056: {"type": "line", "points": [[250, 750], [450, 750]]}
+[39/260] MF0059: {"type": "line", "points": [[408, 456], [625, 365]]}
+[40/260] MF0063: {"type": "line", "points": [[325, 650], [350, 750], [375, 850], [400, 950]]}
+[41/260] MF0064: ```json {   "type": "box",   "bbox": [     350,     450,     500,     550   ] } 
+[42/260] MF0067: ```json [ 	{"type": "box", "bbox": [250, 450, 450, 650]} ] ```
+[43/260] MF0069: {"type": "line", "points": [[158, 215], [452, 283]]}
+[44/260] MF0070: ```json {   "type": "line",   "points": [     [462, 650],     [500, 700],     [5
+[45/260] MF0072: {"type": "box", "bbox": [485, 250, 565, 315]}
+[46/260] MF0074: {"type": "box", "bbox": [286, 755, 365, 815]}
+[47/260] MF0075: {"type": "box", "bbox": [850, 350, 950, 450]}
+[48/260] MF0077: ```json {   "type": "box",   "bbox": [     355,     450,     550,     550   ] } 
+[49/260] MF0078: ```json {   "points": [     {"x_2d": 682, "y_2d": 400},     {"x_2d": 682, "y_2d"
+[50/260] MF0080: ```json {   "type": "box",   "bbox": [     650,     550,     950,     650   ] } 
+[51/260] MF0081: ```json [     {"point_2d": [850, 450], "label": "point_1"} ] ```
+[52/260] MF0082: ```json [     {"point_2d": [850, 380], "label": "point_1"} ] ```
+[53/260] MF0083: {"type": "box", "bbox": [555, 15, 750, 50]}
+[54/260] MF0101: {"type": "box", "bbox": [565, 285, 695, 385]}
+[55/260] MF0103: {"type": "point", "points": [[666, 865]]}
+[56/260] MF0104: {"type": "box", "bbox": [555, 285, 685, 350]}
+[57/260] MF0114: {"type": "line", "points": [[450, 800], [650, 650]]}
+[58/260] MF0117: ```json [ 	{"type": "box", "bbox": [655, 350, 750, 450]} ] ```
+[59/260] MF0118: ```json [ 	{"point_2d": [350, 160], "label": "Where was the brigade of Perponche
+[60/260] MF0120: ```json {   "type": "box",   "bbox": [     250,     450,     450,     550   ] } 
+[61/260] MF0121: {"type": "box", "bbox": [350, 400, 450, 500]}
+[62/260] MF0126: {"type": "box", "bbox": [552, 155, 685, 215]}
+[63/260] MF0127: {"type": "box", "bbox": [585, 655, 685, 715]}
+[64/260] MF0131: {"type": "line", "points": [[650, 550], [550, 650]]}
+[65/260] MF0135: {"type": "box", "bbox": [250, 650, 450, 850]}
+[66/260] MF0136: {"type": "box", "bbox": [200, 750, 350, 850]}
+[67/260] MF0138: {"type": "line", "points": [[485, 545], [550, 580]]}
+[68/260] NC-EPI-001: ```json [     {"image_id": "Picture 1.jpg", "bbox_2d": [442, 308, 542, 405]} ] `
+[69/260] NC-EPI-002: ```json {"type": "box", "bbox": [500, 450, 600, 550]} ```
+[70/260] NC-EPI-004: ```json [     {"image_id": "Picture 1", "bbox_2d": [645, 696, 765, 780]} ] ```
+[71/260] NC-EPI-005: ```json [     {"image_id": "Picture 1", "bbox_2d": [545, 445, 600, 475]} ] ```
+[72/260] NC-EPI-006: ```json [     {"image_id": "Picture 1", "bbox_2d": [356, 386, 436, 456], "label"
+[73/260] NC-EPI-007: ```json [     {"image_id": "Picture 1", "bbox_2d": [302, 385, 350, 450]} ] ```
+[74/260] NC-EPI-009: ```json [     {"image_id": "Picture 1", "bbox_2d": [546, 455, 596, 516], "label"
+[75/260] NC-EPI-010: {"type": "line", "points": [[682, 455], [755, 385]]}
+[76/260] NC-EPI-011: {"type": "line", "points": [[542, 275], [542, 340]]}
+[77/260] NC-EPI-012: {"type": "box", "bbox": [285, 254, 356, 281]}
+[78/260] NC-EPI-013: {"type": "box", "bbox": [485, 445, 615, 525]}
+[79/260] NC-EPI-016: ```json [     {"image_id": "Picture 1", "bbox_2d": [506, 80, 586, 290], "label":
+[80/260] NC-SF-005: ```json [     {"image_id": "Picture 10.jpg", "bbox_2d": [250, 100, 450, 250]} ] 
+[81/260] NC-SF-006: {"type": "box", "bbox": [486, 465, 580, 535]}
+[82/260] NC-SF-007: {"type": "box", "bbox": [486, 465, 582, 515]}
+[83/260] NC-SF-008: {"type": "box", "bbox": [600, 180, 780, 280]}
+[84/260] NC-SF-009: {"type": "box", "bbox": [855, 300, 940, 400]}
+[85/260] NC-SF-010: ```json [     {"image_id": "Picture 10.jpg", "bbox_2d": [556, 355, 600, 550]} ] 
+[86/260] NC-SF-011: ```json [     {"image_id": "Picture 1", "bbox_2d": [10, 10, 989, 989], "bbox_2d"
+[87/260] NC-SF-012: ```json [     {"image_id": "Picture 1", "bbox_2d": [45, 100, 100, 200]} ] ```
+[88/260] NC-WW1-001: {"type": "box", "bbox": [600, 450, 750, 550]}
+[89/260] NC-WW1-005: ```json {     "points": [         [             150,             250         ], 
+[90/260] NC-WW1-007: {"type": "box", "bbox": [555, 716, 712, 812]}
+[91/260] NC-WW1-010: ```json {"type": "box", "bbox": [255, 550, 450, 750]} ```
+[92/260] NC-WW1-011: ```json [     {"image_id": "Picture 4 (map).jpg", "bbox_2d": [10, 10, 1000, 1000
+[93/260] NC-WW1-014: {"type": "box", "bbox": [552, 685, 715, 812]}
+[94/260] NC-WW1-017: ```json [     {"image_id": "Picture 1 (Map of Meuse River Crossing, Nov 9-11, 19
+[95/260] NC-WW1-020: ```json {"type": "box", "bbox": [709, 550, 950, 750]} ```
+[96/260] NC-WW1-021: {"type": "box", "bbox": [819, 415, 999, 520]}
+[97/260] NC-WW1-024: {"type": "box", "bbox": [352, 352, 488, 488]}
+[98/260] NC-WW1-025: {"type": "line", "points": [[200, 350], [350, 350]]}
+[99/260] NC-WW1-027: {"type": "box", "bbox": [555, 350, 750, 450]}
+[100/260] NC-WW1-028: {"type": "box", "bbox": [750, 550, 950, 750]}
+[101/260] NC-WW1-031: {"type": "box", "bbox": [452, 355, 750, 450]}
+[102/260] NC-WW1-032: ```json {"type": "box", "bbox": [255, 650, 450, 750]} ```
+[103/260] NC-WW1-034: ```json {"type": "box", "bbox": [550, 350, 650, 450]} ```
+[104/260] NC-WW1-036: {   "type": "box",   "bbox": [     450,     450,     650,     650   ] }
+[105/260] NC-WW1-040: {"type": "box", "bbox": [10, 100, 250, 250]}
+[106/260] NC-WW1-041: {"type": "box", "bbox": [352, 335, 512, 455]}
+[107/260] NC-WW1-042: {"type": "line", "points": [[400, 350], [650, 550]]}
+[108/260] NC-WW1-043: {"type": "box", "bbox": [155, 155, 250, 250]}
+[109/260] NC-WW1-046: {"type": "box", "bbox": [315, 450, 450, 550]}
+[110/260] NC-WW1-048: {"type": "box", "bbox": [452, 655, 655, 785]}
+[111/260] NC-WW1-049: {"type": "box", "bbox": [415, 425, 515, 525]}
+[112/260] NC-WW1-052: {"type": "box", "bbox": [250, 515, 350, 580]}
+[113/260] NC-WW1-054: ```json [     {"image_id": "Picture 4.jpg", "bbox_2d": [650, 450, 850, 550]} ] `
+[114/260] NC-WW1-059: {"type": "box", "bbox": [350, 550, 550, 750]}
+[115/260] NC-WW1-061: {"type": "box", "bbox": [315, 352, 515, 480]}
+[116/260] NC2-DS-001: {"type": "box", "bbox": [300, 450, 400, 550]}
+[117/260] NC2-DS-002: {"type": "box", "bbox": [500, 450, 650, 550]}
+[118/260] NC2-DS-004: {"type": "box", "bbox": [425, 395, 465, 455]}
+[119/260] NC2-DS-005: {"type": "line", "points": [[450, 350], [550, 350]]}
+[120/260] NC2-DS-006: ```json [     {"image_id": "Picture 1.jpg", "bbox_2d": [826, 455, 866, 500]} ] `
+[121/260] NC2-DS-007: ```json [     {"image_id": "Picture 1.png", "bbox_2d": [836, 645, 865, 715]} ] `
+[122/260] NC2-DS-008: ```json [ 	{"bbox_2d": [885, 500, 985, 610], "label": "Whose scattering oaks wer
+[123/260] NC2-DS-009: ```json {   "type": "box",   "bbox": [     465,     340,     510,     480   ] } 
+[124/260] NC2-DS-010: {"type": "line", "points": [[325, 765], [842, 650]]}
+[125/260] NC2-DS-011: ```json [ 	{"type": "box", "bbox": [455, 280, 540, 360]} ] ```
+[126/260] NC2-DS-012: ```json {"type": "box", "bbox": [105, 180, 850, 620]} ```
+[127/260] NC2-DS-013: ```json [ 	{"type": "box", "bbox": [696, 400, 854, 630]} ] ```
+[128/260] NC2-DS-014: {"type": "box", "bbox": [545, 330, 615, 365]}
+[129/260] NC2-DS-015: ```json {   "type": "box",   "bbox": [     105,     180,     850,     620   ] } 
+[130/260] NC2-DS-016: ```json [     {"point_2d": [576, 431], "label": "Which building did not surrende
+[131/260] NC2-DS-017: ```json [ 	{"bbox_2d": [555, 280, 605, 340], "label": "seven-story marble edific
+[132/260] NC2-DS-018: {"type": "box", "bbox": [166, 581, 225, 755]}
+[133/260] NC2-DS-019: ```json [     {"image_id": "Picture 1.jpg", "bbox_2d": [432, 472, 541, 525], "la
+[134/260] NC2-DS-021: {"type": "box", "bbox": [716, 345, 945, 540]}
+[135/260] NC2-DS-022: ```json {   "type": "line",   "points": [     [450, 165],     [900, 340]   ] } `
+[136/260] NC2-DS-023: ```json [     {"image_id": "Picture 1.jpg", "bbox_2d": [595, 325, 715, 400]} ] `
+[137/260] NC2-DS-024: {"type": "box", "bbox": [155, 185, 250, 280]}
+[138/260] NC2-DS-026: ```json [ 	{"bbox_2d": [365, 45, 492, 100], "label": "Court House"} ] ```
+[139/260] NC2-DS-027: {"type": "box", "bbox": [855, 455, 955, 655]}
+[140/260] NC2-DS-028: ```json [ 	{"point_2d": [350, 455], "label": "southern barrier"} ] ```
+[141/260] NC2-DS-029: {"type": "line", "points": [[853, 355], [935, 955]]}
+[142/260] NC2-DS-030: ```json [     {"image_id": "Picture 1", "bbox_2d": [369, 275, 506, 352]} ] ```
+[143/260] NC2-DS-031: {"type": "box", "bbox": [255, 515, 340, 550]}
+[144/260] NC2-DS-032: ```json [     {"image_id": "Picture 4 (1).jpg", "bbox_2d": [266, 248, 352, 265]}
+[145/260] NC2-DS-033: {"type": "box", "bbox": [555, 315, 668, 345]}
+[146/260] NC2-DS-034: ```json [     {"image_id": "Picture 1", "bbox": [600, 450, 700, 550]} ] ```
+[147/260] NC2-DS-035: ```json [     {"image_id": "Picture 1", "bbox_2d": [615, 455, 850, 515], "label"
+[148/260] NC2-DS-036: ```json [     {"image_id": "Picture 1", "bbox_2d": [655, 555, 715, 605], "bbox_2
+[149/260] NC2-DS-037: ```json [     {"image_id": "Picture 1", "bbox_2d": [605, 465, 800, 695], "label"
+[150/260] NC2-DS-038: ```json [     {"type": "point", "point": [610, 600]} ] ```
+[151/260] NC2-DS-039: {"type": "box", "bbox": [255, 425, 315, 465]}
+[152/260] NC2-DS-040: ```json [     {"point_2d": [786, 326], "label": "Off which port were the Governm
+[153/260] NC2-DS-041: ```json [     {         "type": "box",         "bbox": [556, 382, 625, 450]     
+[154/260] NC2-DS-042: ```json [     {         "type": "point",         "point": [             450,    
+[155/260] NC2-DS-043: ```json [     {"point_2d": [880, 496], "label": "Where was the low-lying Chinese
+[156/260] NC2-DS-044: {"type": "box", "bbox": [716, 465, 765, 500]}
+[157/260] NC2-DS-045: {"type": "box", "bbox": [716, 485, 765, 525]}
+[158/260] NC2-DS-046: ```json [     {"image_id": "Picture 1.jpg", "bbox_2d": [136, 529, 266, 632], "po
+[159/260] NC2-DS-047: {"type": "box", "bbox": [825, 475, 955, 575]}
+[160/260] NC2-DS-048: {"type": "box", "bbox": [716, 465, 864, 595]}
+[161/260] NC2-DS-049: ```json [     {"image_id": "Picture 1", "bbox_2d": [655, 455, 685, 475], "captio
+[162/260] NC2-DS-050: {"type": "line", "points": [[712, 596], [850, 596]]}
+[163/260] NC2-DS-051: ```json [ 	{"type": "box", "bbox": [850, 290, 999, 350], "label": "a few valuele
+[164/260] NC2-DS-052: {"type": "box", "bbox": [166, 395, 335, 455]}
+[165/260] NC2-PH-001: ```json [     {"image_id": "Picture 1.jpg", "bbox_2d": [265, 396, 315, 425]} ] `
+[166/260] NC2-PH-002: ```json [     {"image_id": "Picture 1.png", "bbox_2d": [550, 695, 645, 715]} ] `
+[167/260] NC2-PH-003: {"type": "box", "bbox": [226, 555, 310, 625]}
+[168/260] NC2-PH-004: {"type": "box", "bbox": [80, 795, 335, 875]}
+[169/260] NC2-PH-005: ```json [     {"image_id": "Picture 1.png", "bbox_2d": [580, 115, 650, 165]} ] `
+[170/260] NC2-PH-007: ```json [     {"image_id": "Picture 1.jpg", "bbox_2d": [300, 248, 380, 310]} ] `
+[171/260] NC2-PH-008: ```json [ 	{"type": "box", "bbox": [250, 666, 300, 700]} ] ```
+[172/260] NC2-PH-009: ```json [     {"image_id": "Picture 1.jpg", "bbox_2d": [330, 615, 440, 805], "la
+[173/260] NC2-PH-010: ```json [     {"image_id": "Picture 1.jpg", "bbox_2d": [420, 688, 590, 755], "la
+[174/260] NC2-PH-011: ```json [     {"image_id": "Picture 1.jpg", "bbox_2d": [259, 655, 295, 675], "la
+[175/260] NC2-PH-013: {"type": "box", "bbox": [88, 648, 214, 874]}
+[176/260] NC2-PH-014: {"type": "box", "bbox": [565, 485, 615, 535]}
+[177/260] NC2-PH-015: ```json [     {"image_id": "Picture 1.jpg", "bbox_2d": [416, 750, 481, 800]} ] `
+[178/260] NC2-PH-016: ```json {   "type": "box",   "bbox": [     496,     399,     558,     416   ] } 
+[179/260] NC2-PH-017: {"type": "line", "points": [[568, 500], [415, 448]]}
+[180/260] NC2-PH-018: {"type": "point", "point": [415, 445]}
+[181/260] NC2-PH-019: {"type": "point", "point": [645, 579]}
+[182/260] NC2-PH-020: ```json [     {"image_id": "Picture 1.jpg", "bbox_2d": [400, 500, 450, 550]} ] `
+[183/260] NC2-PH-021: ```json [     {"image_id": "Picture 1.jpg", "bbox_2d": [405, 495, 455, 515], "la
+[184/260] NC2-PH-022: ```json [ 	{"type": "line", "points": [[355, 710], [435, 865]]} ] ```
+[185/260] NC2-PH-023: ```json [     {"image_id": "Picture 1.jpg", "bbox_2d": [525, 720, 558, 750]} ] `
+[186/260] NC2-PH-024: ```json [ 	{"type": "line", "points": [[591, 485], [335, 665]]} ] ```
+[187/260] NC2-PH-025: ```json [     {"image_id": "Picture 1.png", "bbox_2d": [425, 505, 550, 525]} ] `
+[188/260] NC2-PH-026: ```json [     {"image_id": "Picture 1.png", "bbox_2d": [466, 575, 575, 638]} ] `
+[189/260] NC2-PH-027: ```json [     {"image_id": "Picture 1", "bbox_2d": [405, 525, 545, 625]} ] ```
+[190/260] NC2-PH-028: ```json [     {"point": [155, 950], "label": "Baily Glas Well"} ] ```
+[191/260] NC2-PH-033: ```json [     {"image_id": "Picture 10.jpg", "bbox_2d": [166, 385, 245, 465]} ] 
+[192/260] NC2-PH-035: ```json [      {"type": "box", "bbox": [450, 280, 650, 450]} ] ```
+[193/260] NC2-PH-037: {"type": "box", "bbox": [350, 550, 450, 650]}
+[194/260] NC2-PH-038: {"type": "box", "bbox": [565, 725, 610, 765]}
+[195/260] NC2-PH-039: ```json [     {"image_id": "Picture 1", "point_2d": [432, 515], "bbox_2d": [415,
+[196/260] NC2-PH-040: ```json [     {"image_id": "Picture 1.jpg", "bbox_2d": [400, 640, 460, 660]} ] `
+[197/260] NC2-PH-041: {"type": "point", "point": [585, 305]}
+[198/260] NC2-PH-042: {"type": "point", "point": [285, 385]}
+[199/260] NC2-PH-043: ```json [     {"image_id": "Picture 1", "bbox_2d": [55, 295, 130, 425]} ] ```
+[200/260] NC2-PH-045: ```json {"type": "box", "bbox": [666, 750, 830, 895]} ```
+[201/260] NC2-PH-046: {"type": "box", "bbox": [365, 485, 465, 565]}
+[202/260] NC2-SP-002: {"type": "box", "bbox": [405, 315, 595, 520]}
+[203/260] NC2-SP-003: ```json [      {"type": "box", "bbox": [626, 135, 785, 300]} ] ```
+[204/260] NC2-SP-004: ```json [ 	{"bbox_2d": [84, 595, 195, 725], "label": "The St. Cloud gate"} ] ```
+[205/260] NC2-SP-005: ```json [     {"image_id": "Picture 1.jpg", "bbox_2d": [756, 388, 851, 550]} ] `
+[206/260] NC2-SP-006: ```json [ 	{"type": "line", "points": [[706, 448], [750, 540], [800, 540], [850,
+[207/260] NC2-SP-007: ```json [     {"image_id": "Picture 10.jpg", "bbox_2d": [250, 450, 550, 650]} ] 
+[208/260] NC2-SP-008: ```json [     {"image_id": "Picture 10 (map).jpg", "bbox_2d": [255, 475, 385, 51
+[209/260] NC2-SP-009: ```json {   "type": "line",   "points": [     [416, 496],     [416, 550],     [4
+[210/260] NC2-SP-010: ```json [     {"image_id": "Picture 10.jpg", "bbox_2d": [385, 435, 450, 465]} ] 
+[211/260] NC2-SP-011: ```json {   "type": "line",   "points": [     [426, 666],     [426, 666],     [4
+[212/260] NC2-SP-012: ```json [     {"point_2d": [350, 490], "label": "Near which building did the Mid
+[213/260] NC2-SP-014: ```json [     {"image_id": "Picture 10.png", "bbox_2d": [200, 550, 350, 650]} ] 
+[214/260] NC2-SP-015: ```json [     {"image_id": "Picture 15555555555555555555555555555555555555555555
+[215/260] NC2-SP-016: ```json [     {"image_id": "Picture 1000.jpg", "bbox_2d": [550, 280, 650, 320]} 
+[216/260] NC2-SP-017: ```json [     {"image_id": "Picture 10.png", "bbox_2d": [855, 142, 999, 355]} ] 
+[217/260] NC2-SP-018: ```json {"type": "box", "bbox": [296, 305, 350, 380]} ```
+[218/260] NC2-SP-019: ```json [     {"image_id": "Picture 10.png", "bbox_2d": [156, 335, 225, 365]} ] 
+[219/260] NC2-SP-020: ```json [     {"image_id": "Picture 11.jpg", "bbox_2d": [315, 395, 425, 450]} ] 
+[220/260] NC2-SP-021: ```json [     {"image_id": "Picture 10.png", "bbox_2d": [850, 590, 900, 650]} ] 
+[221/260] NC2-SP-022: ```json [     {"image_id": "Picture 1 (map).jpg", "bbox_2d": [485, 745, 600, 800
+[222/260] NC2-SP-023: {"type": "box", "bbox": [825, 335, 891, 385]}
+[223/260] NC2-SP-024: {"type": "box", "bbox": [815, 335, 890, 395]}
+[224/260] NC2-SP-025: {   "type": "line",   "points": [     [480, 400],     [480, 350],     [500, 350]
+[225/260] NC2-SP-026: {   "type": "line",   "points": [     [485, 400],     [500, 450],     [520, 500]
+[226/260] NC2-SP-027: {"type": "line", "points": [[650, 310], [750, 260]]}
+[227/260] NC2-SP-028: ```json [     {"point_2d": [712, 350], "label": "point_1"} ] ```
+[228/260] NC2-SP-029: {"type": "line", "points": [[350, 850], [550, 650]]}
+[229/260] NC2-SP-030: ```json [ 	{"type": "box", "bbox": [455, 455, 550, 550]} ] ```
+[230/260] NC2-SP-031: ```json [     {"point_2d": [812, 416], "label": "an area or a place"} ] ```
+[231/260] NC2-SP-032: {"type": "line", "points": [[800, 350], [850, 350]]}
+[232/260] NC2-SP-033: {"type": "box", "bbox": [625, 335, 669, 400]}
+[233/260] NC2-SP-034: ```json [     {"image_id": "Picture 1", "bbox_2d": [580, 615, 660, 700], "label"
+[234/260] NC2-SP-035: ```json [     {"image_id": "Picture 1.png", "bbox_2d": [626, 335, 668, 395], "la
+[235/260] NC2-SP-037: {"type": "box", "bbox": [765, 85, 816, 135]}
+[236/260] NC2-SP-038: {"type": "box", "bbox": [255, 125, 315, 185]}
+[237/260] NC2-SP-039: ```json [     {"image_id": "Picture 1.jpg", "bbox_2d": [305, 655, 355, 685], "la
+[238/260] NC2-SP-040: ```json [     {"image_id": "Picture 1.jpg", "bbox_2d": [220, 39, 979, 975], "lab
+[239/260] NC2-SP-041: ```json {   "type": "box",   "bbox": [850, 360, 900, 400] } ```
+[240/260] NC2-SP-042: ```json {   "type": "line",   "points": [     [       550,       550     ],     
+[241/260] NC2-SP-043: ```json {   "type": "line",   "points": [     [462, 696],     [462, 715],     [4
+[242/260] NC2-SP-044: ```json {   "type": "line",   "points": [     [450, 850],     [450, 900],     [4
+[243/260] NC2-SP-045: ```json [ 	{"type": "line", "points": [[425, 750], [850, 750]]} ] ```
+[244/260] NC2-SP-046: {   "type": "line",   "points": [     [850, 680],     [750, 750]   ] }
+[245/260] NC2-SP-047: ```json [ 	{"type": "box", "bbox": [815, 585, 895, 650]} ] ```
+[246/260] NC2-SP-048: ```json [     {"image_id": "Picture 1.png", "bbox_2d": [700, 150, 950, 650]} ] `
+[247/260] NC2-SP-049: ```json [     {"image_id": "Picture 1.png", "bbox_2d": [390, 620, 500, 650]} ] `
+[248/260] NC2-SP-050: ```json [   {"point_2d": [650, 660], "label": "boundary"} ] ```
+[249/260] NC2-SP-051: ```json [     {"image_id": "Picture 1.jpg", "bbox_2d": [550, 650, 700, 750]} ] `
+[250/260] NC2-SP-052: ```json {   "type": "line",   "points": [     [466, 600],     [300, 450]   ] } `
+[251/260] NC2-SP-053: ```json [     {"point_2d": [416, 666], "label": "Where does the line run that li
+[252/260] NC2-SP-054: ```json [ 	{"type": "line", "points": [[412, 615], [555, 775]]} ] ```
+[253/260] NC2-SP-055: ```json [     {"image_id": "Picture 1", "bbox_2d": [175, 540, 365, 685], "label"
+[254/260] NC2-SP-056: {   "type": "line",   "points": [     [150, 450],     [150, 600],     [200, 650]
+[255/260] NC2-SP-057: ```json [     {"image_id": "Picture 1", "bbox_2d": [225, 695, 315, 750]} ] ```
+[256/260] NC2-SP-058: {"type": "box", "bbox": [262, 310, 415, 580]}
+[257/260] NC2-SP-060: {   "type": "line",   "points": [     [269, 106],     [271, 356]   ] }
+[258/260] Z0002: ```json {   "type": "box",   "bbox": [     450,     450,     650,     650   ] } 
+[259/260] Z0009: {"type": "line", "points": [[625, 455], [750, 475], [850, 490], [950, 505]]}
+[260/260] Z0010: {"type": "box", "bbox": [726, 200, 851, 325]}
+client exit 0 Mon Nov 30 09:54:06 UTC 2026
+done Mon Nov 30 09:54:06 UTC 2026

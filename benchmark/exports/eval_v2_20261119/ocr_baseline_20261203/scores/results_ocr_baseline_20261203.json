@@ -1,0 +1,569 @@
+{
+ "rule": {
+  "threshold": 0.8,
+  "min_len": 3,
+  "centre_frac": 0.1
+ },
+ "n": 260,
+ "matched": 210,
+ "matched_from_question": 50,
+ "matched_from_passage": 160,
+ "matched_by_level": {
+  "1": 106,
+  "2": 42,
+  "3": 62
+ },
+ "ocr_observations_after_dedup": 16773,
+ "variants": {
+  "ocr-baseline": {
+   "all": {
+    "n": 260,
+    "mean_iou": 0.0133,
+    "hit@0.5": 0.0077,
+    "center_in": 0.0462,
+    "mean_iou_ci": [
+     0.0054,
+     0.0233
+    ],
+    "hit_ci": [
+     0.0,
+     0.0192
+    ],
+    "center_in_ci": [
+     0.0231,
+     0.0731
+    ]
+   },
+   "level1": {
+    "n": 133,
+    "mean_iou": 0.0217,
+    "hit@0.5": 0.015,
+    "center_in": 0.0602,
+    "mean_iou_ci": [
+     0.007,
+     0.0407
+    ],
+    "hit_ci": [
+     0.0,
+     0.0376
+    ],
+    "center_in_ci": [
+     0.0226,
+     0.1053
+    ]
+   },
+   "level2": {
+    "n": 51,
+    "mean_iou": 0.0065,
+    "hit@0.5": 0.0,
+    "center_in": 0.0392,
+    "mean_iou_ci": [
+     0.0009,
+     0.0134
+    ],
+    "hit_ci": [
+     0.0,
+     0.0
+    ],
+    "center_in_ci": [
+     0.0,
+     0.098
+    ]
+   },
+   "level3": {
+    "n": 76,
+    "mean_iou": 0.0031,
+    "hit@0.5": 0.0,
+    "center_in": 0.0263,
+    "mean_iou_ci": [
+     0.0,
+     0.0077
+    ],
+    "hit_ci": [
+     0.0,
+     0.0
+    ],
+    "center_in_ci": [
+     0.0,
+     0.0658
+    ]
+   },
+   "polygon": {
+    "n": 185,
+    "mean_iou": 0.0167,
+    "hit@0.5": 0.0108,
+    "center_in": 0.0486,
+    "mean_iou_ci": [
+     0.0058,
+     0.0306
+    ],
+    "hit_ci": [
+     0.0,
+     0.027
+    ],
+    "center_in_ci": [
+     0.0216,
+     0.0811
+    ]
+   },
+   "line": {
+    "n": 75,
+    "mean_iou": 0.0047,
+    "hit@0.5": 0.0,
+    "center_in": 0.04,
+    "mean_iou_ci": [
+     0.0001,
+     0.0104
+    ],
+    "hit_ci": [
+     0.0,
+     0.0
+    ],
+    "center_in_ci": [
+     0.0,
+     0.0933
+    ]
+   },
+   "outcomes": {
+    "scored": 210,
+    "false_abstention": 50
+   }
+  },
+  "ocr-baseline-centre": {
+   "all": {
+    "n": 260,
+    "mean_iou": 0.0149,
+    "hit@0.5": 0.0077,
+    "center_in": 0.05,
+    "mean_iou_ci": [
+     0.007,
+     0.025
+    ],
+    "hit_ci": [
+     0.0,
+     0.0192
+    ],
+    "center_in_ci": [
+     0.0269,
+     0.0769
+    ]
+   },
+   "level1": {
+    "n": 133,
+    "mean_iou": 0.0242,
+    "hit@0.5": 0.015,
+    "center_in": 0.0602,
+    "mean_iou_ci": [
+     0.0092,
+     0.0431
+    ],
+    "hit_ci": [
+     0.0,
+     0.0376
+    ],
+    "center_in_ci": [
+     0.0226,
+     0.1053
+    ]
+   },
+   "level2": {
+    "n": 51,
+    "mean_iou": 0.0071,
+    "hit@0.5": 0.0,
+    "center_in": 0.0392,
+    "mean_iou_ci": [
+     0.0016,
+     0.0141
+    ],
+    "hit_ci": [
+     0.0,
+     0.0
+    ],
+    "center_in_ci": [
+     0.0,
+     0.098
+    ]
+   },
+   "level3": {
+    "n": 76,
+    "mean_iou": 0.0039,
+    "hit@0.5": 0.0,
+    "center_in": 0.0395,
+    "mean_iou_ci": [
+     0.0001,
+     0.0089
+    ],
+    "hit_ci": [
+     0.0,
+     0.0
+    ],
+    "center_in_ci": [
+     0.0,
+     0.0921
+    ]
+   },
+   "polygon": {
+    "n": 185,
+    "mean_iou": 0.018,
+    "hit@0.5": 0.0108,
+    "center_in": 0.0541,
+    "mean_iou_ci": [
+     0.007,
+     0.0318
+    ],
+    "hit_ci": [
+     0.0,
+     0.027
+    ],
+    "center_in_ci": [
+     0.027,
+     0.0865
+    ]
+   },
+   "line": {
+    "n": 75,
+    "mean_iou": 0.0074,
+    "hit@0.5": 0.0,
+    "center_in": 0.04,
+    "mean_iou_ci": [
+     0.0022,
+     0.014
+    ],
+    "hit_ci": [
+     0.0,
+     0.0
+    ],
+    "center_in_ci": [
+     0.0,
+     0.0933
+    ]
+   },
+   "outcomes": {
+    "scored": 260
+   }
+  }
+ },
+ "models": {
+  "gemini-4-neon-low": {
+   "all": {
+    "n": 260,
+    "mean_iou": 0.4798,
+    "hit@0.5": 0.4769,
+    "center_in": 0.7154
+   },
+   "level1": {
+    "n": 133,
+    "mean_iou": 0.4961,
+    "hit@0.5": 0.5188,
+    "center_in": 0.7368
+   },
+   "level2": {
+    "n": 51,
+    "mean_iou": 0.4574,
+    "hit@0.5": 0.4118,
+    "center_in": 0.6863
+   },
+   "level3": {
+    "n": 76,
+    "mean_iou": 0.4664,
+    "hit@0.5": 0.4474,
+    "center_in": 0.6974
+   },
+   "polygon": {
+    "n": 185,
+    "mean_iou": 0.4569,
+    "hit@0.5": 0.4324,
+    "center_in": 0.7568
+   },
+   "line": {
+    "n": 75,
+    "mean_iou": 0.5364,
+    "hit@0.5": 0.5867,
+    "center_in": 0.6133
+   },
+   "outcomes": {
+    "scored": 260
+   }
+  },
+  "gpt-6.2-sol": {
+   "all": {
+    "n": 260,
+    "mean_iou": 0.4494,
+    "hit@0.5": 0.4538,
+    "center_in": 0.7115
+   },
+   "level1": {
+    "n": 133,
+    "mean_iou": 0.4605,
+    "hit@0.5": 0.4887,
+    "center_in": 0.7143
+   },
+   "level2": {
+    "n": 51,
+    "mean_iou": 0.4223,
+    "hit@0.5": 0.4118,
+    "center_in": 0.6667
+   },
+   "level3": {
+    "n": 76,
+    "mean_iou": 0.4481,
+    "hit@0.5": 0.4211,
+    "center_in": 0.7368
+   },
+   "polygon": {
+    "n": 185,
+    "mean_iou": 0.4105,
+    "hit@0.5": 0.3892,
+    "center_in": 0.7514
+   },
+   "line": {
+    "n": 75,
+    "mean_iou": 0.5454,
+    "hit@0.5": 0.6133,
+    "center_in": 0.6133
+   },
+   "outcomes": {
+    "scored": 260
+   }
+  },
+  "claude-opus-5-5": {
+   "all": {
+    "n": 260,
+    "mean_iou": 0.3963,
+    "hit@0.5": 0.3731,
+    "center_in": 0.6231
+   },
+   "level1": {
+    "n": 133,
+    "mean_iou": 0.4045,
+    "hit@0.5": 0.4211,
+    "center_in": 0.6241
+   },
+   "level2": {
+    "n": 51,
+    "mean_iou": 0.3873,
+    "hit@0.5": 0.3137,
+    "center_in": 0.5294
+   },
+   "level3": {
+    "n": 76,
+    "mean_iou": 0.388,
+    "hit@0.5": 0.3289,
+    "center_in": 0.6842
+   },
+   "polygon": {
+    "n": 185,
+    "mean_iou": 0.3767,
+    "hit@0.5": 0.3568,
+    "center_in": 0.6162
+   },
+   "line": {
+    "n": 75,
+    "mean_iou": 0.4447,
+    "hit@0.5": 0.4133,
+    "center_in": 0.64
+   },
+   "outcomes": {
+    "scored": 260
+   }
+  },
+  "qwen3.8-27b-4bit": {
+   "all": {
+    "n": 260,
+    "mean_iou": 0.2005,
+    "hit@0.5": 0.1538,
+    "center_in": 0.3654
+   },
+   "level1": {
+    "n": 133,
+    "mean_iou": 0.2542,
+    "hit@0.5": 0.218,
+    "center_in": 0.4662
+   },
+   "level2": {
+    "n": 51,
+    "mean_iou": 0.1721,
+    "hit@0.5": 0.0588,
+    "center_in": 0.3529
+   },
+   "level3": {
+    "n": 76,
+    "mean_iou": 0.1254,
+    "hit@0.5": 0.1053,
+    "center_in": 0.1974
+   },
+   "polygon": {
+    "n": 185,
+    "mean_iou": 0.1979,
+    "hit@0.5": 0.1514,
+    "center_in": 0.3568
+   },
+   "line": {
+    "n": 75,
+    "mean_iou": 0.2067,
+    "hit@0.5": 0.16,
+    "center_in": 0.3867
+   },
+   "outcomes": {
+    "scored": 259,
+    "invalid_prediction": 1
+   }
+  },
+  "gemma-4-26b-q4": {
+   "all": {
+    "n": 260,
+    "mean_iou": 0.0506,
+    "hit@0.5": 0.0154,
+    "center_in": 0.1077
+   },
+   "level1": {
+    "n": 133,
+    "mean_iou": 0.0519,
+    "hit@0.5": 0.015,
+    "center_in": 0.1128
+   },
+   "level2": {
+    "n": 51,
+    "mean_iou": 0.0416,
+    "hit@0.5": 0.0,
+    "center_in": 0.1176
+   },
+   "level3": {
+    "n": 76,
+    "mean_iou": 0.0544,
+    "hit@0.5": 0.0263,
+    "center_in": 0.0921
+   },
+   "polygon": {
+    "n": 185,
+    "mean_iou": 0.0588,
+    "hit@0.5": 0.0216,
+    "center_in": 0.1405
+   },
+   "line": {
+    "n": 75,
+    "mean_iou": 0.0304,
+    "hit@0.5": 0.0,
+    "center_in": 0.0267
+   },
+   "outcomes": {
+    "scored": 239,
+    "false_abstention": 21
+   }
+  }
+ },
+ "diagnostic_ocr_oracle": {
+  "all": {
+   "n": 260,
+   "mean_iou": 0.1019,
+   "hit@0.5": 0.0269,
+   "center_in": 0.4654,
+   "mean_iou_ci": [
+    0.0857,
+    0.1191
+   ],
+   "hit_ci": [
+    0.0077,
+    0.05
+   ],
+   "center_in_ci": [
+    0.4038,
+    0.5269
+   ]
+  },
+  "level1": {
+   "n": 133,
+   "mean_iou": 0.1259,
+   "hit@0.5": 0.0376,
+   "center_in": 0.5113,
+   "mean_iou_ci": [
+    0.1001,
+    0.1545
+   ],
+   "hit_ci": [
+    0.0075,
+    0.0752
+   ],
+   "center_in_ci": [
+    0.4286,
+    0.594
+   ]
+  },
+  "level2": {
+   "n": 51,
+   "mean_iou": 0.0857,
+   "hit@0.5": 0.0196,
+   "center_in": 0.4314,
+   "mean_iou_ci": [
+    0.0558,
+    0.1204
+   ],
+   "hit_ci": [
+    0.0,
+    0.0588
+   ],
+   "center_in_ci": [
+    0.2941,
+    0.5686
+   ]
+  },
+  "level3": {
+   "n": 76,
+   "mean_iou": 0.0709,
+   "hit@0.5": 0.0132,
+   "center_in": 0.4079,
+   "mean_iou_ci": [
+    0.0506,
+    0.0948
+   ],
+   "hit_ci": [
+    0.0,
+    0.0395
+   ],
+   "center_in_ci": [
+    0.3026,
+    0.5132
+   ]
+  },
+  "polygon": {
+   "n": 185,
+   "mean_iou": 0.1134,
+   "hit@0.5": 0.0378,
+   "center_in": 0.4324,
+   "mean_iou_ci": [
+    0.092,
+    0.1365
+   ],
+   "hit_ci": [
+    0.0108,
+    0.0703
+   ],
+   "center_in_ci": [
+    0.3622,
+    0.5027
+   ]
+  },
+  "line": {
+   "n": 75,
+   "mean_iou": 0.0736,
+   "hit@0.5": 0.0,
+   "center_in": 0.5467,
+   "mean_iou_ci": [
+    0.0581,
+    0.0893
+   ],
+   "hit_ci": [
+    0.0,
+    0.0
+   ],
+   "center_in_ci": [
+    0.44,
+    0.6533
+   ]
+  },
+  "outcomes": {
+   "false_abstention": 69,
+   "scored": 191
+  }
+ }
+}

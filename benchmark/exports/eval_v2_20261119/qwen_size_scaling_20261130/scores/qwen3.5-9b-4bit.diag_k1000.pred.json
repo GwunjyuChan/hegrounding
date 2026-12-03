@@ -1,0 +1,6979 @@
+{
+ "predictions": [
+  {
+   "event_id": "MF0005",
+   "geometry": {
+    "type": "point",
+    "coordinates": [
+     [
+      1498.0,
+      714.56
+     ]
+    ]
+   },
+   "diag_native": "point_2d"
+  },
+  {
+   "event_id": "MF0006",
+   "model": "/Users/lukaka/models/mlx-community/Qwen3.5-9B-4bit",
+   "raw": "```json\n[\n\t{\"type\": \"box\", \"bbox\": [706, 555, 800, 610]}\n]\n```",
+   "geometry": {
+    "type": "polygon",
+    "coordinates": [
+     [
+      1235.5,
+      683.76
+     ],
+     [
+      1400.0,
+      683.76
+     ],
+     [
+      1400.0,
+      751.52
+     ],
+     [
+      1235.5,
+      751.52
+     ]
+    ]
+   }
+  },
+  {
+   "event_id": "MF0008",
+   "model": "/Users/lukaka/models/mlx-community/Qwen3.5-9B-4bit",
+   "raw": "{\"type\": \"box\", \"bbox\": [585, 615, 650, 680]}",
+   "geometry": {
+    "type": "polygon",
+    "coordinates": [
+     [
+      1023.75,
+      757.68
+     ],
+     [
+      1137.5,
+      757.68
+     ],
+     [
+      1137.5,
+      837.76
+     ],
+     [
+      1023.75,
+      837.76
+     ]
+    ]
+   }
+  },
+  {
+   "event_id": "MF0009",
+   "model": "/Users/lukaka/models/mlx-community/Qwen3.5-9B-4bit",
+   "raw": "{\"type\": \"box\", \"bbox\": [296, 555, 452, 625]}",
+   "geometry": {
+    "type": "polygon",
+    "coordinates": [
+     [
+      337.74,
+      666.0
+     ],
+     [
+      515.73,
+      666.0
+     ],
+     [
+      515.73,
+      750.0
+     ],
+     [
+      337.74,
+      750.0
+     ]
+    ]
+   }
+  },
+  {
+   "event_id": "MF0011",
+   "model": "/Users/lukaka/models/mlx-community/Qwen3.5-9B-4bit",
+   "raw": "{\"type\": \"box\", \"bbox\": [450, 550, 650, 650]}",
+   "geometry": {
+    "type": "polygon",
+    "coordinates": [
+     [
+      513.45,
+      660.0
+     ],
+     [
+      741.65,
+      660.0
+     ],
+     [
+      741.65,
+      780.0
+     ],
+     [
+      513.45,
+      780.0
+     ]
+    ]
+   }
+  },
+  {
+   "event_id": "MF0012",
+   "model": "/Users/lukaka/models/mlx-community/Qwen3.5-9B-4bit",
+   "raw": "{\"type\": \"box\", \"bbox\": [450, 550, 650, 650]}",
+   "geometry": {
+    "type": "polygon",
+    "coordinates": [
+     [
+      513.45,
+      660.0
+     ],
+     [
+      741.65,
+      660.0
+     ],
+     [
+      741.65,
+      780.0
+     ],
+     [
+      513.45,
+      780.0
+     ]
+    ]
+   }
+  },
+  {
+   "event_id": "MF0013",
+   "geometry": {
+    "type": "point",
+    "coordinates": [
+     [
+      522.9,
+      497.25
+     ]
+    ]
+   },
+   "diag_native": "point_2d"
+  },
+  {
+   "event_id": "MF0015",
+   "geometry": {
+    "type": "point",
+    "coordinates": [
+     [
+      321.3,
+      141.53
+     ]
+    ]
+   },
+   "diag_native": "point_2d"
+  },
+  {
+   "event_id": "MF0016",
+   "geometry": {
+    "type": "polygon",
+    "coordinates": [
+     [
+      927.36,
+      448.29
+     ],
+     [
+      1078.56,
+      448.29
+     ],
+     [
+      1078.56,
+      497.25
+     ],
+     [
+      927.36,
+      497.25
+     ]
+    ]
+   },
+   "diag_native": "bbox_2d"
+  },
+  {
+   "event_id": "MF0017",
+   "model": "/Users/lukaka/models/mlx-community/Qwen3.5-9B-4bit",
+   "raw": "{\"type\": \"line\", \"points\": [[450, 590], [550, 450]]}",
+   "geometry": {
+    "type": "line",
+    "coordinates": [
+     [
+      585.9,
+      768.18
+     ],
+     [
+      716.1,
+      585.9
+     ]
+    ]
+   }
+  },
+  {
+   "event_id": "MF0018",
+   "model": "/Users/lukaka/models/mlx-community/Qwen3.5-9B-4bit",
+   "raw": "{\"type\": \"line\", \"points\": [[852, 455], [905, 650]]}",
+   "geometry": {
+    "type": "line",
+    "coordinates": [
+     [
+      1109.3,
+      592.41
+     ],
+     [
+      1178.31,
+      846.3
+     ]
+    ]
+   }
+  },
+  {
+   "event_id": "MF0019",
+   "model": "/Users/lukaka/models/mlx-community/Qwen3.5-9B-4bit",
+   "raw": "{\"type\": \"line\", \"points\": [[650, 450], [750, 650]]}",
+   "geometry": {
+    "type": "line",
+    "coordinates": [
+     [
+      846.3,
+      585.9
+     ],
+     [
+      976.5,
+      846.3
+     ]
+    ]
+   }
+  },
+  {
+   "event_id": "MF0021",
+   "model": "/Users/lukaka/models/mlx-community/Qwen3.5-9B-4bit",
+   "raw": "{\"type\": \"box\", \"bbox\": [455, 355, 515, 415]}",
+   "geometry": {
+    "type": "polygon",
+    "coordinates": [
+     [
+      792.16,
+      432.04
+     ],
+     [
+      896.62,
+      432.04
+     ],
+     [
+      896.62,
+      505.06
+     ],
+     [
+      792.16,
+      505.06
+     ]
+    ]
+   }
+  },
+  {
+   "event_id": "MF0022",
+   "model": "/Users/lukaka/models/mlx-community/Qwen3.5-9B-4bit",
+   "raw": "{\"type\": \"box\", \"bbox\": [655, 455, 750, 550]}",
+   "geometry": {
+    "type": "polygon",
+    "coordinates": [
+     [
+      1140.36,
+      553.74
+     ],
+     [
+      1305.75,
+      553.74
+     ],
+     [
+      1305.75,
+      669.35
+     ],
+     [
+      1140.36,
+      669.35
+     ]
+    ]
+   }
+  },
+  {
+   "event_id": "MF0023",
+   "model": "/Users/lukaka/models/mlx-community/Qwen3.5-9B-4bit",
+   "raw": "{\"type\": \"box\", \"bbox\": [655, 455, 750, 550]}",
+   "geometry": {
+    "type": "polygon",
+    "coordinates": [
+     [
+      1140.36,
+      553.74
+     ],
+     [
+      1305.75,
+      553.74
+     ],
+     [
+      1305.75,
+      669.35
+     ],
+     [
+      1140.36,
+      669.35
+     ]
+    ]
+   }
+  },
+  {
+   "event_id": "MF0025",
+   "geometry": {
+    "type": "point",
+    "coordinates": [
+     [
+      641.3,
+      660.0
+     ]
+    ]
+   },
+   "diag_native": "point_2d"
+  },
+  {
+   "event_id": "MF0026",
+   "model": "/Users/lukaka/models/mlx-community/Qwen3.5-9B-4bit",
+   "raw": "{\"type\": \"line\", \"points\": [[366, 555], [452, 600], [500, 650], [550, 700], [600, 750], [650, 800], [700, 850], [750, 900], [800, 950]]}",
+   "geometry": {
+    "type": "line",
+    "coordinates": [
+     [
+      426.76,
+      666.0
+     ],
+     [
+      527.03,
+      720.0
+     ],
+     [
+      583.0,
+      780.0
+     ],
+     [
+      641.3,
+      840.0
+     ],
+     [
+      699.6,
+      900.0
+     ],
+     [
+      757.9,
+      960.0
+     ],
+     [
+      816.2,
+      1020.0
+     ],
+     [
+      874.5,
+      1080.0
+     ],
+     [
+      932.8,
+      1140.0
+     ]
+    ]
+   }
+  },
+  {
+   "event_id": "MF0028",
+   "model": "/Users/lukaka/models/mlx-community/Qwen3.5-9B-4bit",
+   "raw": "{\"type\": \"line\", \"points\": [[250, 650], [650, 650]]}",
+   "geometry": {
+    "type": "line",
+    "coordinates": [
+     [
+      291.5,
+      780.0
+     ],
+     [
+      757.9,
+      780.0
+     ]
+    ]
+   }
+  },
+  {
+   "event_id": "MF0029",
+   "model": "/Users/lukaka/models/mlx-community/Qwen3.5-9B-4bit",
+   "raw": "{\"type\": \"line\", \"points\": [[315, 250], [315, 350]]}",
+   "geometry": {
+    "type": "line",
+    "coordinates": [
+     [
+      246.65,
+      298.0
+     ],
+     [
+      246.65,
+      417.2
+     ]
+    ]
+   }
+  },
+  {
+   "event_id": "MF0030",
+   "model": "/Users/lukaka/models/mlx-community/Qwen3.5-9B-4bit",
+   "raw": "{\"type\": \"line\", \"points\": [[315, 250], [315, 450]]}",
+   "geometry": {
+    "type": "line",
+    "coordinates": [
+     [
+      246.65,
+      298.0
+     ],
+     [
+      246.65,
+      536.4
+     ]
+    ]
+   }
+  },
+  {
+   "event_id": "MF0032",
+   "geometry": {
+    "type": "polygon",
+    "coordinates": [
+     [
+      352.35,
+      298.0
+     ],
+     [
+      508.95,
+      298.0
+     ],
+     [
+      508.95,
+      536.4
+     ],
+     [
+      352.35,
+      536.4
+     ]
+    ]
+   },
+   "diag_native": "bbox_2d"
+  },
+  {
+   "event_id": "MF0033",
+   "model": "/Users/lukaka/models/mlx-community/Qwen3.5-9B-4bit",
+   "raw": "```json\n{\"type\": \"box\", \"bbox\": [150, 350, 250, 450]}\n```",
+   "geometry": {
+    "type": "polygon",
+    "coordinates": [
+     [
+      151.05,
+      225.05
+     ],
+     [
+      251.75,
+      225.05
+     ],
+     [
+      251.75,
+      289.35
+     ],
+     [
+      151.05,
+      289.35
+     ]
+    ]
+   }
+  },
+  {
+   "event_id": "MF0034",
+   "geometry": {
+    "type": "polygon",
+    "coordinates": [
+     [
+      453.15,
+      417.95
+     ],
+     [
+      553.85,
+      417.95
+     ],
+     [
+      553.85,
+      482.25
+     ],
+     [
+      453.15,
+      482.25
+     ]
+    ]
+   },
+   "diag_native": "bbox_2d"
+  },
+  {
+   "event_id": "MF0035",
+   "model": "/Users/lukaka/models/mlx-community/Qwen3.5-9B-4bit",
+   "raw": "```json\n{\"type\": \"box\", \"bbox\": [450, 450, 650, 650]}\n```",
+   "geometry": {
+    "type": "polygon",
+    "coordinates": [
+     [
+      453.15,
+      289.35
+     ],
+     [
+      654.55,
+      289.35
+     ],
+     [
+      654.55,
+      417.95
+     ],
+     [
+      453.15,
+      417.95
+     ]
+    ]
+   }
+  },
+  {
+   "event_id": "MF0037",
+   "geometry": {
+    "type": "polygon",
+    "coordinates": [
+     [
+      497.25,
+      73.84
+     ],
+     [
+      650.25,
+      73.84
+     ],
+     [
+      650.25,
+      204.48
+     ],
+     [
+      497.25,
+      204.48
+     ]
+    ]
+   },
+   "diag_native": "bbox_2d"
+  },
+  {
+   "event_id": "MF0039",
+   "model": "/Users/lukaka/models/mlx-community/Qwen3.5-9B-4bit",
+   "raw": "{\"type\": \"box\", \"bbox\": [450, 480, 550, 550]}",
+   "geometry": {
+    "type": "polygon",
+    "coordinates": [
+     [
+      344.25,
+      545.28
+     ],
+     [
+      420.75,
+      545.28
+     ],
+     [
+      420.75,
+      624.8
+     ],
+     [
+      344.25,
+      624.8
+     ]
+    ]
+   }
+  },
+  {
+   "event_id": "MF0040",
+   "geometry": {
+    "type": "polygon",
+    "coordinates": [
+     [
+      114.75,
+      624.8
+     ],
+     [
+      267.75,
+      624.8
+     ],
+     [
+      267.75,
+      738.4
+     ],
+     [
+      114.75,
+      738.4
+     ]
+    ]
+   },
+   "diag_native": "bbox_2d"
+  },
+  {
+   "event_id": "MF0041",
+   "model": "/Users/lukaka/models/mlx-community/Qwen3.5-9B-4bit",
+   "raw": "```json\n{\n  \"type\": \"box\",\n  \"bbox\": [\n    250,\n    400,\n    500,\n    550\n  ]\n}\n```",
+   "geometry": {
+    "type": "polygon",
+    "coordinates": [
+     [
+      322.0,
+      554.8
+     ],
+     [
+      644.0,
+      554.8
+     ],
+     [
+      644.0,
+      762.85
+     ],
+     [
+      322.0,
+      762.85
+     ]
+    ]
+   }
+  },
+  {
+   "event_id": "MF0042",
+   "geometry": {
+    "type": "point",
+    "coordinates": [
+     [
+      515.2,
+      624.15
+     ]
+    ]
+   },
+   "diag_native": "point_2d"
+  },
+  {
+   "event_id": "MF0046",
+   "model": "/Users/lukaka/models/mlx-community/Qwen3.5-9B-4bit",
+   "raw": "```json\n{\n  \"type\": \"point\",\n  \"point\": [\n    365,\n    445\n  ]\n}\n```",
+   "geometry": null,
+   "error": "unknown answer type 'point'"
+  },
+  {
+   "event_id": "MF0047",
+   "model": "/Users/lukaka/models/mlx-community/Qwen3.5-9B-4bit",
+   "raw": "```json\n{\n  \"type\": \"box\",\n  \"bbox\": [450, 350, 650, 550]\n}\n```",
+   "geometry": {
+    "type": "polygon",
+    "coordinates": [
+     [
+      701.1,
+      527.45
+     ],
+     [
+      1012.7,
+      527.45
+     ],
+     [
+      1012.7,
+      828.85
+     ],
+     [
+      701.1,
+      828.85
+     ]
+    ]
+   }
+  },
+  {
+   "event_id": "MF0048",
+   "model": "/Users/lukaka/models/mlx-community/Qwen3.5-9B-4bit",
+   "raw": "```json\n{\n  \"type\": \"box\",\n  \"bbox\": [250, 350, 450, 550]\n}\n```",
+   "geometry": {
+    "type": "polygon",
+    "coordinates": [
+     [
+      389.5,
+      527.45
+     ],
+     [
+      701.1,
+      527.45
+     ],
+     [
+      701.1,
+      828.85
+     ],
+     [
+      389.5,
+      828.85
+     ]
+    ]
+   }
+  },
+  {
+   "event_id": "MF0049",
+   "model": "/Users/lukaka/models/mlx-community/Qwen3.5-9B-4bit",
+   "raw": "{\"type\": \"box\", \"bbox\": [352, 515, 500, 580]}",
+   "geometry": {
+    "type": "polygon",
+    "coordinates": [
+     [
+      556.51,
+      993.95
+     ],
+     [
+      790.5,
+      993.95
+     ],
+     [
+      790.5,
+      1119.4
+     ],
+     [
+      556.51,
+      1119.4
+     ]
+    ]
+   }
+  },
+  {
+   "event_id": "MF0050",
+   "model": "/Users/lukaka/models/mlx-community/Qwen3.5-9B-4bit",
+   "raw": "{\"type\": \"line\", \"points\": [[550, 550], [650, 650]]}",
+   "geometry": {
+    "type": "line",
+    "coordinates": [
+     [
+      869.55,
+      1061.5
+     ],
+     [
+      1027.65,
+      1254.5
+     ]
+    ]
+   }
+  },
+  {
+   "event_id": "MF0052",
+   "model": "/Users/lukaka/models/mlx-community/Qwen3.5-9B-4bit",
+   "raw": "{\"type\": \"line\", \"points\": [[250, 600], [450, 550]]}",
+   "geometry": {
+    "type": "line",
+    "coordinates": [
+     [
+      395.25,
+      1158.0
+     ],
+     [
+      711.45,
+      1061.5
+     ]
+    ]
+   }
+  },
+  {
+   "event_id": "MF0053",
+   "model": "/Users/lukaka/models/mlx-community/Qwen3.5-9B-4bit",
+   "raw": "{\"type\": \"box\", \"bbox\": [650, 450, 850, 550]}",
+   "geometry": {
+    "type": "polygon",
+    "coordinates": [
+     [
+      1131.0,
+      748.8
+     ],
+     [
+      1479.0,
+      748.8
+     ],
+     [
+      1479.0,
+      915.2
+     ],
+     [
+      1131.0,
+      915.2
+     ]
+    ]
+   }
+  },
+  {
+   "event_id": "MF0054",
+   "model": "/Users/lukaka/models/mlx-community/Qwen3.5-9B-4bit",
+   "raw": "{\"type\": \"line\", \"points\": [[350, 100], [250, 300]]}",
+   "geometry": {
+    "type": "line",
+    "coordinates": [
+     [
+      609.0,
+      166.4
+     ],
+     [
+      435.0,
+      499.2
+     ]
+    ]
+   }
+  },
+  {
+   "event_id": "MF0056",
+   "model": "/Users/lukaka/models/mlx-community/Qwen3.5-9B-4bit",
+   "raw": "{\"type\": \"line\", \"points\": [[250, 750], [450, 750]]}",
+   "geometry": {
+    "type": "line",
+    "coordinates": [
+     [
+      435.0,
+      1248.0
+     ],
+     [
+      783.0,
+      1248.0
+     ]
+    ]
+   }
+  },
+  {
+   "event_id": "MF0059",
+   "model": "/Users/lukaka/models/mlx-community/Qwen3.5-9B-4bit",
+   "raw": "{\"type\": \"line\", \"points\": [[408, 456], [625, 365]]}",
+   "geometry": {
+    "type": "line",
+    "coordinates": [
+     [
+      591.19,
+      401.28
+     ],
+     [
+      905.62,
+      321.2
+     ]
+    ]
+   }
+  },
+  {
+   "event_id": "MF0063",
+   "model": "/Users/lukaka/models/mlx-community/Qwen3.5-9B-4bit",
+   "raw": "{\"type\": \"line\", \"points\": [[325, 650], [350, 750], [375, 850], [400, 950]]}",
+   "geometry": {
+    "type": "line",
+    "coordinates": [
+     [
+      191.1,
+      497.9
+     ],
+     [
+      205.8,
+      574.5
+     ],
+     [
+      220.5,
+      651.1
+     ],
+     [
+      235.2,
+      727.7
+     ]
+    ]
+   }
+  },
+  {
+   "event_id": "MF0064",
+   "model": "/Users/lukaka/models/mlx-community/Qwen3.5-9B-4bit",
+   "raw": "```json\n{\n  \"type\": \"box\",\n  \"bbox\": [\n    350,\n    450,\n    500,\n    550\n  ]\n}\n```",
+   "geometry": {
+    "type": "polygon",
+    "coordinates": [
+     [
+      205.8,
+      344.7
+     ],
+     [
+      294.0,
+      344.7
+     ],
+     [
+      294.0,
+      421.3
+     ],
+     [
+      205.8,
+      421.3
+     ]
+    ]
+   }
+  },
+  {
+   "event_id": "MF0067",
+   "model": "/Users/lukaka/models/mlx-community/Qwen3.5-9B-4bit",
+   "raw": "```json\n[\n\t{\"type\": \"box\", \"bbox\": [250, 450, 450, 650]}\n]\n```",
+   "geometry": {
+    "type": "polygon",
+    "coordinates": [
+     [
+      288.75,
+      279.9
+     ],
+     [
+      519.75,
+      279.9
+     ],
+     [
+      519.75,
+      404.3
+     ],
+     [
+      288.75,
+      404.3
+     ]
+    ]
+   }
+  },
+  {
+   "event_id": "MF0069",
+   "model": "/Users/lukaka/models/mlx-community/Qwen3.5-9B-4bit",
+   "raw": "{\"type\": \"line\", \"points\": [[158, 215], [452, 283]]}",
+   "geometry": {
+    "type": "line",
+    "coordinates": [
+     [
+      161.0,
+      175.22
+     ],
+     [
+      460.59,
+      230.64
+     ]
+    ]
+   }
+  },
+  {
+   "event_id": "MF0070",
+   "model": "/Users/lukaka/models/mlx-community/Qwen3.5-9B-4bit",
+   "raw": "```json\n{\n  \"type\": \"line\",\n  \"points\": [\n    [462, 650],\n    [500, 700],\n    [550, 750],\n    [600, 800],\n    [650, 850],\n    [700, 900],\n    [750, 950]\n  ]\n}\n```",
+   "geometry": {
+    "type": "line",
+    "coordinates": [
+     [
+      470.78,
+      529.75
+     ],
+     [
+      509.5,
+      570.5
+     ],
+     [
+      560.45,
+      611.25
+     ],
+     [
+      611.4,
+      652.0
+     ],
+     [
+      662.35,
+      692.75
+     ],
+     [
+      713.3,
+      733.5
+     ],
+     [
+      764.25,
+      774.25
+     ]
+    ]
+   }
+  },
+  {
+   "event_id": "MF0072",
+   "model": "/Users/lukaka/models/mlx-community/Qwen3.5-9B-4bit",
+   "raw": "{\"type\": \"box\", \"bbox\": [485, 250, 565, 315]}",
+   "geometry": {
+    "type": "polygon",
+    "coordinates": [
+     [
+      494.21,
+      203.75
+     ],
+     [
+      575.73,
+      203.75
+     ],
+     [
+      575.73,
+      256.72
+     ],
+     [
+      494.21,
+      256.72
+     ]
+    ]
+   }
+  },
+  {
+   "event_id": "MF0074",
+   "model": "/Users/lukaka/models/mlx-community/Qwen3.5-9B-4bit",
+   "raw": "{\"type\": \"box\", \"bbox\": [286, 755, 365, 815]}",
+   "geometry": {
+    "type": "polygon",
+    "coordinates": [
+     [
+      550.26,
+      1497.92
+     ],
+     [
+      702.26,
+      1497.92
+     ],
+     [
+      702.26,
+      1616.96
+     ],
+     [
+      550.26,
+      1616.96
+     ]
+    ]
+   }
+  },
+  {
+   "event_id": "MF0075",
+   "model": "/Users/lukaka/models/mlx-community/Qwen3.5-9B-4bit",
+   "raw": "{\"type\": \"box\", \"bbox\": [850, 350, 950, 450]}",
+   "geometry": {
+    "type": "polygon",
+    "coordinates": [
+     [
+      1635.4,
+      694.4
+     ],
+     [
+      1827.8,
+      694.4
+     ],
+     [
+      1827.8,
+      892.8
+     ],
+     [
+      1635.4,
+      892.8
+     ]
+    ]
+   }
+  },
+  {
+   "event_id": "MF0077",
+   "model": "/Users/lukaka/models/mlx-community/Qwen3.5-9B-4bit",
+   "raw": "```json\n{\n  \"type\": \"box\",\n  \"bbox\": [\n    355,\n    450,\n    550,\n    550\n  ]\n}\n```",
+   "geometry": {
+    "type": "polygon",
+    "coordinates": [
+     [
+      602.44,
+      590.4
+     ],
+     [
+      933.35,
+      590.4
+     ],
+     [
+      933.35,
+      721.6
+     ],
+     [
+      602.44,
+      721.6
+     ]
+    ]
+   }
+  },
+  {
+   "event_id": "MF0078",
+   "model": "/Users/lukaka/models/mlx-community/Qwen3.5-9B-4bit",
+   "raw": "```json\n{\n  \"points\": [\n    {\"x_2d\": 682, \"y_2d\": 400},\n    {\"x_2d\": 682, \"y_2d\": 450}\n  ]\n}\n```",
+   "geometry": null,
+   "error": "unknown answer type ''"
+  },
+  {
+   "event_id": "MF0080",
+   "model": "/Users/lukaka/models/mlx-community/Qwen3.5-9B-4bit",
+   "raw": "```json\n{\n  \"type\": \"box\",\n  \"bbox\": [\n    650,\n    550,\n    950,\n    650\n  ]\n}\n```",
+   "geometry": {
+    "type": "polygon",
+    "coordinates": [
+     [
+      1103.05,
+      721.6
+     ],
+     [
+      1612.15,
+      721.6
+     ],
+     [
+      1612.15,
+      852.8
+     ],
+     [
+      1103.05,
+      852.8
+     ]
+    ]
+   }
+  },
+  {
+   "event_id": "MF0081",
+   "geometry": {
+    "type": "point",
+    "coordinates": [
+     [
+      2002.6,
+      777.6
+     ]
+    ]
+   },
+   "diag_native": "point_2d"
+  },
+  {
+   "event_id": "MF0082",
+   "geometry": {
+    "type": "point",
+    "coordinates": [
+     [
+      2002.6,
+      656.64
+     ]
+    ]
+   },
+   "diag_native": "point_2d"
+  },
+  {
+   "event_id": "MF0083",
+   "model": "/Users/lukaka/models/mlx-community/Qwen3.5-9B-4bit",
+   "raw": "{\"type\": \"box\", \"bbox\": [555, 15, 750, 50]}",
+   "geometry": {
+    "type": "polygon",
+    "coordinates": [
+     [
+      1307.58,
+      25.92
+     ],
+     [
+      1767.0,
+      25.92
+     ],
+     [
+      1767.0,
+      86.4
+     ],
+     [
+      1307.58,
+      86.4
+     ]
+    ]
+   }
+  },
+  {
+   "event_id": "MF0101",
+   "model": "/Users/lukaka/models/mlx-community/Qwen3.5-9B-4bit",
+   "raw": "{\"type\": \"box\", \"bbox\": [565, 285, 695, 385]}",
+   "geometry": {
+    "type": "polygon",
+    "coordinates": [
+     [
+      594.94,
+      583.68
+     ],
+     [
+      731.83,
+      583.68
+     ],
+     [
+      731.83,
+      788.48
+     ],
+     [
+      594.94,
+      788.48
+     ]
+    ]
+   }
+  },
+  {
+   "event_id": "MF0103",
+   "model": "/Users/lukaka/models/mlx-community/Qwen3.5-9B-4bit",
+   "raw": "{\"type\": \"point\", \"points\": [[666, 865]]}",
+   "geometry": null,
+   "error": "unknown answer type 'point'"
+  },
+  {
+   "event_id": "MF0104",
+   "model": "/Users/lukaka/models/mlx-community/Qwen3.5-9B-4bit",
+   "raw": "{\"type\": \"box\", \"bbox\": [555, 285, 685, 350]}",
+   "geometry": {
+    "type": "polygon",
+    "coordinates": [
+     [
+      584.41,
+      583.68
+     ],
+     [
+      721.3,
+      583.68
+     ],
+     [
+      721.3,
+      716.8
+     ],
+     [
+      584.41,
+      716.8
+     ]
+    ]
+   }
+  },
+  {
+   "event_id": "MF0114",
+   "model": "/Users/lukaka/models/mlx-community/Qwen3.5-9B-4bit",
+   "raw": "{\"type\": \"line\", \"points\": [[450, 800], [650, 650]]}",
+   "geometry": {
+    "type": "line",
+    "coordinates": [
+     [
+      1060.2,
+      1382.4
+     ],
+     [
+      1531.4,
+      1123.2
+     ]
+    ]
+   }
+  },
+  {
+   "event_id": "MF0117",
+   "model": "/Users/lukaka/models/mlx-community/Qwen3.5-9B-4bit",
+   "raw": "```json\n[\n\t{\"type\": \"box\", \"bbox\": [655, 350, 750, 450]}\n]\n```",
+   "geometry": {
+    "type": "polygon",
+    "coordinates": [
+     [
+      949.1,
+      308.0
+     ],
+     [
+      1086.75,
+      308.0
+     ],
+     [
+      1086.75,
+      396.0
+     ],
+     [
+      949.1,
+      396.0
+     ]
+    ]
+   }
+  },
+  {
+   "event_id": "MF0118",
+   "geometry": {
+    "type": "point",
+    "coordinates": [
+     [
+      507.15,
+      140.8
+     ]
+    ]
+   },
+   "diag_native": "point_2d"
+  },
+  {
+   "event_id": "MF0120",
+   "model": "/Users/lukaka/models/mlx-community/Qwen3.5-9B-4bit",
+   "raw": "```json\n{\n  \"type\": \"box\",\n  \"bbox\": [\n    250,\n    450,\n    450,\n    550\n  ]\n}\n```",
+   "geometry": {
+    "type": "polygon",
+    "coordinates": [
+     [
+      147.0,
+      344.7
+     ],
+     [
+      264.6,
+      344.7
+     ],
+     [
+      264.6,
+      421.3
+     ],
+     [
+      147.0,
+      421.3
+     ]
+    ]
+   }
+  },
+  {
+   "event_id": "MF0121",
+   "model": "/Users/lukaka/models/mlx-community/Qwen3.5-9B-4bit",
+   "raw": "{\"type\": \"box\", \"bbox\": [350, 400, 450, 500]}",
+   "geometry": {
+    "type": "polygon",
+    "coordinates": [
+     [
+      450.8,
+      554.8
+     ],
+     [
+      579.6,
+      554.8
+     ],
+     [
+      579.6,
+      693.5
+     ],
+     [
+      450.8,
+      693.5
+     ]
+    ]
+   }
+  },
+  {
+   "event_id": "MF0126",
+   "model": "/Users/lukaka/models/mlx-community/Qwen3.5-9B-4bit",
+   "raw": "{\"type\": \"box\", \"bbox\": [552, 155, 685, 215]}",
+   "geometry": {
+    "type": "polygon",
+    "coordinates": [
+     [
+      718.7,
+      201.81
+     ],
+     [
+      891.87,
+      201.81
+     ],
+     [
+      891.87,
+      279.93
+     ],
+     [
+      718.7,
+      279.93
+     ]
+    ]
+   }
+  },
+  {
+   "event_id": "MF0127",
+   "model": "/Users/lukaka/models/mlx-community/Qwen3.5-9B-4bit",
+   "raw": "{\"type\": \"box\", \"bbox\": [585, 655, 685, 715]}",
+   "geometry": {
+    "type": "polygon",
+    "coordinates": [
+     [
+      924.88,
+      1264.15
+     ],
+     [
+      1082.98,
+      1264.15
+     ],
+     [
+      1082.98,
+      1379.95
+     ],
+     [
+      924.88,
+      1379.95
+     ]
+    ]
+   }
+  },
+  {
+   "event_id": "MF0131",
+   "model": "/Users/lukaka/models/mlx-community/Qwen3.5-9B-4bit",
+   "raw": "{\"type\": \"line\", \"points\": [[650, 550], [550, 650]]}",
+   "geometry": {
+    "type": "line",
+    "coordinates": [
+     [
+      1131.0,
+      915.2
+     ],
+     [
+      957.0,
+      1081.6
+     ]
+    ]
+   }
+  },
+  {
+   "event_id": "MF0135",
+   "model": "/Users/lukaka/models/mlx-community/Qwen3.5-9B-4bit",
+   "raw": "{\"type\": \"box\", \"bbox\": [250, 650, 450, 850]}",
+   "geometry": {
+    "type": "polygon",
+    "coordinates": [
+     [
+      481.0,
+      1289.6
+     ],
+     [
+      865.8,
+      1289.6
+     ],
+     [
+      865.8,
+      1686.4
+     ],
+     [
+      481.0,
+      1686.4
+     ]
+    ]
+   }
+  },
+  {
+   "event_id": "MF0136",
+   "model": "/Users/lukaka/models/mlx-community/Qwen3.5-9B-4bit",
+   "raw": "{\"type\": \"box\", \"bbox\": [200, 750, 350, 850]}",
+   "geometry": {
+    "type": "polygon",
+    "coordinates": [
+     [
+      384.8,
+      1488.0
+     ],
+     [
+      673.4,
+      1488.0
+     ],
+     [
+      673.4,
+      1686.4
+     ],
+     [
+      384.8,
+      1686.4
+     ]
+    ]
+   }
+  },
+  {
+   "event_id": "MF0138",
+   "model": "/Users/lukaka/models/mlx-community/Qwen3.5-9B-4bit",
+   "raw": "{\"type\": \"line\", \"points\": [[485, 545], [550, 580]]}",
+   "geometry": {
+    "type": "line",
+    "coordinates": [
+     [
+      611.1,
+      416.93
+     ],
+     [
+      693.0,
+      443.7
+     ]
+    ]
+   }
+  },
+  {
+   "event_id": "NC-EPI-001",
+   "geometry": {
+    "type": "polygon",
+    "coordinates": [
+     [
+      1550.09,
+      1023.79
+     ],
+     [
+      1900.79,
+      1023.79
+     ],
+     [
+      1900.79,
+      1346.22
+     ],
+     [
+      1550.09,
+      1346.22
+     ]
+    ]
+   },
+   "diag_native": "bbox_2d"
+  },
+  {
+   "event_id": "NC-EPI-002",
+   "model": "/Users/lukaka/models/mlx-community/Qwen3.5-9B-4bit",
+   "raw": "```json\n{\"type\": \"box\", \"bbox\": [500, 450, 600, 550]}\n```",
+   "geometry": {
+    "type": "polygon",
+    "coordinates": [
+     [
+      1753.5,
+      1495.8
+     ],
+     [
+      2104.2,
+      1495.8
+     ],
+     [
+      2104.2,
+      1828.2
+     ],
+     [
+      1753.5,
+      1828.2
+     ]
+    ]
+   }
+  },
+  {
+   "event_id": "NC-EPI-004",
+   "geometry": {
+    "type": "polygon",
+    "coordinates": [
+     [
+      2262.01,
+      2313.5
+     ],
+     [
+      2682.86,
+      2313.5
+     ],
+     [
+      2682.86,
+      2592.72
+     ],
+     [
+      2262.01,
+      2592.72
+     ]
+    ]
+   },
+   "diag_native": "bbox_2d"
+  },
+  {
+   "event_id": "NC-EPI-005",
+   "geometry": {
+    "type": "polygon",
+    "coordinates": [
+     [
+      1911.32,
+      1479.18
+     ],
+     [
+      2104.2,
+      1479.18
+     ],
+     [
+      2104.2,
+      1578.9
+     ],
+     [
+      1911.32,
+      1578.9
+     ]
+    ]
+   },
+   "diag_native": "bbox_2d"
+  },
+  {
+   "event_id": "NC-EPI-006",
+   "geometry": {
+    "type": "polygon",
+    "coordinates": [
+     [
+      1248.49,
+      1283.06
+     ],
+     [
+      1529.05,
+      1283.06
+     ],
+     [
+      1529.05,
+      1515.74
+     ],
+     [
+      1248.49,
+      1515.74
+     ]
+    ]
+   },
+   "diag_native": "bbox_2d"
+  },
+  {
+   "event_id": "NC-EPI-007",
+   "geometry": {
+    "type": "polygon",
+    "coordinates": [
+     [
+      1059.11,
+      1279.74
+     ],
+     [
+      1227.45,
+      1279.74
+     ],
+     [
+      1227.45,
+      1495.8
+     ],
+     [
+      1059.11,
+      1495.8
+     ]
+    ]
+   },
+   "diag_native": "bbox_2d"
+  },
+  {
+   "event_id": "NC-EPI-009",
+   "geometry": {
+    "type": "polygon",
+    "coordinates": [
+     [
+      1914.82,
+      1512.42
+     ],
+     [
+      2090.17,
+      1512.42
+     ],
+     [
+      2090.17,
+      1715.18
+     ],
+     [
+      1914.82,
+      1715.18
+     ]
+    ]
+   },
+   "diag_native": "bbox_2d"
+  },
+  {
+   "event_id": "NC-EPI-010",
+   "model": "/Users/lukaka/models/mlx-community/Qwen3.5-9B-4bit",
+   "raw": "{\"type\": \"line\", \"points\": [[682, 455], [755, 385]]}",
+   "geometry": {
+    "type": "line",
+    "coordinates": [
+     [
+      2391.77,
+      1512.42
+     ],
+     [
+      2647.79,
+      1279.74
+     ]
+    ]
+   }
+  },
+  {
+   "event_id": "NC-EPI-011",
+   "model": "/Users/lukaka/models/mlx-community/Qwen3.5-9B-4bit",
+   "raw": "{\"type\": \"line\", \"points\": [[542, 275], [542, 340]]}",
+   "geometry": {
+    "type": "line",
+    "coordinates": [
+     [
+      1900.79,
+      914.1
+     ],
+     [
+      1900.79,
+      1130.16
+     ]
+    ]
+   }
+  },
+  {
+   "event_id": "NC-EPI-012",
+   "model": "/Users/lukaka/models/mlx-community/Qwen3.5-9B-4bit",
+   "raw": "{\"type\": \"box\", \"bbox\": [285, 254, 356, 281]}",
+   "geometry": {
+    "type": "polygon",
+    "coordinates": [
+     [
+      999.5,
+      844.3
+     ],
+     [
+      1248.49,
+      844.3
+     ],
+     [
+      1248.49,
+      934.04
+     ],
+     [
+      999.5,
+      934.04
+     ]
+    ]
+   }
+  },
+  {
+   "event_id": "NC-EPI-013",
+   "model": "/Users/lukaka/models/mlx-community/Qwen3.5-9B-4bit",
+   "raw": "{\"type\": \"box\", \"bbox\": [485, 445, 615, 525]}",
+   "geometry": {
+    "type": "polygon",
+    "coordinates": [
+     [
+      1700.89,
+      1479.18
+     ],
+     [
+      2156.81,
+      1479.18
+     ],
+     [
+      2156.81,
+      1745.1
+     ],
+     [
+      1700.89,
+      1745.1
+     ]
+    ]
+   }
+  },
+  {
+   "event_id": "NC-EPI-016",
+   "geometry": {
+    "type": "polygon",
+    "coordinates": [
+     [
+      2095.85,
+      262.08
+     ],
+     [
+      2427.21,
+      262.08
+     ],
+     [
+      2427.21,
+      950.04
+     ],
+     [
+      2095.85,
+      950.04
+     ]
+    ]
+   },
+   "diag_native": "bbox_2d"
+  },
+  {
+   "event_id": "NC-SF-005",
+   "geometry": {
+    "type": "polygon",
+    "coordinates": [
+     [
+      750.0,
+      239.4
+     ],
+     [
+      1350.0,
+      239.4
+     ],
+     [
+      1350.0,
+      598.5
+     ],
+     [
+      750.0,
+      598.5
+     ]
+    ]
+   },
+   "diag_native": "bbox_2d"
+  },
+  {
+   "event_id": "NC-SF-006",
+   "model": "/Users/lukaka/models/mlx-community/Qwen3.5-9B-4bit",
+   "raw": "{\"type\": \"box\", \"bbox\": [486, 465, 580, 535]}",
+   "geometry": {
+    "type": "polygon",
+    "coordinates": [
+     [
+      1458.0,
+      1113.21
+     ],
+     [
+      1740.0,
+      1113.21
+     ],
+     [
+      1740.0,
+      1280.79
+     ],
+     [
+      1458.0,
+      1280.79
+     ]
+    ]
+   }
+  },
+  {
+   "event_id": "NC-SF-007",
+   "model": "/Users/lukaka/models/mlx-community/Qwen3.5-9B-4bit",
+   "raw": "{\"type\": \"box\", \"bbox\": [486, 465, 582, 515]}",
+   "geometry": {
+    "type": "polygon",
+    "coordinates": [
+     [
+      1458.0,
+      1113.21
+     ],
+     [
+      1746.0,
+      1113.21
+     ],
+     [
+      1746.0,
+      1232.91
+     ],
+     [
+      1458.0,
+      1232.91
+     ]
+    ]
+   }
+  },
+  {
+   "event_id": "NC-SF-008",
+   "model": "/Users/lukaka/models/mlx-community/Qwen3.5-9B-4bit",
+   "raw": "{\"type\": \"box\", \"bbox\": [600, 180, 780, 280]}",
+   "geometry": {
+    "type": "polygon",
+    "coordinates": [
+     [
+      1800.0,
+      430.92
+     ],
+     [
+      2340.0,
+      430.92
+     ],
+     [
+      2340.0,
+      670.32
+     ],
+     [
+      1800.0,
+      670.32
+     ]
+    ]
+   }
+  },
+  {
+   "event_id": "NC-SF-009",
+   "model": "/Users/lukaka/models/mlx-community/Qwen3.5-9B-4bit",
+   "raw": "{\"type\": \"box\", \"bbox\": [855, 300, 940, 400]}",
+   "geometry": {
+    "type": "polygon",
+    "coordinates": [
+     [
+      2565.0,
+      718.2
+     ],
+     [
+      2820.0,
+      718.2
+     ],
+     [
+      2820.0,
+      957.6
+     ],
+     [
+      2565.0,
+      957.6
+     ]
+    ]
+   }
+  },
+  {
+   "event_id": "NC-SF-010",
+   "geometry": {
+    "type": "polygon",
+    "coordinates": [
+     [
+      1668.0,
+      849.87
+     ],
+     [
+      1800.0,
+      849.87
+     ],
+     [
+      1800.0,
+      1316.7
+     ],
+     [
+      1668.0,
+      1316.7
+     ]
+    ]
+   },
+   "diag_native": "bbox_2d"
+  },
+  {
+   "event_id": "NC-SF-011",
+   "geometry": {
+    "type": "polygon",
+    "coordinates": [
+     [
+      30.0,
+      23.94
+     ],
+     [
+      2967.0,
+      23.94
+     ],
+     [
+      2967.0,
+      2367.67
+     ],
+     [
+      30.0,
+      2367.67
+     ]
+    ]
+   },
+   "diag_native": "bbox_2d"
+  },
+  {
+   "event_id": "NC-SF-012",
+   "geometry": {
+    "type": "polygon",
+    "coordinates": [
+     [
+      135.0,
+      239.4
+     ],
+     [
+      300.0,
+      239.4
+     ],
+     [
+      300.0,
+      478.8
+     ],
+     [
+      135.0,
+      478.8
+     ]
+    ]
+   },
+   "diag_native": "bbox_2d"
+  },
+  {
+   "event_id": "NC-WW1-001",
+   "model": "/Users/lukaka/models/mlx-community/Qwen3.5-9B-4bit",
+   "raw": "{\"type\": \"box\", \"bbox\": [600, 450, 750, 550]}",
+   "geometry": {
+    "type": "polygon",
+    "coordinates": [
+     [
+      1029.6,
+      614.25
+     ],
+     [
+      1287.0,
+      614.25
+     ],
+     [
+      1287.0,
+      750.75
+     ],
+     [
+      1029.6,
+      750.75
+     ]
+    ]
+   }
+  },
+  {
+   "event_id": "NC-WW1-005",
+   "model": "/Users/lukaka/models/mlx-community/Qwen3.5-9B-4bit",
+   "raw": "{\"type\": \"line\", \"points\": [[150, 250], [250, 250], [250, 450], [450, 450], [450, 650], [650, 650], [650, 850], [850, 850], [850, 1000], [1000, 1000], [1000, 850], [850, 850], [850, 650], [650, 650], [650, 450], [450, 450], [450, 250], [250, 250], [150, 250]]}",
+   "geometry": {
+    "type": "line",
+    "coordinates": [
+     [
+      257.4,
+      341.25
+     ],
+     [
+      429.0,
+      341.25
+     ],
+     [
+      429.0,
+      614.25
+     ],
+     [
+      772.2,
+      614.25
+     ],
+     [
+      772.2,
+      887.25
+     ],
+     [
+      1115.4,
+      887.25
+     ],
+     [
+      1115.4,
+      1160.25
+     ],
+     [
+      1458.6,
+      1160.25
+     ],
+     [
+      1458.6,
+      1365.0
+     ],
+     [
+      1716.0,
+      1365.0
+     ],
+     [
+      1716.0,
+      1160.25
+     ],
+     [
+      1458.6,
+      1160.25
+     ],
+     [
+      1458.6,
+      887.25
+     ],
+     [
+      1115.4,
+      887.25
+     ],
+     [
+      1115.4,
+      614.25
+     ],
+     [
+      772.2,
+      614.25
+     ],
+     [
+      772.2,
+      341.25
+     ],
+     [
+      429.0,
+      341.25
+     ],
+     [
+      257.4,
+      341.25
+     ]
+    ]
+   }
+  },
+  {
+   "event_id": "NC-WW1-007",
+   "model": "/Users/lukaka/models/mlx-community/Qwen3.5-9B-4bit",
+   "raw": "{\"type\": \"box\", \"bbox\": [555, 716, 712, 812]}",
+   "geometry": {
+    "type": "polygon",
+    "coordinates": [
+     [
+      952.38,
+      1110.52
+     ],
+     [
+      1221.79,
+      1110.52
+     ],
+     [
+      1221.79,
+      1259.41
+     ],
+     [
+      952.38,
+      1259.41
+     ]
+    ]
+   }
+  },
+  {
+   "event_id": "NC-WW1-010",
+   "model": "/Users/lukaka/models/mlx-community/Qwen3.5-9B-4bit",
+   "raw": "```json\n{\"type\": \"box\", \"bbox\": [255, 550, 450, 750]}\n```",
+   "geometry": {
+    "type": "polygon",
+    "coordinates": [
+     [
+      437.58,
+      853.05
+     ],
+     [
+      772.2,
+      853.05
+     ],
+     [
+      772.2,
+      1163.25
+     ],
+     [
+      437.58,
+      1163.25
+     ]
+    ]
+   }
+  },
+  {
+   "event_id": "NC-WW1-011",
+   "geometry": {
+    "type": "polygon",
+    "coordinates": [
+     [
+      12.24,
+      18.15
+     ],
+     [
+      1224.0,
+      18.15
+     ],
+     [
+      1224.0,
+      1815.0
+     ],
+     [
+      12.24,
+      1815.0
+     ]
+    ]
+   },
+   "diag_native": "bbox_2d"
+  },
+  {
+   "event_id": "NC-WW1-014",
+   "model": "/Users/lukaka/models/mlx-community/Qwen3.5-9B-4bit",
+   "raw": "{\"type\": \"box\", \"bbox\": [552, 685, 715, 812]}",
+   "geometry": {
+    "type": "polygon",
+    "coordinates": [
+     [
+      895.9,
+      1263.83
+     ],
+     [
+      1160.44,
+      1263.83
+     ],
+     [
+      1160.44,
+      1498.14
+     ],
+     [
+      895.9,
+      1498.14
+     ]
+    ]
+   }
+  },
+  {
+   "event_id": "NC-WW1-017",
+   "geometry": {
+    "type": "polygon",
+    "coordinates": [
+     [
+      576.16,
+      654.98
+     ],
+     [
+      730.35,
+      654.98
+     ],
+     [
+      730.35,
+      830.25
+     ],
+     [
+      576.16,
+      830.25
+     ]
+    ]
+   },
+   "diag_native": "bbox_2d"
+  },
+  {
+   "event_id": "NC-WW1-020",
+   "model": "/Users/lukaka/models/mlx-community/Qwen3.5-9B-4bit",
+   "raw": "```json\n{\"type\": \"box\", \"bbox\": [709, 550, 950, 750]}\n```",
+   "geometry": {
+    "type": "polygon",
+    "coordinates": [
+     [
+      1150.71,
+      775.5
+     ],
+     [
+      1541.85,
+      775.5
+     ],
+     [
+      1541.85,
+      1057.5
+     ],
+     [
+      1150.71,
+      1057.5
+     ]
+    ]
+   }
+  },
+  {
+   "event_id": "NC-WW1-021",
+   "model": "/Users/lukaka/models/mlx-community/Qwen3.5-9B-4bit",
+   "raw": "{\"type\": \"box\", \"bbox\": [819, 415, 999, 520]}",
+   "geometry": {
+    "type": "polygon",
+    "coordinates": [
+     [
+      1329.24,
+      585.15
+     ],
+     [
+      1621.38,
+      585.15
+     ],
+     [
+      1621.38,
+      733.2
+     ],
+     [
+      1329.24,
+      733.2
+     ]
+    ]
+   }
+  },
+  {
+   "event_id": "NC-WW1-024",
+   "model": "/Users/lukaka/models/mlx-community/Qwen3.5-9B-4bit",
+   "raw": "{\"type\": \"box\", \"bbox\": [352, 352, 488, 488]}",
+   "geometry": {
+    "type": "polygon",
+    "coordinates": [
+     [
+      604.03,
+      300.96
+     ],
+     [
+      837.41,
+      300.96
+     ],
+     [
+      837.41,
+      417.24
+     ],
+     [
+      604.03,
+      417.24
+     ]
+    ]
+   }
+  },
+  {
+   "event_id": "NC-WW1-025",
+   "model": "/Users/lukaka/models/mlx-community/Qwen3.5-9B-4bit",
+   "raw": "{\"type\": \"line\", \"points\": [[200, 350], [350, 350]]}",
+   "geometry": {
+    "type": "line",
+    "coordinates": [
+     [
+      343.2,
+      299.25
+     ],
+     [
+      600.6,
+      299.25
+     ]
+    ]
+   }
+  },
+  {
+   "event_id": "NC-WW1-027",
+   "model": "/Users/lukaka/models/mlx-community/Qwen3.5-9B-4bit",
+   "raw": "{\"type\": \"box\", \"bbox\": [555, 350, 750, 450]}",
+   "geometry": {
+    "type": "polygon",
+    "coordinates": [
+     [
+      599.4,
+      651.0
+     ],
+     [
+      810.0,
+      651.0
+     ],
+     [
+      810.0,
+      837.0
+     ],
+     [
+      599.4,
+      837.0
+     ]
+    ]
+   }
+  },
+  {
+   "event_id": "NC-WW1-028",
+   "model": "/Users/lukaka/models/mlx-community/Qwen3.5-9B-4bit",
+   "raw": "{\"type\": \"box\", \"bbox\": [750, 550, 950, 750]}",
+   "geometry": {
+    "type": "polygon",
+    "coordinates": [
+     [
+      810.0,
+      1023.0
+     ],
+     [
+      1026.0,
+      1023.0
+     ],
+     [
+      1026.0,
+      1395.0
+     ],
+     [
+      810.0,
+      1395.0
+     ]
+    ]
+   }
+  },
+  {
+   "event_id": "NC-WW1-031",
+   "model": "/Users/lukaka/models/mlx-community/Qwen3.5-9B-4bit",
+   "raw": "{\"type\": \"box\", \"bbox\": [452, 355, 750, 450]}",
+   "geometry": {
+    "type": "polygon",
+    "coordinates": [
+     [
+      702.41,
+      774.25
+     ],
+     [
+      1165.5,
+      774.25
+     ],
+     [
+      1165.5,
+      981.45
+     ],
+     [
+      702.41,
+      981.45
+     ]
+    ]
+   }
+  },
+  {
+   "event_id": "NC-WW1-032",
+   "model": "/Users/lukaka/models/mlx-community/Qwen3.5-9B-4bit",
+   "raw": "```json\n{\"type\": \"box\", \"bbox\": [255, 650, 450, 750]}\n```",
+   "geometry": {
+    "type": "polygon",
+    "coordinates": [
+     [
+      396.27,
+      1417.65
+     ],
+     [
+      699.3,
+      1417.65
+     ],
+     [
+      699.3,
+      1635.75
+     ],
+     [
+      396.27,
+      1635.75
+     ]
+    ]
+   }
+  },
+  {
+   "event_id": "NC-WW1-034",
+   "model": "/Users/lukaka/models/mlx-community/Qwen3.5-9B-4bit",
+   "raw": "```json\n{\"type\": \"box\", \"bbox\": [550, 350, 650, 450]}\n```",
+   "geometry": {
+    "type": "polygon",
+    "coordinates": [
+     [
+      854.7,
+      763.35
+     ],
+     [
+      1010.1,
+      763.35
+     ],
+     [
+      1010.1,
+      981.45
+     ],
+     [
+      854.7,
+      981.45
+     ]
+    ]
+   }
+  },
+  {
+   "event_id": "NC-WW1-036",
+   "model": "/Users/lukaka/models/mlx-community/Qwen3.5-9B-4bit",
+   "raw": "{\n  \"type\": \"box\",\n  \"bbox\": [\n    450,\n    450,\n    650,\n    650\n  ]\n}",
+   "geometry": {
+    "type": "polygon",
+    "coordinates": [
+     [
+      722.25,
+      677.7
+     ],
+     [
+      1043.25,
+      677.7
+     ],
+     [
+      1043.25,
+      978.9
+     ],
+     [
+      722.25,
+      978.9
+     ]
+    ]
+   }
+  },
+  {
+   "event_id": "NC-WW1-040",
+   "model": "/Users/lukaka/models/mlx-community/Qwen3.5-9B-4bit",
+   "raw": "{\"type\": \"box\", \"bbox\": [10, 100, 250, 250]}",
+   "geometry": {
+    "type": "polygon",
+    "coordinates": [
+     [
+      16.05,
+      150.6
+     ],
+     [
+      401.25,
+      150.6
+     ],
+     [
+      401.25,
+      376.5
+     ],
+     [
+      16.05,
+      376.5
+     ]
+    ]
+   }
+  },
+  {
+   "event_id": "NC-WW1-041",
+   "model": "/Users/lukaka/models/mlx-community/Qwen3.5-9B-4bit",
+   "raw": "{\"type\": \"box\", \"bbox\": [352, 335, 512, 455]}",
+   "geometry": {
+    "type": "polygon",
+    "coordinates": [
+     [
+      371.71,
+      494.46
+     ],
+     [
+      540.67,
+      494.46
+     ],
+     [
+      540.67,
+      671.58
+     ],
+     [
+      371.71,
+      671.58
+     ]
+    ]
+   }
+  },
+  {
+   "event_id": "NC-WW1-042",
+   "model": "/Users/lukaka/models/mlx-community/Qwen3.5-9B-4bit",
+   "raw": "{\"type\": \"line\", \"points\": [[400, 350], [650, 550]]}",
+   "geometry": {
+    "type": "line",
+    "coordinates": [
+     [
+      422.4,
+      516.6
+     ],
+     [
+      686.4,
+      811.8
+     ]
+    ]
+   }
+  },
+  {
+   "event_id": "NC-WW1-043",
+   "model": "/Users/lukaka/models/mlx-community/Qwen3.5-9B-4bit",
+   "raw": "{\"type\": \"box\", \"bbox\": [155, 155, 250, 250]}",
+   "geometry": {
+    "type": "polygon",
+    "coordinates": [
+     [
+      265.98,
+      313.88
+     ],
+     [
+      429.0,
+      313.88
+     ],
+     [
+      429.0,
+      506.25
+     ],
+     [
+      265.98,
+      506.25
+     ]
+    ]
+   }
+  },
+  {
+   "event_id": "NC-WW1-046",
+   "model": "/Users/lukaka/models/mlx-community/Qwen3.5-9B-4bit",
+   "raw": "{\"type\": \"box\", \"bbox\": [315, 450, 450, 550]}",
+   "geometry": {
+    "type": "polygon",
+    "coordinates": [
+     [
+      540.54,
+      911.25
+     ],
+     [
+      772.2,
+      911.25
+     ],
+     [
+      772.2,
+      1113.75
+     ],
+     [
+      540.54,
+      1113.75
+     ]
+    ]
+   }
+  },
+  {
+   "event_id": "NC-WW1-048",
+   "model": "/Users/lukaka/models/mlx-community/Qwen3.5-9B-4bit",
+   "raw": "{\"type\": \"box\", \"bbox\": [452, 655, 655, 785]}",
+   "geometry": {
+    "type": "polygon",
+    "coordinates": [
+     [
+      766.14,
+      819.4
+     ],
+     [
+      1110.23,
+      819.4
+     ],
+     [
+      1110.23,
+      982.03
+     ],
+     [
+      766.14,
+      982.03
+     ]
+    ]
+   }
+  },
+  {
+   "event_id": "NC-WW1-049",
+   "model": "/Users/lukaka/models/mlx-community/Qwen3.5-9B-4bit",
+   "raw": "{\"type\": \"box\", \"bbox\": [415, 425, 515, 525]}",
+   "geometry": {
+    "type": "polygon",
+    "coordinates": [
+     [
+      703.43,
+      531.67
+     ],
+     [
+      872.93,
+      531.67
+     ],
+     [
+      872.93,
+      656.77
+     ],
+     [
+      703.43,
+      656.77
+     ]
+    ]
+   }
+  },
+  {
+   "event_id": "NC-WW1-052",
+   "model": "/Users/lukaka/models/mlx-community/Qwen3.5-9B-4bit",
+   "raw": "{\"type\": \"box\", \"bbox\": [250, 515, 350, 580]}",
+   "geometry": {
+    "type": "polygon",
+    "coordinates": [
+     [
+      399.0,
+      1331.79
+     ],
+     [
+      558.6,
+      1331.79
+     ],
+     [
+      558.6,
+      1499.88
+     ],
+     [
+      399.0,
+      1499.88
+     ]
+    ]
+   }
+  },
+  {
+   "event_id": "NC-WW1-054",
+   "geometry": {
+    "type": "polygon",
+    "coordinates": [
+     [
+      1105.65,
+      448.2
+     ],
+     [
+      1445.85,
+      448.2
+     ],
+     [
+      1445.85,
+      547.8
+     ],
+     [
+      1105.65,
+      547.8
+     ]
+    ]
+   },
+   "diag_native": "bbox_2d"
+  },
+  {
+   "event_id": "NC-WW1-059",
+   "model": "/Users/lukaka/models/mlx-community/Qwen3.5-9B-4bit",
+   "raw": "{\"type\": \"box\", \"bbox\": [350, 550, 550, 750]}",
+   "geometry": {
+    "type": "polygon",
+    "coordinates": [
+     [
+      593.25,
+      940.5
+     ],
+     [
+      932.25,
+      940.5
+     ],
+     [
+      932.25,
+      1282.5
+     ],
+     [
+      593.25,
+      1282.5
+     ]
+    ]
+   }
+  },
+  {
+   "event_id": "NC-WW1-061",
+   "model": "/Users/lukaka/models/mlx-community/Qwen3.5-9B-4bit",
+   "raw": "{\"type\": \"box\", \"bbox\": [315, 352, 515, 480]}",
+   "geometry": {
+    "type": "polygon",
+    "coordinates": [
+     [
+      533.93,
+      601.92
+     ],
+     [
+      872.93,
+      601.92
+     ],
+     [
+      872.93,
+      820.8
+     ],
+     [
+      533.93,
+      820.8
+     ]
+    ]
+   }
+  },
+  {
+   "event_id": "NC2-DS-001",
+   "model": "/Users/lukaka/models/mlx-community/Qwen3.5-9B-4bit",
+   "raw": "{\"type\": \"box\", \"bbox\": [300, 450, 400, 550]}",
+   "geometry": {
+    "type": "polygon",
+    "coordinates": [
+     [
+      1228.8,
+      1624.5
+     ],
+     [
+      1638.4,
+      1624.5
+     ],
+     [
+      1638.4,
+      1985.5
+     ],
+     [
+      1228.8,
+      1985.5
+     ]
+    ]
+   }
+  },
+  {
+   "event_id": "NC2-DS-002",
+   "model": "/Users/lukaka/models/mlx-community/Qwen3.5-9B-4bit",
+   "raw": "{\"type\": \"box\", \"bbox\": [500, 450, 650, 550]}",
+   "geometry": {
+    "type": "polygon",
+    "coordinates": [
+     [
+      2048.0,
+      1624.5
+     ],
+     [
+      2662.4,
+      1624.5
+     ],
+     [
+      2662.4,
+      1985.5
+     ],
+     [
+      2048.0,
+      1985.5
+     ]
+    ]
+   }
+  },
+  {
+   "event_id": "NC2-DS-004",
+   "model": "/Users/lukaka/models/mlx-community/Qwen3.5-9B-4bit",
+   "raw": "{\"type\": \"box\", \"bbox\": [425, 395, 465, 455]}",
+   "geometry": {
+    "type": "polygon",
+    "coordinates": [
+     [
+      1740.8,
+      1425.95
+     ],
+     [
+      1904.64,
+      1425.95
+     ],
+     [
+      1904.64,
+      1642.55
+     ],
+     [
+      1740.8,
+      1642.55
+     ]
+    ]
+   }
+  },
+  {
+   "event_id": "NC2-DS-005",
+   "model": "/Users/lukaka/models/mlx-community/Qwen3.5-9B-4bit",
+   "raw": "{\"type\": \"line\", \"points\": [[450, 350], [550, 350]]}",
+   "geometry": {
+    "type": "line",
+    "coordinates": [
+     [
+      1843.2,
+      1263.5
+     ],
+     [
+      2252.8,
+      1263.5
+     ]
+    ]
+   }
+  },
+  {
+   "event_id": "NC2-DS-006",
+   "geometry": {
+    "type": "polygon",
+    "coordinates": [
+     [
+      3383.3,
+      1189.37
+     ],
+     [
+      3547.14,
+      1189.37
+     ],
+     [
+      3547.14,
+      1307.0
+     ],
+     [
+      3383.3,
+      1307.0
+     ]
+    ]
+   },
+   "diag_native": "bbox_2d"
+  },
+  {
+   "event_id": "NC2-DS-007",
+   "geometry": {
+    "type": "polygon",
+    "coordinates": [
+     [
+      3424.26,
+      1686.03
+     ],
+     [
+      3543.04,
+      1686.03
+     ],
+     [
+      3543.04,
+      1869.01
+     ],
+     [
+      3424.26,
+      1869.01
+     ]
+    ]
+   },
+   "diag_native": "bbox_2d"
+  },
+  {
+   "event_id": "NC2-DS-008",
+   "geometry": {
+    "type": "polygon",
+    "coordinates": [
+     [
+      3624.96,
+      1307.0
+     ],
+     [
+      4034.56,
+      1307.0
+     ],
+     [
+      4034.56,
+      1594.54
+     ],
+     [
+      3624.96,
+      1594.54
+     ]
+    ]
+   },
+   "diag_native": "bbox_2d"
+  },
+  {
+   "event_id": "NC2-DS-009",
+   "model": "/Users/lukaka/models/mlx-community/Qwen3.5-9B-4bit",
+   "raw": "```json\n{\n  \"type\": \"box\",\n  \"bbox\": [\n    465,\n    340,\n    510,\n    480\n  ]\n}\n```",
+   "geometry": {
+    "type": "polygon",
+    "coordinates": [
+     [
+      1904.64,
+      888.76
+     ],
+     [
+      2088.96,
+      888.76
+     ],
+     [
+      2088.96,
+      1254.72
+     ],
+     [
+      1904.64,
+      1254.72
+     ]
+    ]
+   }
+  },
+  {
+   "event_id": "NC2-DS-010",
+   "model": "/Users/lukaka/models/mlx-community/Qwen3.5-9B-4bit",
+   "raw": "{\"type\": \"line\", \"points\": [[325, 765], [842, 650]]}",
+   "geometry": {
+    "type": "line",
+    "coordinates": [
+     [
+      1331.2,
+      1999.71
+     ],
+     [
+      3448.83,
+      1699.1
+     ]
+    ]
+   }
+  },
+  {
+   "event_id": "NC2-DS-011",
+   "model": "/Users/lukaka/models/mlx-community/Qwen3.5-9B-4bit",
+   "raw": "```json\n[\n\t{\"type\": \"box\", \"bbox\": [455, 280, 540, 360]}\n]\n```",
+   "geometry": {
+    "type": "polygon",
+    "coordinates": [
+     [
+      1863.68,
+      752.64
+     ],
+     [
+      2211.84,
+      752.64
+     ],
+     [
+      2211.84,
+      967.68
+     ],
+     [
+      1863.68,
+      967.68
+     ]
+    ]
+   }
+  },
+  {
+   "event_id": "NC2-DS-012",
+   "model": "/Users/lukaka/models/mlx-community/Qwen3.5-9B-4bit",
+   "raw": "```json\n{\"type\": \"box\", \"bbox\": [105, 180, 850, 620]}\n```",
+   "geometry": {
+    "type": "polygon",
+    "coordinates": [
+     [
+      430.08,
+      483.84
+     ],
+     [
+      3481.6,
+      483.84
+     ],
+     [
+      3481.6,
+      1666.56
+     ],
+     [
+      430.08,
+      1666.56
+     ]
+    ]
+   }
+  },
+  {
+   "event_id": "NC2-DS-013",
+   "model": "/Users/lukaka/models/mlx-community/Qwen3.5-9B-4bit",
+   "raw": "```json\n[\n\t{\"type\": \"box\", \"bbox\": [696, 400, 854, 630]}\n]\n```",
+   "geometry": {
+    "type": "polygon",
+    "coordinates": [
+     [
+      2850.82,
+      1075.2
+     ],
+     [
+      3497.98,
+      1075.2
+     ],
+     [
+      3497.98,
+      1693.44
+     ],
+     [
+      2850.82,
+      1693.44
+     ]
+    ]
+   }
+  },
+  {
+   "event_id": "NC2-DS-014",
+   "model": "/Users/lukaka/models/mlx-community/Qwen3.5-9B-4bit",
+   "raw": "{\"type\": \"box\", \"bbox\": [545, 330, 615, 365]}",
+   "geometry": {
+    "type": "polygon",
+    "coordinates": [
+     [
+      2232.32,
+      887.04
+     ],
+     [
+      2519.04,
+      887.04
+     ],
+     [
+      2519.04,
+      981.12
+     ],
+     [
+      2232.32,
+      981.12
+     ]
+    ]
+   }
+  },
+  {
+   "event_id": "NC2-DS-015",
+   "model": "/Users/lukaka/models/mlx-community/Qwen3.5-9B-4bit",
+   "raw": "```json\n{\n  \"type\": \"box\",\n  \"bbox\": [\n    105,\n    180,\n    850,\n    620\n  ]\n}\n```",
+   "geometry": {
+    "type": "polygon",
+    "coordinates": [
+     [
+      430.08,
+      483.84
+     ],
+     [
+      3481.6,
+      483.84
+     ],
+     [
+      3481.6,
+      1666.56
+     ],
+     [
+      430.08,
+      1666.56
+     ]
+    ]
+   }
+  },
+  {
+   "event_id": "NC2-DS-016",
+   "geometry": {
+    "type": "point",
+    "coordinates": [
+     [
+      1956.1,
+      1536.95
+     ]
+    ]
+   },
+   "diag_native": "point_2d"
+  },
+  {
+   "event_id": "NC2-DS-017",
+   "geometry": {
+    "type": "polygon",
+    "coordinates": [
+     [
+      1884.78,
+      998.48
+     ],
+     [
+      2054.58,
+      998.48
+     ],
+     [
+      2054.58,
+      1212.44
+     ],
+     [
+      1884.78,
+      1212.44
+     ]
+    ]
+   },
+   "diag_native": "bbox_2d"
+  },
+  {
+   "event_id": "NC2-DS-018",
+   "model": "/Users/lukaka/models/mlx-community/Qwen3.5-9B-4bit",
+   "raw": "{\"type\": \"box\", \"bbox\": [166, 581, 225, 755]}",
+   "geometry": {
+    "type": "polygon",
+    "coordinates": [
+     [
+      563.74,
+      2071.85
+     ],
+     [
+      764.1,
+      2071.85
+     ],
+     [
+      764.1,
+      2692.33
+     ],
+     [
+      563.74,
+      2692.33
+     ]
+    ]
+   }
+  },
+  {
+   "event_id": "NC2-DS-019",
+   "geometry": {
+    "type": "polygon",
+    "coordinates": [
+     [
+      1467.07,
+      1683.15
+     ],
+     [
+      1837.24,
+      1683.15
+     ],
+     [
+      1837.24,
+      1872.15
+     ],
+     [
+      1467.07,
+      1872.15
+     ]
+    ]
+   },
+   "diag_native": "bbox_2d"
+  },
+  {
+   "event_id": "NC2-DS-021",
+   "model": "/Users/lukaka/models/mlx-community/Qwen3.5-9B-4bit",
+   "raw": "{\"type\": \"box\", \"bbox\": [716, 345, 945, 540]}",
+   "geometry": {
+    "type": "polygon",
+    "coordinates": [
+     [
+      2155.16,
+      1413.12
+     ],
+     [
+      2844.45,
+      1413.12
+     ],
+     [
+      2844.45,
+      2211.84
+     ],
+     [
+      2155.16,
+      2211.84
+     ]
+    ]
+   }
+  },
+  {
+   "event_id": "NC2-DS-022",
+   "model": "/Users/lukaka/models/mlx-community/Qwen3.5-9B-4bit",
+   "raw": "```json\n{\n  \"type\": \"line\",\n  \"points\": [\n    [450, 165],\n    [900, 340]\n  ]\n}\n```",
+   "geometry": {
+    "type": "line",
+    "coordinates": [
+     [
+      1354.5,
+      675.84
+     ],
+     [
+      2709.0,
+      1392.64
+     ]
+    ]
+   }
+  },
+  {
+   "event_id": "NC2-DS-023",
+   "geometry": {
+    "type": "polygon",
+    "coordinates": [
+     [
+      1790.95,
+      1331.2
+     ],
+     [
+      2152.15,
+      1331.2
+     ],
+     [
+      2152.15,
+      1638.4
+     ],
+     [
+      1790.95,
+      1638.4
+     ]
+    ]
+   },
+   "diag_native": "bbox_2d"
+  },
+  {
+   "event_id": "NC2-DS-024",
+   "model": "/Users/lukaka/models/mlx-community/Qwen3.5-9B-4bit",
+   "raw": "{\"type\": \"box\", \"bbox\": [155, 185, 250, 280]}",
+   "geometry": {
+    "type": "polygon",
+    "coordinates": [
+     [
+      376.96,
+      369.44
+     ],
+     [
+      608.0,
+      369.44
+     ],
+     [
+      608.0,
+      559.16
+     ],
+     [
+      376.96,
+      559.16
+     ]
+    ]
+   }
+  },
+  {
+   "event_id": "NC2-DS-026",
+   "geometry": {
+    "type": "polygon",
+    "coordinates": [
+     [
+      887.68,
+      89.87
+     ],
+     [
+      1196.54,
+      89.87
+     ],
+     [
+      1196.54,
+      199.7
+     ],
+     [
+      887.68,
+      199.7
+     ]
+    ]
+   },
+   "diag_native": "bbox_2d"
+  },
+  {
+   "event_id": "NC2-DS-027",
+   "model": "/Users/lukaka/models/mlx-community/Qwen3.5-9B-4bit",
+   "raw": "{\"type\": \"box\", \"bbox\": [855, 455, 955, 655]}",
+   "geometry": {
+    "type": "polygon",
+    "coordinates": [
+     [
+      2079.36,
+      908.64
+     ],
+     [
+      2322.56,
+      908.64
+     ],
+     [
+      2322.56,
+      1308.04
+     ],
+     [
+      2079.36,
+      1308.04
+     ]
+    ]
+   }
+  },
+  {
+   "event_id": "NC2-DS-028",
+   "geometry": {
+    "type": "point",
+    "coordinates": [
+     [
+      851.2,
+      908.64
+     ]
+    ]
+   },
+   "diag_native": "point_2d"
+  },
+  {
+   "event_id": "NC2-DS-029",
+   "model": "/Users/lukaka/models/mlx-community/Qwen3.5-9B-4bit",
+   "raw": "{\"type\": \"line\", \"points\": [[853, 355], [935, 955]]}",
+   "geometry": {
+    "type": "line",
+    "coordinates": [
+     [
+      2074.5,
+      708.94
+     ],
+     [
+      2273.92,
+      1907.13
+     ]
+    ]
+   }
+  },
+  {
+   "event_id": "NC2-DS-030",
+   "geometry": {
+    "type": "polygon",
+    "coordinates": [
+     [
+      768.26,
+      915.2
+     ],
+     [
+      1053.49,
+      915.2
+     ],
+     [
+      1053.49,
+      1171.46
+     ],
+     [
+      768.26,
+      1171.46
+     ]
+    ]
+   },
+   "diag_native": "bbox_2d"
+  },
+  {
+   "event_id": "NC2-DS-031",
+   "model": "/Users/lukaka/models/mlx-community/Qwen3.5-9B-4bit",
+   "raw": "{\"type\": \"box\", \"bbox\": [255, 515, 340, 550]}",
+   "geometry": {
+    "type": "polygon",
+    "coordinates": [
+     [
+      530.91,
+      1713.92
+     ],
+     [
+      707.88,
+      1713.92
+     ],
+     [
+      707.88,
+      1830.4
+     ],
+     [
+      530.91,
+      1830.4
+     ]
+    ]
+   }
+  },
+  {
+   "event_id": "NC2-DS-032",
+   "geometry": {
+    "type": "polygon",
+    "coordinates": [
+     [
+      553.81,
+      825.34
+     ],
+     [
+      732.86,
+      825.34
+     ],
+     [
+      732.86,
+      881.92
+     ],
+     [
+      553.81,
+      881.92
+     ]
+    ]
+   },
+   "diag_native": "bbox_2d"
+  },
+  {
+   "event_id": "NC2-DS-033",
+   "model": "/Users/lukaka/models/mlx-community/Qwen3.5-9B-4bit",
+   "raw": "{\"type\": \"box\", \"bbox\": [555, 315, 668, 345]}",
+   "geometry": {
+    "type": "polygon",
+    "coordinates": [
+     [
+      1155.51,
+      1048.32
+     ],
+     [
+      1390.78,
+      1048.32
+     ],
+     [
+      1390.78,
+      1148.16
+     ],
+     [
+      1155.51,
+      1148.16
+     ]
+    ]
+   }
+  },
+  {
+   "event_id": "NC2-DS-034",
+   "model": "/Users/lukaka/models/mlx-community/Qwen3.5-9B-4bit",
+   "raw": "{\"type\": \"box\", \"bbox\": [600, 450, 700, 550]}",
+   "geometry": {
+    "type": "polygon",
+    "coordinates": [
+     [
+      1954.8,
+      1843.2
+     ],
+     [
+      2280.6,
+      1843.2
+     ],
+     [
+      2280.6,
+      2252.8
+     ],
+     [
+      1954.8,
+      2252.8
+     ]
+    ]
+   }
+  },
+  {
+   "event_id": "NC2-DS-035",
+   "geometry": {
+    "type": "polygon",
+    "coordinates": [
+     [
+      2003.67,
+      1863.68
+     ],
+     [
+      2769.3,
+      1863.68
+     ],
+     [
+      2769.3,
+      2109.44
+     ],
+     [
+      2003.67,
+      2109.44
+     ]
+    ]
+   },
+   "diag_native": "bbox_2d"
+  },
+  {
+   "event_id": "NC2-DS-036",
+   "model": "/Users/lukaka/models/mlx-community/Qwen3.5-9B-4bit",
+   "raw": "```json\n[\n    {\"image_id\": \"Picture 1\", \"bbox_2d\": [655, 555, 715, 605], \"bbox_2d\": [655, 555, 715, 605], \"bbox_2d\": [655, 555, 715, 605], \"bbox_2d\": [655, 555, 715, 605], \"bbox_2d\": [655, 555, 715, 605], \"bbox_2d\": [655, 555, 715, 605], \"bbox_2d\": [655, 555, 715, 605], \"bbox_2d\": [655, 555, 715, 605], \"bbox_2d\": [655, 555, 715, 605], \"bbox_2d\": [655, 555, 715, 605], \"bbox_2d\": [655, 555, 715, 605], \"bbox_2d\": [655, 555, 715, 605], \"bbox_2d\": [655, 555, 715, 605], \"bbox_2d\": [655, 555, 715, 605], \"bbox_2d\": [655, 555, 715, 605], \"bbox_2d\": [655, 555, 715, 605], \"bbox_2d\": [655, 555, 715, 605], \"bbox_2d\": [655, 555, 715, 605], \"bbox_2d\": [655, 555, 715, 605], \"bbox_2d\": [655, 555, 715, 605], \"bbox_2d\": [655, 555, 715, 605], \"bbox_2d\": [655, 555, 715, 605], \"bbox_2d\": [655, 555, 715, 605], \"bbox_2d\": [655, 555, 715, 605], \"bbox_2d\": [655, 555, 715, 605], \"bbox_2d\": [655, 555, 715, 605], \"bbox_2d\": [655, 555, 715, 605], \"bbox_2d\": [655, 555, 715, 605], \"bbox_2d\": [655, 555, 715, 605], \"bbox_2d\": [655, 555, 715, 605], \"bbox_2d\": [655, 555, 715, 605], \"bbox_2d\": [655, 555, 715, 605], \"bbox_2d\": [655, 555, 715, 605], \"bbox_2d\": [655, 555, 715, 605], \"bbox_2d\": [655, 555, 715, 605], \"bbox_2d\": [655, 555, 715, 605], \"bbox_2d\": [655, 555, 715, 605], \"bbox_2d\": [655, 555, 715, 605], \"bbox_2d\": [655, 555, 715, 605], \"bbox_2d\": [655, 555, 715, 605], \"bbox_2d\": [655, 555, 715, 605], \"bbox_2d\": [655, 555, 715, 605], \"bbox_2d\": [655, 555, 715, 605], \"bbox_2d\": [655, 555, 715, 605], \"bbox_2d\": [655, 555, 715, 605], \"bbox_2d\": [655, 555, 715, 605], \"bbox_2d\": [655, 555, 715, 605], \"bbox_2d\": [655, 555, 715, 605], \"bbox_2d\": [655, 555, 715, 605], \"bbox_2d\": [655, 555, 715, 605], \"bbox_2d\": [655, 555, 715, 605], \"bbox_2d\": [655, 555, 715, 605], \"bbox_2d\": [655, 555, 715, 605], \"bbox_2d\": [655, 555, 715, 605], \"bbox_2d\": [655, 555, 715, 605], \"bbox_2d\": [655, 555, 715, 605], \"bbox_2d\": [655, 555, 715, 605], \"bbox_2d\": [655, 555, 715, 605], \"bbox_2d\": [655, 555, 715, 605], \"bbox_2d\": [655, 555, 715, 605], \"bbox_2d\": [655, 555, 715, 605], \"bbox_2d\": [655, 555, 715, 605], \"bbox_2d\": [655, 555, 715, 605], \"bbox_2d\": [655, 555, 715, 605], \"bbox_2d\": [655, 555, 715, 605], \"bbox_2d\": [655, 555, 715, 605], \"bbox_2d\": [655, 555, 715, 605], \"bbox_2d\": [655, 555, 715, 605], \"bbox_2d\": [655, 555, 715, 605], \"bbox_2d\": [655, 555, 715, 605], \"bbox_2d\": [655, 555, 715, 605], \"bbox_2d\": [655, 555, 715, 605], \"bbox_2d\": [655, 555, 715, 605], \"bbox_2d\": [655, 555, 715, 605], \"bbox_2d\": [655, 555, 715, 605], \"bbox_2d\": [655, 555, 715, 605], \"bbox_2d\": [655, 555, 715, 605], \"bbox_2d\": [655, 555, 715, 605], \"bbox_2d",
+   "geometry": null,
+   "error": "no JSON object in reply"
+  },
+  {
+   "event_id": "NC2-DS-037",
+   "geometry": {
+    "type": "polygon",
+    "coordinates": [
+     [
+      1971.09,
+      1904.64
+     ],
+     [
+      2606.4,
+      1904.64
+     ],
+     [
+      2606.4,
+      2846.72
+     ],
+     [
+      1971.09,
+      2846.72
+     ]
+    ]
+   },
+   "diag_native": "bbox_2d"
+  },
+  {
+   "event_id": "NC2-DS-038",
+   "model": "/Users/lukaka/models/mlx-community/Qwen3.5-9B-4bit",
+   "raw": "```json\n[\n    {\"type\": \"point\", \"point\": [610, 600]}\n]\n```",
+   "geometry": null,
+   "error": "unknown answer type 'point'"
+  },
+  {
+   "event_id": "NC2-DS-039",
+   "model": "/Users/lukaka/models/mlx-community/Qwen3.5-9B-4bit",
+   "raw": "{\"type\": \"box\", \"bbox\": [255, 425, 315, 465]}",
+   "geometry": {
+    "type": "polygon",
+    "coordinates": [
+     [
+      518.67,
+      1405.47
+     ],
+     [
+      640.71,
+      1405.47
+     ],
+     [
+      640.71,
+      1537.75
+     ],
+     [
+      518.67,
+      1537.75
+     ]
+    ]
+   }
+  },
+  {
+   "event_id": "NC2-DS-040",
+   "geometry": {
+    "type": "point",
+    "coordinates": [
+     [
+      2013.73,
+      1168.38
+     ]
+    ]
+   },
+   "diag_native": "point_2d"
+  },
+  {
+   "event_id": "NC2-DS-041",
+   "model": "/Users/lukaka/models/mlx-community/Qwen3.5-9B-4bit",
+   "raw": "```json\n[\n    {\n        \"type\": \"box\",\n        \"bbox\": [556, 382, 625, 450]\n    }\n]\n```",
+   "geometry": {
+    "type": "polygon",
+    "coordinates": [
+     [
+      1424.47,
+      1369.09
+     ],
+     [
+      1601.25,
+      1369.09
+     ],
+     [
+      1601.25,
+      1612.8
+     ],
+     [
+      1424.47,
+      1612.8
+     ]
+    ]
+   }
+  },
+  {
+   "event_id": "NC2-DS-042",
+   "model": "/Users/lukaka/models/mlx-community/Qwen3.5-9B-4bit",
+   "raw": "```json\n[\n    {\n        \"type\": \"point\",\n        \"point\": [\n            450,\n            566\n        ]\n    }\n]\n```",
+   "geometry": null,
+   "error": "unknown answer type 'point'"
+  },
+  {
+   "event_id": "NC2-DS-043",
+   "geometry": {
+    "type": "point",
+    "coordinates": [
+     [
+      3014.0,
+      1563.89
+     ]
+    ]
+   },
+   "diag_native": "point_2d"
+  },
+  {
+   "event_id": "NC2-DS-044",
+   "model": "/Users/lukaka/models/mlx-community/Qwen3.5-9B-4bit",
+   "raw": "{\"type\": \"box\", \"bbox\": [716, 465, 765, 500]}",
+   "geometry": {
+    "type": "polygon",
+    "coordinates": [
+     [
+      2452.3,
+      1466.14
+     ],
+     [
+      2620.12,
+      1466.14
+     ],
+     [
+      2620.12,
+      1576.5
+     ],
+     [
+      2452.3,
+      1576.5
+     ]
+    ]
+   }
+  },
+  {
+   "event_id": "NC2-DS-045",
+   "model": "/Users/lukaka/models/mlx-community/Qwen3.5-9B-4bit",
+   "raw": "{\"type\": \"box\", \"bbox\": [716, 485, 765, 525]}",
+   "geometry": {
+    "type": "polygon",
+    "coordinates": [
+     [
+      2452.3,
+      1529.2
+     ],
+     [
+      2620.12,
+      1529.2
+     ],
+     [
+      2620.12,
+      1655.33
+     ],
+     [
+      2452.3,
+      1655.33
+     ]
+    ]
+   }
+  },
+  {
+   "event_id": "NC2-DS-046",
+   "geometry": {
+    "type": "polygon",
+    "coordinates": [
+     [
+      465.8,
+      1667.94
+     ],
+     [
+      911.05,
+      1667.94
+     ],
+     [
+      911.05,
+      1992.7
+     ],
+     [
+      465.8,
+      1992.7
+     ]
+    ]
+   },
+   "diag_native": "bbox_2d"
+  },
+  {
+   "event_id": "NC2-DS-047",
+   "model": "/Users/lukaka/models/mlx-community/Qwen3.5-9B-4bit",
+   "raw": "{\"type\": \"box\", \"bbox\": [825, 475, 955, 575]}",
+   "geometry": {
+    "type": "polygon",
+    "coordinates": [
+     [
+      3379.2,
+      1714.75
+     ],
+     [
+      3911.68,
+      1714.75
+     ],
+     [
+      3911.68,
+      2075.75
+     ],
+     [
+      3379.2,
+      2075.75
+     ]
+    ]
+   }
+  },
+  {
+   "event_id": "NC2-DS-048",
+   "model": "/Users/lukaka/models/mlx-community/Qwen3.5-9B-4bit",
+   "raw": "{\"type\": \"box\", \"bbox\": [716, 465, 864, 595]}",
+   "geometry": {
+    "type": "polygon",
+    "coordinates": [
+     [
+      2155.16,
+      1904.64
+     ],
+     [
+      2600.64,
+      1904.64
+     ],
+     [
+      2600.64,
+      2437.12
+     ],
+     [
+      2155.16,
+      2437.12
+     ]
+    ]
+   }
+  },
+  {
+   "event_id": "NC2-DS-049",
+   "geometry": {
+    "type": "polygon",
+    "coordinates": [
+     [
+      2133.99,
+      1863.68
+     ],
+     [
+      2231.73,
+      1863.68
+     ],
+     [
+      2231.73,
+      1945.6
+     ],
+     [
+      2133.99,
+      1945.6
+     ]
+    ]
+   },
+   "diag_native": "bbox_2d"
+  },
+  {
+   "event_id": "NC2-DS-050",
+   "model": "/Users/lukaka/models/mlx-community/Qwen3.5-9B-4bit",
+   "raw": "{\"type\": \"line\", \"points\": [[712, 596], [850, 596]]}",
+   "geometry": {
+    "type": "line",
+    "coordinates": [
+     [
+      2319.7,
+      2441.22
+     ],
+     [
+      2769.3,
+      2441.22
+     ]
+    ]
+   }
+  },
+  {
+   "event_id": "NC2-DS-051",
+   "model": "/Users/lukaka/models/mlx-community/Qwen3.5-9B-4bit",
+   "raw": "```json\n[\n\t{\"type\": \"box\", \"bbox\": [850, 290, 999, 350], \"label\": \"a few valueless buildings on the northwest corner of Clinton and Adams\"}\n]\n```",
+   "geometry": {
+    "type": "polygon",
+    "coordinates": [
+     [
+      3481.6,
+      779.52
+     ],
+     [
+      4091.9,
+      779.52
+     ],
+     [
+      4091.9,
+      940.8
+     ],
+     [
+      3481.6,
+      940.8
+     ]
+    ]
+   }
+  },
+  {
+   "event_id": "NC2-DS-052",
+   "model": "/Users/lukaka/models/mlx-community/Qwen3.5-9B-4bit",
+   "raw": "{\"type\": \"box\", \"bbox\": [166, 395, 335, 455]}",
+   "geometry": {
+    "type": "polygon",
+    "coordinates": [
+     [
+      499.66,
+      1617.92
+     ],
+     [
+      1008.35,
+      1617.92
+     ],
+     [
+      1008.35,
+      1863.68
+     ],
+     [
+      499.66,
+      1863.68
+     ]
+    ]
+   }
+  },
+  {
+   "event_id": "NC2-PH-001",
+   "geometry": {
+    "type": "polygon",
+    "coordinates": [
+     [
+      1085.44,
+      1338.48
+     ],
+     [
+      1290.24,
+      1338.48
+     ],
+     [
+      1290.24,
+      1436.5
+     ],
+     [
+      1085.44,
+      1436.5
+     ]
+    ]
+   },
+   "diag_native": "bbox_2d"
+  },
+  {
+   "event_id": "NC2-PH-002",
+   "geometry": {
+    "type": "polygon",
+    "coordinates": [
+     [
+      2252.8,
+      2349.1
+     ],
+     [
+      2641.92,
+      2349.1
+     ],
+     [
+      2641.92,
+      2416.7
+     ],
+     [
+      2252.8,
+      2416.7
+     ]
+    ]
+   },
+   "diag_native": "bbox_2d"
+  },
+  {
+   "event_id": "NC2-PH-003",
+   "model": "/Users/lukaka/models/mlx-community/Qwen3.5-9B-4bit",
+   "raw": "{\"type\": \"box\", \"bbox\": [226, 555, 310, 625]}",
+   "geometry": {
+    "type": "polygon",
+    "coordinates": [
+     [
+      925.7,
+      1875.9
+     ],
+     [
+      1269.76,
+      1875.9
+     ],
+     [
+      1269.76,
+      2112.5
+     ],
+     [
+      925.7,
+      2112.5
+     ]
+    ]
+   }
+  },
+  {
+   "event_id": "NC2-PH-004",
+   "model": "/Users/lukaka/models/mlx-community/Qwen3.5-9B-4bit",
+   "raw": "{\"type\": \"box\", \"bbox\": [80, 795, 335, 875]}",
+   "geometry": {
+    "type": "polygon",
+    "coordinates": [
+     [
+      327.68,
+      2687.1
+     ],
+     [
+      1372.16,
+      2687.1
+     ],
+     [
+      1372.16,
+      2957.5
+     ],
+     [
+      327.68,
+      2957.5
+     ]
+    ]
+   }
+  },
+  {
+   "event_id": "NC2-PH-005",
+   "geometry": {
+    "type": "polygon",
+    "coordinates": [
+     [
+      2375.68,
+      388.7
+     ],
+     [
+      2662.4,
+      388.7
+     ],
+     [
+      2662.4,
+      557.7
+     ],
+     [
+      2375.68,
+      557.7
+     ]
+    ]
+   },
+   "diag_native": "bbox_2d"
+  },
+  {
+   "event_id": "NC2-PH-007",
+   "geometry": {
+    "type": "polygon",
+    "coordinates": [
+     [
+      915.9,
+      1015.81
+     ],
+     [
+      1160.14,
+      1015.81
+     ],
+     [
+      1160.14,
+      1269.76
+     ],
+     [
+      915.9,
+      1269.76
+     ]
+    ]
+   },
+   "diag_native": "bbox_2d"
+  },
+  {
+   "event_id": "NC2-PH-008",
+   "model": "/Users/lukaka/models/mlx-community/Qwen3.5-9B-4bit",
+   "raw": "```json\n[\n\t{\"type\": \"box\", \"bbox\": [250, 666, 300, 700]}\n]\n```",
+   "geometry": {
+    "type": "polygon",
+    "coordinates": [
+     [
+      763.25,
+      2727.94
+     ],
+     [
+      915.9,
+      2727.94
+     ],
+     [
+      915.9,
+      2867.2
+     ],
+     [
+      763.25,
+      2867.2
+     ]
+    ]
+   }
+  },
+  {
+   "event_id": "NC2-PH-009",
+   "geometry": {
+    "type": "polygon",
+    "coordinates": [
+     [
+      1007.49,
+      2519.04
+     ],
+     [
+      1343.32,
+      2519.04
+     ],
+     [
+      1343.32,
+      3297.28
+     ],
+     [
+      1007.49,
+      3297.28
+     ]
+    ]
+   },
+   "diag_native": "bbox_2d"
+  },
+  {
+   "event_id": "NC2-PH-010",
+   "geometry": {
+    "type": "polygon",
+    "coordinates": [
+     [
+      1282.26,
+      2818.05
+     ],
+     [
+      1801.27,
+      2818.05
+     ],
+     [
+      1801.27,
+      3092.48
+     ],
+     [
+      1282.26,
+      3092.48
+     ]
+    ]
+   },
+   "diag_native": "bbox_2d"
+  },
+  {
+   "event_id": "NC2-PH-011",
+   "geometry": {
+    "type": "polygon",
+    "coordinates": [
+     [
+      790.73,
+      2682.88
+     ],
+     [
+      900.63,
+      2682.88
+     ],
+     [
+      900.63,
+      2764.8
+     ],
+     [
+      790.73,
+      2764.8
+     ]
+    ]
+   },
+   "diag_native": "bbox_2d"
+  },
+  {
+   "event_id": "NC2-PH-013",
+   "model": "/Users/lukaka/models/mlx-community/Qwen3.5-9B-4bit",
+   "raw": "{\"type\": \"box\", \"bbox\": [88, 648, 214, 874]}",
+   "geometry": {
+    "type": "polygon",
+    "coordinates": [
+     [
+      360.45,
+      1902.53
+     ],
+     [
+      876.54,
+      1902.53
+     ],
+     [
+      876.54,
+      2566.06
+     ],
+     [
+      360.45,
+      2566.06
+     ]
+    ]
+   }
+  },
+  {
+   "event_id": "NC2-PH-014",
+   "model": "/Users/lukaka/models/mlx-community/Qwen3.5-9B-4bit",
+   "raw": "{\"type\": \"box\", \"bbox\": [565, 485, 615, 535]}",
+   "geometry": {
+    "type": "polygon",
+    "coordinates": [
+     [
+      2314.24,
+      1423.96
+     ],
+     [
+      2519.04,
+      1423.96
+     ],
+     [
+      2519.04,
+      1570.76
+     ],
+     [
+      2314.24,
+      1570.76
+     ]
+    ]
+   }
+  },
+  {
+   "event_id": "NC2-PH-015",
+   "geometry": {
+    "type": "polygon",
+    "coordinates": [
+     [
+      1703.94,
+      2202.0
+     ],
+     [
+      1970.18,
+      2202.0
+     ],
+     [
+      1970.18,
+      2348.8
+     ],
+     [
+      1703.94,
+      2348.8
+     ]
+    ]
+   },
+   "diag_native": "bbox_2d"
+  },
+  {
+   "event_id": "NC2-PH-016",
+   "model": "/Users/lukaka/models/mlx-community/Qwen3.5-9B-4bit",
+   "raw": "```json\n{\n  \"type\": \"box\",\n  \"bbox\": [\n    496,\n    399,\n    558,\n    416\n  ]\n}\n```",
+   "geometry": {
+    "type": "polygon",
+    "coordinates": [
+     [
+      1703.26,
+      1435.2
+     ],
+     [
+      1916.17,
+      1435.2
+     ],
+     [
+      1916.17,
+      1496.35
+     ],
+     [
+      1703.26,
+      1496.35
+     ]
+    ]
+   }
+  },
+  {
+   "event_id": "NC2-PH-017",
+   "model": "/Users/lukaka/models/mlx-community/Qwen3.5-9B-4bit",
+   "raw": "{\"type\": \"line\", \"points\": [[568, 500], [415, 448]]}",
+   "geometry": {
+    "type": "line",
+    "coordinates": [
+     [
+      1950.51,
+      1798.5
+     ],
+     [
+      1425.11,
+      1611.46
+     ]
+    ]
+   }
+  },
+  {
+   "event_id": "NC2-PH-018",
+   "model": "/Users/lukaka/models/mlx-community/Qwen3.5-9B-4bit",
+   "raw": "{\"type\": \"point\", \"point\": [415, 445]}",
+   "geometry": null,
+   "error": "unknown answer type 'point'"
+  },
+  {
+   "event_id": "NC2-PH-019",
+   "model": "/Users/lukaka/models/mlx-community/Qwen3.5-9B-4bit",
+   "raw": "{\"type\": \"point\", \"point\": [645, 579]}",
+   "geometry": null,
+   "error": "unknown answer type 'point'"
+  },
+  {
+   "event_id": "NC2-PH-020",
+   "geometry": {
+    "type": "polygon",
+    "coordinates": [
+     [
+      1638.4,
+      1616.5
+     ],
+     [
+      1843.2,
+      1616.5
+     ],
+     [
+      1843.2,
+      1778.15
+     ],
+     [
+      1638.4,
+      1778.15
+     ]
+    ]
+   },
+   "diag_native": "bbox_2d"
+  },
+  {
+   "event_id": "NC2-PH-021",
+   "geometry": {
+    "type": "polygon",
+    "coordinates": [
+     [
+      1658.88,
+      1600.34
+     ],
+     [
+      1863.68,
+      1600.34
+     ],
+     [
+      1863.68,
+      1665.0
+     ],
+     [
+      1658.88,
+      1665.0
+     ]
+    ]
+   },
+   "diag_native": "bbox_2d"
+  },
+  {
+   "event_id": "NC2-PH-022",
+   "model": "/Users/lukaka/models/mlx-community/Qwen3.5-9B-4bit",
+   "raw": "```json\n[\n\t{\"type\": \"line\", \"points\": [[355, 710], [435, 865]]}\n]\n```",
+   "geometry": {
+    "type": "line",
+    "coordinates": [
+     [
+      1454.08,
+      2295.43
+     ],
+     [
+      1781.76,
+      2796.55
+     ]
+    ]
+   }
+  },
+  {
+   "event_id": "NC2-PH-023",
+   "geometry": {
+    "type": "polygon",
+    "coordinates": [
+     [
+      2150.4,
+      2327.76
+     ],
+     [
+      2285.57,
+      2327.76
+     ],
+     [
+      2285.57,
+      2424.75
+     ],
+     [
+      2150.4,
+      2424.75
+     ]
+    ]
+   },
+   "diag_native": "bbox_2d"
+  },
+  {
+   "event_id": "NC2-PH-024",
+   "model": "/Users/lukaka/models/mlx-community/Qwen3.5-9B-4bit",
+   "raw": "```json\n[\n\t{\"type\": \"line\", \"points\": [[591, 485], [335, 665]]}\n]\n```",
+   "geometry": {
+    "type": "line",
+    "coordinates": [
+     [
+      2134.69,
+      1728.06
+     ],
+     [
+      1210.02,
+      2369.39
+     ]
+    ]
+   }
+  },
+  {
+   "event_id": "NC2-PH-025",
+   "geometry": {
+    "type": "polygon",
+    "coordinates": [
+     [
+      1535.1,
+      1799.32
+     ],
+     [
+      1986.6,
+      1799.32
+     ],
+     [
+      1986.6,
+      1870.58
+     ],
+     [
+      1535.1,
+      1870.58
+     ]
+    ]
+   },
+   "diag_native": "bbox_2d"
+  },
+  {
+   "event_id": "NC2-PH-026",
+   "geometry": {
+    "type": "polygon",
+    "coordinates": [
+     [
+      1683.19,
+      2048.72
+     ],
+     [
+      2076.9,
+      2048.72
+     ],
+     [
+      2076.9,
+      2273.19
+     ],
+     [
+      1683.19,
+      2273.19
+     ]
+    ]
+   },
+   "diag_native": "bbox_2d"
+  },
+  {
+   "event_id": "NC2-PH-027",
+   "geometry": {
+    "type": "polygon",
+    "coordinates": [
+     [
+      1462.86,
+      1870.58
+     ],
+     [
+      1968.54,
+      1870.58
+     ],
+     [
+      1968.54,
+      2226.88
+     ],
+     [
+      1462.86,
+      2226.88
+     ]
+    ]
+   },
+   "diag_native": "bbox_2d"
+  },
+  {
+   "event_id": "NC2-PH-028",
+   "model": "/Users/lukaka/models/mlx-community/Qwen3.5-9B-4bit",
+   "raw": "```json\n[\n    {\"point\": [155, 950], \"label\": \"Baily Glas Well\"}\n]\n```",
+   "geometry": null,
+   "error": "unknown answer type ''"
+  },
+  {
+   "event_id": "NC2-PH-033",
+   "geometry": {
+    "type": "polygon",
+    "coordinates": [
+     [
+      582.99,
+      1036.03
+     ],
+     [
+      860.44,
+      1036.03
+     ],
+     [
+      860.44,
+      1251.31
+     ],
+     [
+      582.99,
+      1251.31
+     ]
+    ]
+   },
+   "diag_native": "bbox_2d"
+  },
+  {
+   "event_id": "NC2-PH-035",
+   "model": "/Users/lukaka/models/mlx-community/Qwen3.5-9B-4bit",
+   "raw": "```json\n[\n     {\"type\": \"box\", \"bbox\": [450, 280, 650, 450]}\n]\n```",
+   "geometry": {
+    "type": "polygon",
+    "coordinates": [
+     [
+      1580.4,
+      753.48
+     ],
+     [
+      2282.8,
+      753.48
+     ],
+     [
+      2282.8,
+      1210.95
+     ],
+     [
+      1580.4,
+      1210.95
+     ]
+    ]
+   }
+  },
+  {
+   "event_id": "NC2-PH-037",
+   "model": "/Users/lukaka/models/mlx-community/Qwen3.5-9B-4bit",
+   "raw": "{\"type\": \"box\", \"bbox\": [350, 550, 450, 650]}",
+   "geometry": {
+    "type": "polygon",
+    "coordinates": [
+     [
+      871.85,
+      2252.8
+     ],
+     [
+      1120.95,
+      2252.8
+     ],
+     [
+      1120.95,
+      2662.4
+     ],
+     [
+      871.85,
+      2662.4
+     ]
+    ]
+   }
+  },
+  {
+   "event_id": "NC2-PH-038",
+   "model": "/Users/lukaka/models/mlx-community/Qwen3.5-9B-4bit",
+   "raw": "{\"type\": \"box\", \"bbox\": [565, 725, 610, 765]}",
+   "geometry": {
+    "type": "polygon",
+    "coordinates": [
+     [
+      1670.14,
+      1660.97
+     ],
+     [
+      1803.16,
+      1660.97
+     ],
+     [
+      1803.16,
+      1752.62
+     ],
+     [
+      1670.14,
+      1752.62
+     ]
+    ]
+   }
+  },
+  {
+   "event_id": "NC2-PH-039",
+   "geometry": {
+    "type": "polygon",
+    "coordinates": [
+     [
+      1226.74,
+      1134.05
+     ],
+     [
+      1330.2,
+      1134.05
+     ],
+     [
+      1330.2,
+      1225.68
+     ],
+     [
+      1226.74,
+      1225.68
+     ]
+    ]
+   },
+   "diag_native": "bbox_2d"
+  },
+  {
+   "event_id": "NC2-PH-040",
+   "geometry": {
+    "type": "polygon",
+    "coordinates": [
+     [
+      1182.4,
+      1466.24
+     ],
+     [
+      1359.76,
+      1466.24
+     ],
+     [
+      1359.76,
+      1512.06
+     ],
+     [
+      1182.4,
+      1512.06
+     ]
+    ]
+   },
+   "diag_native": "bbox_2d"
+  },
+  {
+   "event_id": "NC2-PH-041",
+   "model": "/Users/lukaka/models/mlx-community/Qwen3.5-9B-4bit",
+   "raw": "{\"type\": \"point\", \"point\": [585, 305]}",
+   "geometry": null,
+   "error": "unknown answer type 'point'"
+  },
+  {
+   "event_id": "NC2-PH-042",
+   "model": "/Users/lukaka/models/mlx-community/Qwen3.5-9B-4bit",
+   "raw": "{\"type\": \"point\", \"point\": [285, 385]}",
+   "geometry": null,
+   "error": "unknown answer type 'point'"
+  },
+  {
+   "event_id": "NC2-PH-043",
+   "geometry": {
+    "type": "polygon",
+    "coordinates": [
+     [
+      162.58,
+      675.85
+     ],
+     [
+      384.28,
+      675.85
+     ],
+     [
+      384.28,
+      973.67
+     ],
+     [
+      162.58,
+      973.67
+     ]
+    ]
+   },
+   "diag_native": "bbox_2d"
+  },
+  {
+   "event_id": "NC2-PH-045",
+   "model": "/Users/lukaka/models/mlx-community/Qwen3.5-9B-4bit",
+   "raw": "```json\n{\"type\": \"box\", \"bbox\": [666, 750, 830, 895]}\n```",
+   "geometry": {
+    "type": "polygon",
+    "coordinates": [
+     [
+      2727.94,
+      1996.5
+     ],
+     [
+      3399.68,
+      1996.5
+     ],
+     [
+      3399.68,
+      2382.49
+     ],
+     [
+      2727.94,
+      2382.49
+     ]
+    ]
+   }
+  },
+  {
+   "event_id": "NC2-PH-046",
+   "model": "/Users/lukaka/models/mlx-community/Qwen3.5-9B-4bit",
+   "raw": "{\"type\": \"box\", \"bbox\": [365, 485, 465, 565]}",
+   "geometry": {
+    "type": "polygon",
+    "coordinates": [
+     [
+      1116.17,
+      1066.03
+     ],
+     [
+      1421.97,
+      1066.03
+     ],
+     [
+      1421.97,
+      1241.87
+     ],
+     [
+      1116.17,
+      1241.87
+     ]
+    ]
+   }
+  },
+  {
+   "event_id": "NC2-SP-002",
+   "model": "/Users/lukaka/models/mlx-community/Qwen3.5-9B-4bit",
+   "raw": "{\"type\": \"box\", \"bbox\": [405, 315, 595, 520]}",
+   "geometry": {
+    "type": "polygon",
+    "coordinates": [
+     [
+      1658.88,
+      997.92
+     ],
+     [
+      2437.12,
+      997.92
+     ],
+     [
+      2437.12,
+      1647.36
+     ],
+     [
+      1658.88,
+      1647.36
+     ]
+    ]
+   }
+  },
+  {
+   "event_id": "NC2-SP-003",
+   "model": "/Users/lukaka/models/mlx-community/Qwen3.5-9B-4bit",
+   "raw": "```json\n[\n     {\"type\": \"box\", \"bbox\": [626, 135, 785, 300]}\n]\n```",
+   "geometry": {
+    "type": "polygon",
+    "coordinates": [
+     [
+      2564.1,
+      427.68
+     ],
+     [
+      3215.36,
+      427.68
+     ],
+     [
+      3215.36,
+      950.4
+     ],
+     [
+      2564.1,
+      950.4
+     ]
+    ]
+   }
+  },
+  {
+   "event_id": "NC2-SP-004",
+   "geometry": {
+    "type": "polygon",
+    "coordinates": [
+     [
+      344.06,
+      1884.96
+     ],
+     [
+      798.72,
+      1884.96
+     ],
+     [
+      798.72,
+      2296.8
+     ],
+     [
+      344.06,
+      2296.8
+     ]
+    ]
+   },
+   "diag_native": "bbox_2d"
+  },
+  {
+   "event_id": "NC2-SP-005",
+   "geometry": {
+    "type": "polygon",
+    "coordinates": [
+     [
+      3096.58,
+      1229.18
+     ],
+     [
+      3485.7,
+      1229.18
+     ],
+     [
+      3485.7,
+      1742.4
+     ],
+     [
+      3096.58,
+      1742.4
+     ]
+    ]
+   },
+   "diag_native": "bbox_2d"
+  },
+  {
+   "event_id": "NC2-SP-006",
+   "model": "/Users/lukaka/models/mlx-community/Qwen3.5-9B-4bit",
+   "raw": "```json\n[\n\t{\"type\": \"line\", \"points\": [[706, 448], [750, 540], [800, 540], [850, 540], [900, 540], [950, 540], [1000, 540]]}\n]\n```",
+   "geometry": {
+    "type": "line",
+    "coordinates": [
+     [
+      2891.78,
+      1419.26
+     ],
+     [
+      3072.0,
+      1710.72
+     ],
+     [
+      3276.8,
+      1710.72
+     ],
+     [
+      3481.6,
+      1710.72
+     ],
+     [
+      3686.4,
+      1710.72
+     ],
+     [
+      3891.2,
+      1710.72
+     ],
+     [
+      4096.0,
+      1710.72
+     ]
+    ]
+   }
+  },
+  {
+   "event_id": "NC2-SP-007",
+   "geometry": {
+    "type": "polygon",
+    "coordinates": [
+     [
+      775.0,
+      1215.0
+     ],
+     [
+      1705.0,
+      1215.0
+     ],
+     [
+      1705.0,
+      1755.0
+     ],
+     [
+      775.0,
+      1755.0
+     ]
+    ]
+   },
+   "diag_native": "bbox_2d"
+  },
+  {
+   "event_id": "NC2-SP-008",
+   "geometry": {
+    "type": "polygon",
+    "coordinates": [
+     [
+      790.5,
+      1282.5
+     ],
+     [
+      1193.5,
+      1282.5
+     ],
+     [
+      1193.5,
+      1377.0
+     ],
+     [
+      790.5,
+      1377.0
+     ]
+    ]
+   },
+   "diag_native": "bbox_2d"
+  },
+  {
+   "event_id": "NC2-SP-009",
+   "model": "/Users/lukaka/models/mlx-community/Qwen3.5-9B-4bit",
+   "raw": "```json\n{\n  \"type\": \"line\",\n  \"points\": [\n    [416, 496],\n    [416, 550],\n    [416, 600],\n    [416, 650],\n    [416, 700],\n    [416, 750],\n    [416, 800],\n    [416, 850],\n    [416, 900],\n    [416, 950]\n  ]\n}\n```",
+   "geometry": {
+    "type": "line",
+    "coordinates": [
+     [
+      1289.6,
+      1339.2
+     ],
+     [
+      1289.6,
+      1485.0
+     ],
+     [
+      1289.6,
+      1620.0
+     ],
+     [
+      1289.6,
+      1755.0
+     ],
+     [
+      1289.6,
+      1890.0
+     ],
+     [
+      1289.6,
+      2025.0
+     ],
+     [
+      1289.6,
+      2160.0
+     ],
+     [
+      1289.6,
+      2295.0
+     ],
+     [
+      1289.6,
+      2430.0
+     ],
+     [
+      1289.6,
+      2565.0
+     ]
+    ]
+   }
+  },
+  {
+   "event_id": "NC2-SP-010",
+   "geometry": {
+    "type": "polygon",
+    "coordinates": [
+     [
+      1193.5,
+      1174.5
+     ],
+     [
+      1395.0,
+      1174.5
+     ],
+     [
+      1395.0,
+      1255.5
+     ],
+     [
+      1193.5,
+      1255.5
+     ]
+    ]
+   },
+   "diag_native": "bbox_2d"
+  },
+  {
+   "event_id": "NC2-SP-011",
+   "model": "/Users/lukaka/models/mlx-community/Qwen3.5-9B-4bit",
+   "raw": "{\"type\": \"line\", \"points\": [[426.0, 666.0], [426.0, 666.0], [426.0, 666.0], [426.0, 666.0], [426.0, 666.0], [426.0, 666.0], [426.0, 666.0], [426.0, 666.0], [426.0, 666.0], [426.0, 666.0], [426.0, 666.0], [426.0, 666.0], [426.0, 666.0], [426.0, 666.0], [426.0, 666.0], [426.0, 666.0], [426.0, 666.0], [426.0, 666.0], [426.0, 666.0], [426.0, 666.0], [426.0, 666.0], [426.0, 666.0], [426.0, 666.0], [426.0, 666.0], [426.0, 666.0], [426.0, 666.0], [426.0, 666.0], [426.0, 666.0], [426.0, 666.0], [426.0, 666.0], [426.0, 666.0], [426.0, 666.0], [426.0, 666.0], [426.0, 666.0], [426.0, 666.0], [426.0, 666.0], [426.0, 666.0], [426.0, 666.0], [426.0, 666.0], [426.0, 666.0], [426.0, 666.0], [426.0, 666.0], [426.0, 666.0], [426.0, 666.0], [426.0, 666.0], [426.0, 666.0], [426.0, 666.0], [426.0, 666.0], [426.0, 666.0], [426.0, 666.0], [426.0, 666.0], [426.0, 666.0], [426.0, 666.0], [426.0, 666.0], [426.0, 666.0], [426.0, 666.0], [426.0, 666.0], [426.0, 666.0], [426.0, 666.0], [426.0, 666.0], [426.0, 666.0], [426.0, 666.0], [426.0, 666.0], [426.0, 666.0], [426.0, 666.0], [426.0, 666.0], [426.0, 666.0], [426.0, 666.0], [426.0, 666.0], [426.0, 666.0], [426.0, 666.0], [426.0, 666.0], [426.0, 666.0], [426.0, 666.0], [426.0, 666.0], [426.0, 666.0], [426.0, 666.0], [426.0, 666.0], [426.0, 666.0], [426.0, 666.0], [426.0, 666.0], [426.0, 666.0], [426.0, 666.0], [426.0, 666.0], [426.0, 666.0], [426.0, 666.0], [426.0, 666.0], [426.0, 666.0], [426.0, 666.0], [426.0, 666.0], [426.0, 666.0], [426.0, 666.0], [426.0, 666.0], [426.0, 666.0], [426.0, 666.0], [426.0, 666.0], [426.0, 666.0], [426.0, 666.0], [426.0, 666.0], [426.0, 666.0], [426.0, 666.0], [426.0, 666.0], [426.0, 666.0], [426.0, 666.0], [426.0, 666.0], [426.0, 666.0], [426.0, 666.0], [426.0, 666.0], [426.0, 666.0], [426.0, 666.0], [426.0, 666.0], [426.0, 666.0], [426.0, 666.0], [426.0, 666.0], [426.0, 666.0], [426.0, 666.0], [426.0, 666.0], [426.0, 666.0], [426.0, 666.0], [426.0, 666.0], [426.0, 666.0], [426.0, 666.0], [426.0, 666.0], [426.0, 666.0], [426.0, 666.0], [426.0, 666.0], [426.0, 666.0], [426.0, 666.0], [426.0, 666.0], [426.0, 666.0], [426.0, 666.0], [426.0, 666.0], [426.0, 666.0], [426.0, 666.0], [426.0, 666.0], [426.0, 666.0], [426.0, 666.0], [426.0, 666.0], [426.0, 666.0], [426.0, 666.0], [426.0, 666.0], [426.0, 666.0], [426.0, 666.0], [426.0, 666.0], [426.0, 666.0], [426.0, 666.0], [426.0, 666.0], [426.0, 666.0], [426.0, 666.0], [426.0, 666.0], [426.0, 666.0], [426.0, 666.0], [426.0, 666.0], [426.0, 666.0], [426.0, 666.0], [426.0, 666.0], [426.0, 666.0], [426.0, 666.0], [426.0, 666.0], [426.0, 666.0], [426.0, 666.0], [426.0, 666.0], [426.0, 666.0], [426.0, 666.0], [426.0, 666.0], [426.0, 666.0], [426.0, 666.0], [426.0, 666.0], [426.0, 666.0]]}",
+   "geometry": {
+    "type": "line",
+    "coordinates": [
+     [
+      1320.6,
+      1798.2
+     ],
+     [
+      1320.6,
+      1798.2
+     ],
+     [
+      1320.6,
+      1798.2
+     ],
+     [
+      1320.6,
+      1798.2
+     ],
+     [
+      1320.6,
+      1798.2
+     ],
+     [
+      1320.6,
+      1798.2
+     ],
+     [
+      1320.6,
+      1798.2
+     ],
+     [
+      1320.6,
+      1798.2
+     ],
+     [
+      1320.6,
+      1798.2
+     ],
+     [
+      1320.6,
+      1798.2
+     ],
+     [
+      1320.6,
+      1798.2
+     ],
+     [
+      1320.6,
+      1798.2
+     ],
+     [
+      1320.6,
+      1798.2
+     ],
+     [
+      1320.6,
+      1798.2
+     ],
+     [
+      1320.6,
+      1798.2
+     ],
+     [
+      1320.6,
+      1798.2
+     ],
+     [
+      1320.6,
+      1798.2
+     ],
+     [
+      1320.6,
+      1798.2
+     ],
+     [
+      1320.6,
+      1798.2
+     ],
+     [
+      1320.6,
+      1798.2
+     ],
+     [
+      1320.6,
+      1798.2
+     ],
+     [
+      1320.6,
+      1798.2
+     ],
+     [
+      1320.6,
+      1798.2
+     ],
+     [
+      1320.6,
+      1798.2
+     ],
+     [
+      1320.6,
+      1798.2
+     ],
+     [
+      1320.6,
+      1798.2
+     ],
+     [
+      1320.6,
+      1798.2
+     ],
+     [
+      1320.6,
+      1798.2
+     ],
+     [
+      1320.6,
+      1798.2
+     ],
+     [
+      1320.6,
+      1798.2
+     ],
+     [
+      1320.6,
+      1798.2
+     ],
+     [
+      1320.6,
+      1798.2
+     ],
+     [
+      1320.6,
+      1798.2
+     ],
+     [
+      1320.6,
+      1798.2
+     ],
+     [
+      1320.6,
+      1798.2
+     ],
+     [
+      1320.6,
+      1798.2
+     ],
+     [
+      1320.6,
+      1798.2
+     ],
+     [
+      1320.6,
+      1798.2
+     ],
+     [
+      1320.6,
+      1798.2
+     ],
+     [
+      1320.6,
+      1798.2
+     ],
+     [
+      1320.6,
+      1798.2
+     ],
+     [
+      1320.6,
+      1798.2
+     ],
+     [
+      1320.6,
+      1798.2
+     ],
+     [
+      1320.6,
+      1798.2
+     ],
+     [
+      1320.6,
+      1798.2
+     ],
+     [
+      1320.6,
+      1798.2
+     ],
+     [
+      1320.6,
+      1798.2
+     ],
+     [
+      1320.6,
+      1798.2
+     ],
+     [
+      1320.6,
+      1798.2
+     ],
+     [
+      1320.6,
+      1798.2
+     ],
+     [
+      1320.6,
+      1798.2
+     ],
+     [
+      1320.6,
+      1798.2
+     ],
+     [
+      1320.6,
+      1798.2
+     ],
+     [
+      1320.6,
+      1798.2
+     ],
+     [
+      1320.6,
+      1798.2
+     ],
+     [
+      1320.6,
+      1798.2
+     ],
+     [
+      1320.6,
+      1798.2
+     ],
+     [
+      1320.6,
+      1798.2
+     ],
+     [
+      1320.6,
+      1798.2
+     ],
+     [
+      1320.6,
+      1798.2
+     ],
+     [
+      1320.6,
+      1798.2
+     ],
+     [
+      1320.6,
+      1798.2
+     ],
+     [
+      1320.6,
+      1798.2
+     ],
+     [
+      1320.6,
+      1798.2
+     ],
+     [
+      1320.6,
+      1798.2
+     ],
+     [
+      1320.6,
+      1798.2
+     ],
+     [
+      1320.6,
+      1798.2
+     ],
+     [
+      1320.6,
+      1798.2
+     ],
+     [
+      1320.6,
+      1798.2
+     ],
+     [
+      1320.6,
+      1798.2
+     ],
+     [
+      1320.6,
+      1798.2
+     ],
+     [
+      1320.6,
+      1798.2
+     ],
+     [
+      1320.6,
+      1798.2
+     ],
+     [
+      1320.6,
+      1798.2
+     ],
+     [
+      1320.6,
+      1798.2
+     ],
+     [
+      1320.6,
+      1798.2
+     ],
+     [
+      1320.6,
+      1798.2
+     ],
+     [
+      1320.6,
+      1798.2
+     ],
+     [
+      1320.6,
+      1798.2
+     ],
+     [
+      1320.6,
+      1798.2
+     ],
+     [
+      1320.6,
+      1798.2
+     ],
+     [
+      1320.6,
+      1798.2
+     ],
+     [
+      1320.6,
+      1798.2
+     ],
+     [
+      1320.6,
+      1798.2
+     ],
+     [
+      1320.6,
+      1798.2
+     ],
+     [
+      1320.6,
+      1798.2
+     ],
+     [
+      1320.6,
+      1798.2
+     ],
+     [
+      1320.6,
+      1798.2
+     ],
+     [
+      1320.6,
+      1798.2
+     ],
+     [
+      1320.6,
+      1798.2
+     ],
+     [
+      1320.6,
+      1798.2
+     ],
+     [
+      1320.6,
+      1798.2
+     ],
+     [
+      1320.6,
+      1798.2
+     ],
+     [
+      1320.6,
+      1798.2
+     ],
+     [
+      1320.6,
+      1798.2
+     ],
+     [
+      1320.6,
+      1798.2
+     ],
+     [
+      1320.6,
+      1798.2
+     ],
+     [
+      1320.6,
+      1798.2
+     ],
+     [
+      1320.6,
+      1798.2
+     ],
+     [
+      1320.6,
+      1798.2
+     ],
+     [
+      1320.6,
+      1798.2
+     ],
+     [
+      1320.6,
+      1798.2
+     ],
+     [
+      1320.6,
+      1798.2
+     ],
+     [
+      1320.6,
+      1798.2
+     ],
+     [
+      1320.6,
+      1798.2
+     ],
+     [
+      1320.6,
+      1798.2
+     ],
+     [
+      1320.6,
+      1798.2
+     ],
+     [
+      1320.6,
+      1798.2
+     ],
+     [
+      1320.6,
+      1798.2
+     ],
+     [
+      1320.6,
+      1798.2
+     ],
+     [
+      1320.6,
+      1798.2
+     ],
+     [
+      1320.6,
+      1798.2
+     ],
+     [
+      1320.6,
+      1798.2
+     ],
+     [
+      1320.6,
+      1798.2
+     ],
+     [
+      1320.6,
+      1798.2
+     ],
+     [
+      1320.6,
+      1798.2
+     ],
+     [
+      1320.6,
+      1798.2
+     ],
+     [
+      1320.6,
+      1798.2
+     ],
+     [
+      1320.6,
+      1798.2
+     ],
+     [
+      1320.6,
+      1798.2
+     ],
+     [
+      1320.6,
+      1798.2
+     ],
+     [
+      1320.6,
+      1798.2
+     ],
+     [
+      1320.6,
+      1798.2
+     ],
+     [
+      1320.6,
+      1798.2
+     ],
+     [
+      1320.6,
+      1798.2
+     ],
+     [
+      1320.6,
+      1798.2
+     ],
+     [
+      1320.6,
+      1798.2
+     ],
+     [
+      1320.6,
+      1798.2
+     ],
+     [
+      1320.6,
+      1798.2
+     ],
+     [
+      1320.6,
+      1798.2
+     ],
+     [
+      1320.6,
+      1798.2
+     ],
+     [
+      1320.6,
+      1798.2
+     ],
+     [
+      1320.6,
+      1798.2
+     ],
+     [
+      1320.6,
+      1798.2
+     ],
+     [
+      1320.6,
+      1798.2
+     ],
+     [
+      1320.6,
+      1798.2
+     ],
+     [
+      1320.6,
+      1798.2
+     ],
+     [
+      1320.6,
+      1798.2
+     ],
+     [
+      1320.6,
+      1798.2
+     ],
+     [
+      1320.6,
+      1798.2
+     ],
+     [
+      1320.6,
+      1798.2
+     ],
+     [
+      1320.6,
+      1798.2
+     ],
+     [
+      1320.6,
+      1798.2
+     ],
+     [
+      1320.6,
+      1798.2
+     ],
+     [
+      1320.6,
+      1798.2
+     ],
+     [
+      1320.6,
+      1798.2
+     ],
+     [
+      1320.6,
+      1798.2
+     ],
+     [
+      1320.6,
+      1798.2
+     ],
+     [
+      1320.6,
+      1798.2
+     ],
+     [
+      1320.6,
+      1798.2
+     ],
+     [
+      1320.6,
+      1798.2
+     ],
+     [
+      1320.6,
+      1798.2
+     ],
+     [
+      1320.6,
+      1798.2
+     ],
+     [
+      1320.6,
+      1798.2
+     ],
+     [
+      1320.6,
+      1798.2
+     ],
+     [
+      1320.6,
+      1798.2
+     ],
+     [
+      1320.6,
+      1798.2
+     ],
+     [
+      1320.6,
+      1798.2
+     ],
+     [
+      1320.6,
+      1798.2
+     ],
+     [
+      1320.6,
+      1798.2
+     ],
+     [
+      1320.6,
+      1798.2
+     ],
+     [
+      1320.6,
+      1798.2
+     ],
+     [
+      1320.6,
+      1798.2
+     ],
+     [
+      1320.6,
+      1798.2
+     ],
+     [
+      1320.6,
+      1798.2
+     ],
+     [
+      1320.6,
+      1798.2
+     ],
+     [
+      1320.6,
+      1798.2
+     ],
+     [
+      1320.6,
+      1798.2
+     ],
+     [
+      1320.6,
+      1798.2
+     ]
+    ]
+   }
+  },
+  {
+   "event_id": "NC2-SP-012",
+   "geometry": {
+    "type": "point",
+    "coordinates": [
+     [
+      1085.0,
+      1323.0
+     ]
+    ]
+   },
+   "diag_native": "point_2d"
+  },
+  {
+   "event_id": "NC2-SP-014",
+   "geometry": {
+    "type": "polygon",
+    "coordinates": [
+     [
+      420.0,
+      1430.0
+     ],
+     [
+      735.0,
+      1430.0
+     ],
+     [
+      735.0,
+      1690.0
+     ],
+     [
+      420.0,
+      1690.0
+     ]
+    ]
+   },
+   "diag_native": "bbox_2d"
+  },
+  {
+   "event_id": "NC2-SP-015",
+   "model": "/Users/lukaka/models/mlx-community/Qwen3.5-9B-4bit",
+   "raw": "{\"type\": \"box\", \"bbox\": [850, 280, 950, 380]}",
+   "geometry": {
+    "type": "polygon",
+    "coordinates": [
+     [
+      1785.0,
+      728.0
+     ],
+     [
+      1995.0,
+      728.0
+     ],
+     [
+      1995.0,
+      988.0
+     ],
+     [
+      1785.0,
+      988.0
+     ]
+    ]
+   }
+  },
+  {
+   "event_id": "NC2-SP-016",
+   "geometry": {
+    "type": "polygon",
+    "coordinates": [
+     [
+      1155.0,
+      728.0
+     ],
+     [
+      1365.0,
+      728.0
+     ],
+     [
+      1365.0,
+      832.0
+     ],
+     [
+      1155.0,
+      832.0
+     ]
+    ]
+   },
+   "diag_native": "bbox_2d"
+  },
+  {
+   "event_id": "NC2-SP-017",
+   "geometry": {
+    "type": "polygon",
+    "coordinates": [
+     [
+      1821.15,
+      482.8
+     ],
+     [
+      2127.87,
+      482.8
+     ],
+     [
+      2127.87,
+      1207.0
+     ],
+     [
+      1821.15,
+      1207.0
+     ]
+    ]
+   },
+   "diag_native": "bbox_2d"
+  },
+  {
+   "event_id": "NC2-SP-018",
+   "model": "/Users/lukaka/models/mlx-community/Qwen3.5-9B-4bit",
+   "raw": "```json\n{\"type\": \"box\", \"bbox\": [296, 305, 350, 380]}\n```",
+   "geometry": {
+    "type": "polygon",
+    "coordinates": [
+     [
+      630.48,
+      1037.0
+     ],
+     [
+      745.5,
+      1037.0
+     ],
+     [
+      745.5,
+      1292.0
+     ],
+     [
+      630.48,
+      1292.0
+     ]
+    ]
+   }
+  },
+  {
+   "event_id": "NC2-SP-019",
+   "geometry": {
+    "type": "polygon",
+    "coordinates": [
+     [
+      332.28,
+      1139.0
+     ],
+     [
+      479.25,
+      1139.0
+     ],
+     [
+      479.25,
+      1241.0
+     ],
+     [
+      332.28,
+      1241.0
+     ]
+    ]
+   },
+   "diag_native": "bbox_2d"
+  },
+  {
+   "event_id": "NC2-SP-020",
+   "geometry": {
+    "type": "polygon",
+    "coordinates": [
+     [
+      670.95,
+      1343.0
+     ],
+     [
+      905.25,
+      1343.0
+     ],
+     [
+      905.25,
+      1530.0
+     ],
+     [
+      670.95,
+      1530.0
+     ]
+    ]
+   },
+   "diag_native": "bbox_2d"
+  },
+  {
+   "event_id": "NC2-SP-021",
+   "geometry": {
+    "type": "polygon",
+    "coordinates": [
+     [
+      1810.5,
+      2006.0
+     ],
+     [
+      1917.0,
+      2006.0
+     ],
+     [
+      1917.0,
+      2210.0
+     ],
+     [
+      1810.5,
+      2210.0
+     ]
+    ]
+   },
+   "diag_native": "bbox_2d"
+  },
+  {
+   "event_id": "NC2-SP-022",
+   "geometry": {
+    "type": "polygon",
+    "coordinates": [
+     [
+      1185.82,
+      2093.45
+     ],
+     [
+      1467.0,
+      2093.45
+     ],
+     [
+      1467.0,
+      2248.0
+     ],
+     [
+      1185.82,
+      2248.0
+     ]
+    ]
+   },
+   "diag_native": "bbox_2d"
+  },
+  {
+   "event_id": "NC2-SP-023",
+   "model": "/Users/lukaka/models/mlx-community/Qwen3.5-9B-4bit",
+   "raw": "{\"type\": \"box\", \"bbox\": [825, 335, 891, 385]}",
+   "geometry": {
+    "type": "polygon",
+    "coordinates": [
+     [
+      2017.12,
+      941.35
+     ],
+     [
+      2178.49,
+      941.35
+     ],
+     [
+      2178.49,
+      1081.85
+     ],
+     [
+      2017.12,
+      1081.85
+     ]
+    ]
+   }
+  },
+  {
+   "event_id": "NC2-SP-024",
+   "model": "/Users/lukaka/models/mlx-community/Qwen3.5-9B-4bit",
+   "raw": "{\"type\": \"box\", \"bbox\": [815, 335, 890, 395]}",
+   "geometry": {
+    "type": "polygon",
+    "coordinates": [
+     [
+      1992.67,
+      941.35
+     ],
+     [
+      2176.05,
+      941.35
+     ],
+     [
+      2176.05,
+      1109.95
+     ],
+     [
+      1992.67,
+      1109.95
+     ]
+    ]
+   }
+  },
+  {
+   "event_id": "NC2-SP-025",
+   "model": "/Users/lukaka/models/mlx-community/Qwen3.5-9B-4bit",
+   "raw": "{\n  \"type\": \"line\",\n  \"points\": [\n    [480, 400],\n    [480, 350],\n    [500, 350],\n    [550, 350],\n    [600, 350],\n    [650, 350],\n    [700, 350],\n    [750, 350],\n    [800, 350],\n    [850, 350],\n    [900, 350],\n    [950, 350],\n    [950, 400],\n    [950, 450],\n    [950, 500],\n    [950, 550],\n    [950, 600],\n    [950, 650],\n    [950, 700],\n    [950, 750],\n    [950, 800],\n    [950, 850],\n    [950, 900],\n    [950, 950],\n    [950, 1000]\n  ]\n}",
+   "geometry": {
+    "type": "line",
+    "coordinates": [
+     [
+      1173.6,
+      1124.0
+     ],
+     [
+      1173.6,
+      983.5
+     ],
+     [
+      1222.5,
+      983.5
+     ],
+     [
+      1344.75,
+      983.5
+     ],
+     [
+      1467.0,
+      983.5
+     ],
+     [
+      1589.25,
+      983.5
+     ],
+     [
+      1711.5,
+      983.5
+     ],
+     [
+      1833.75,
+      983.5
+     ],
+     [
+      1956.0,
+      983.5
+     ],
+     [
+      2078.25,
+      983.5
+     ],
+     [
+      2200.5,
+      983.5
+     ],
+     [
+      2322.75,
+      983.5
+     ],
+     [
+      2322.75,
+      1124.0
+     ],
+     [
+      2322.75,
+      1264.5
+     ],
+     [
+      2322.75,
+      1405.0
+     ],
+     [
+      2322.75,
+      1545.5
+     ],
+     [
+      2322.75,
+      1686.0
+     ],
+     [
+      2322.75,
+      1826.5
+     ],
+     [
+      2322.75,
+      1967.0
+     ],
+     [
+      2322.75,
+      2107.5
+     ],
+     [
+      2322.75,
+      2248.0
+     ],
+     [
+      2322.75,
+      2388.5
+     ],
+     [
+      2322.75,
+      2529.0
+     ],
+     [
+      2322.75,
+      2669.5
+     ],
+     [
+      2322.75,
+      2810.0
+     ]
+    ]
+   }
+  },
+  {
+   "event_id": "NC2-SP-026",
+   "model": "/Users/lukaka/models/mlx-community/Qwen3.5-9B-4bit",
+   "raw": "{\n  \"type\": \"line\",\n  \"points\": [\n    [485, 400],\n    [500, 450],\n    [520, 500],\n    [540, 550],\n    [560, 600],\n    [580, 650],\n    [600, 700],\n    [620, 750],\n    [640, 800],\n    [660, 850],\n    [680, 900],\n    [700, 950]\n  ]\n}",
+   "geometry": {
+    "type": "line",
+    "coordinates": [
+     [
+      1185.82,
+      1124.0
+     ],
+     [
+      1222.5,
+      1264.5
+     ],
+     [
+      1271.4,
+      1405.0
+     ],
+     [
+      1320.3,
+      1545.5
+     ],
+     [
+      1369.2,
+      1686.0
+     ],
+     [
+      1418.1,
+      1826.5
+     ],
+     [
+      1467.0,
+      1967.0
+     ],
+     [
+      1515.9,
+      2107.5
+     ],
+     [
+      1564.8,
+      2248.0
+     ],
+     [
+      1613.7,
+      2388.5
+     ],
+     [
+      1662.6,
+      2529.0
+     ],
+     [
+      1711.5,
+      2669.5
+     ]
+    ]
+   }
+  },
+  {
+   "event_id": "NC2-SP-027",
+   "model": "/Users/lukaka/models/mlx-community/Qwen3.5-9B-4bit",
+   "raw": "{\"type\": \"line\", \"points\": [[650, 310], [750, 260]]}",
+   "geometry": {
+    "type": "line",
+    "coordinates": [
+     [
+      1589.25,
+      871.1
+     ],
+     [
+      1833.75,
+      730.6
+     ]
+    ]
+   }
+  },
+  {
+   "event_id": "NC2-SP-028",
+   "geometry": {
+    "type": "point",
+    "coordinates": [
+     [
+      1505.88,
+      416.5
+     ]
+    ]
+   },
+   "diag_native": "point_2d"
+  },
+  {
+   "event_id": "NC2-SP-029",
+   "model": "/Users/lukaka/models/mlx-community/Qwen3.5-9B-4bit",
+   "raw": "{\"type\": \"line\", \"points\": [[350, 850], [550, 650]]}",
+   "geometry": {
+    "type": "line",
+    "coordinates": [
+     [
+      740.25,
+      1011.5
+     ],
+     [
+      1163.25,
+      773.5
+     ]
+    ]
+   }
+  },
+  {
+   "event_id": "NC2-SP-030",
+   "model": "/Users/lukaka/models/mlx-community/Qwen3.5-9B-4bit",
+   "raw": "```json\n[\n\t{\"type\": \"box\", \"bbox\": [455, 455, 550, 550]}\n]\n```",
+   "geometry": {
+    "type": "polygon",
+    "coordinates": [
+     [
+      962.33,
+      541.45
+     ],
+     [
+      1163.25,
+      541.45
+     ],
+     [
+      1163.25,
+      654.5
+     ],
+     [
+      962.33,
+      654.5
+     ]
+    ]
+   }
+  },
+  {
+   "event_id": "NC2-SP-031",
+   "geometry": {
+    "type": "point",
+    "coordinates": [
+     [
+      1717.38,
+      495.04
+     ]
+    ]
+   },
+   "diag_native": "point_2d"
+  },
+  {
+   "event_id": "NC2-SP-032",
+   "model": "/Users/lukaka/models/mlx-community/Qwen3.5-9B-4bit",
+   "raw": "{\"type\": \"line\", \"points\": [[800, 350], [850, 350]]}",
+   "geometry": {
+    "type": "line",
+    "coordinates": [
+     [
+      1692.0,
+      416.5
+     ],
+     [
+      1797.75,
+      416.5
+     ]
+    ]
+   }
+  },
+  {
+   "event_id": "NC2-SP-033",
+   "model": "/Users/lukaka/models/mlx-community/Qwen3.5-9B-4bit",
+   "raw": "{\"type\": \"box\", \"bbox\": [625, 335, 669, 400]}",
+   "geometry": {
+    "type": "polygon",
+    "coordinates": [
+     [
+      2560.0,
+      916.22
+     ],
+     [
+      2740.22,
+      916.22
+     ],
+     [
+      2740.22,
+      1094.0
+     ],
+     [
+      2560.0,
+      1094.0
+     ]
+    ]
+   }
+  },
+  {
+   "event_id": "NC2-SP-034",
+   "geometry": {
+    "type": "polygon",
+    "coordinates": [
+     [
+      2375.68,
+      1682.02
+     ],
+     [
+      2703.36,
+      1682.02
+     ],
+     [
+      2703.36,
+      1914.5
+     ],
+     [
+      2375.68,
+      1914.5
+     ]
+    ]
+   },
+   "diag_native": "bbox_2d"
+  },
+  {
+   "event_id": "NC2-SP-035",
+   "geometry": {
+    "type": "polygon",
+    "coordinates": [
+     [
+      2564.1,
+      916.22
+     ],
+     [
+      2736.13,
+      916.22
+     ],
+     [
+      2736.13,
+      1080.33
+     ],
+     [
+      2564.1,
+      1080.33
+     ]
+    ]
+   },
+   "diag_native": "bbox_2d"
+  },
+  {
+   "event_id": "NC2-SP-037",
+   "model": "/Users/lukaka/models/mlx-community/Qwen3.5-9B-4bit",
+   "raw": "{\"type\": \"box\", \"bbox\": [765, 85, 816, 135]}",
+   "geometry": {
+    "type": "polygon",
+    "coordinates": [
+     [
+      3133.44,
+      185.38
+     ],
+     [
+      3342.34,
+      185.38
+     ],
+     [
+      3342.34,
+      294.44
+     ],
+     [
+      3133.44,
+      294.44
+     ]
+    ]
+   }
+  },
+  {
+   "event_id": "NC2-SP-038",
+   "model": "/Users/lukaka/models/mlx-community/Qwen3.5-9B-4bit",
+   "raw": "{\"type\": \"box\", \"bbox\": [255, 125, 315, 185]}",
+   "geometry": {
+    "type": "polygon",
+    "coordinates": [
+     [
+      1044.48,
+      272.62
+     ],
+     [
+      1290.24,
+      272.62
+     ],
+     [
+      1290.24,
+      403.49
+     ],
+     [
+      1044.48,
+      403.49
+     ]
+    ]
+   }
+  },
+  {
+   "event_id": "NC2-SP-039",
+   "geometry": {
+    "type": "polygon",
+    "coordinates": [
+     [
+      1249.28,
+      1428.56
+     ],
+     [
+      1454.08,
+      1428.56
+     ],
+     [
+      1454.08,
+      1493.99
+     ],
+     [
+      1249.28,
+      1493.99
+     ]
+    ]
+   },
+   "diag_native": "bbox_2d"
+  },
+  {
+   "event_id": "NC2-SP-040",
+   "geometry": {
+    "type": "polygon",
+    "coordinates": [
+     [
+      901.12,
+      85.06
+     ],
+     [
+      4009.98,
+      85.06
+     ],
+     [
+      4009.98,
+      2126.47
+     ],
+     [
+      901.12,
+      2126.47
+     ]
+    ]
+   },
+   "diag_native": "bbox_2d"
+  },
+  {
+   "event_id": "NC2-SP-041",
+   "model": "/Users/lukaka/models/mlx-community/Qwen3.5-9B-4bit",
+   "raw": "```json\n{\n  \"type\": \"box\",\n  \"bbox\": [850, 360, 900, 400]\n}\n```",
+   "geometry": {
+    "type": "polygon",
+    "coordinates": [
+     [
+      3481.6,
+      1043.64
+     ],
+     [
+      3686.4,
+      1043.64
+     ],
+     [
+      3686.4,
+      1159.6
+     ],
+     [
+      3481.6,
+      1159.6
+     ]
+    ]
+   }
+  },
+  {
+   "event_id": "NC2-SP-042",
+   "model": "/Users/lukaka/models/mlx-community/Qwen3.5-9B-4bit",
+   "raw": "```json\n{\n  \"type\": \"line\",\n  \"points\": [\n    [\n      550,\n      550\n    ],\n    [\n      450,\n      550\n    ],\n    [\n      400,\n      550\n    ],\n    [\n      350,\n      550\n    ],\n    [\n      300,\n      550\n    ],\n    [\n      250,\n      550\n    ],\n    [\n      200,\n      550\n    ],\n    [\n      150,\n      550\n    ],\n    [\n      100,\n      550\n    ],\n    [\n      50,\n      550\n    ]\n  ]\n}\n```",
+   "geometry": {
+    "type": "line",
+    "coordinates": [
+     [
+      2252.8,
+      1594.45
+     ],
+     [
+      1843.2,
+      1594.45
+     ],
+     [
+      1638.4,
+      1594.45
+     ],
+     [
+      1433.6,
+      1594.45
+     ],
+     [
+      1228.8,
+      1594.45
+     ],
+     [
+      1024.0,
+      1594.45
+     ],
+     [
+      819.2,
+      1594.45
+     ],
+     [
+      614.4,
+      1594.45
+     ],
+     [
+      409.6,
+      1594.45
+     ],
+     [
+      204.8,
+      1594.45
+     ]
+    ]
+   }
+  },
+  {
+   "event_id": "NC2-SP-043",
+   "model": "/Users/lukaka/models/mlx-community/Qwen3.5-9B-4bit",
+   "raw": "```json\n{\n  \"type\": \"line\",\n  \"points\": [\n    [462, 696],\n    [462, 715],\n    [462, 734],\n    [462, 753],\n    [462, 772],\n    [462, 791],\n    [462, 810],\n    [462, 829],\n    [462, 848],\n    [462, 867],\n    [462, 886],\n    [462, 905],\n    [462, 924],\n    [462, 943],\n    [462, 962],\n    [462, 981]\n  ]\n}\n```",
+   "geometry": {
+    "type": "line",
+    "coordinates": [
+     [
+      1892.35,
+      2017.7
+     ],
+     [
+      1892.35,
+      2072.78
+     ],
+     [
+      1892.35,
+      2127.87
+     ],
+     [
+      1892.35,
+      2182.95
+     ],
+     [
+      1892.35,
+      2238.03
+     ],
+     [
+      1892.35,
+      2293.11
+     ],
+     [
+      1892.35,
+      2348.19
+     ],
+     [
+      1892.35,
+      2403.27
+     ],
+     [
+      1892.35,
+      2458.35
+     ],
+     [
+      1892.35,
+      2513.43
+     ],
+     [
+      1892.35,
+      2568.51
+     ],
+     [
+      1892.35,
+      2623.59
+     ],
+     [
+      1892.35,
+      2678.68
+     ],
+     [
+      1892.35,
+      2733.76
+     ],
+     [
+      1892.35,
+      2788.84
+     ],
+     [
+      1892.35,
+      2843.92
+     ]
+    ]
+   }
+  },
+  {
+   "event_id": "NC2-SP-044",
+   "model": "/Users/lukaka/models/mlx-community/Qwen3.5-9B-4bit",
+   "raw": "```json\n{\n  \"type\": \"line\",\n  \"points\": [\n    [450, 850],\n    [450, 900],\n    [450, 950],\n    [450, 1000]\n  ]\n}\n```",
+   "geometry": {
+    "type": "line",
+    "coordinates": [
+     [
+      1843.2,
+      2464.15
+     ],
+     [
+      1843.2,
+      2609.1
+     ],
+     [
+      1843.2,
+      2754.05
+     ],
+     [
+      1843.2,
+      2899.0
+     ]
+    ]
+   }
+  },
+  {
+   "event_id": "NC2-SP-045",
+   "model": "/Users/lukaka/models/mlx-community/Qwen3.5-9B-4bit",
+   "raw": "```json\n[\n\t{\"type\": \"line\", \"points\": [[425, 750], [850, 750]]}\n]\n```",
+   "geometry": {
+    "type": "line",
+    "coordinates": [
+     [
+      1740.8,
+      2156.25
+     ],
+     [
+      3481.6,
+      2156.25
+     ]
+    ]
+   }
+  },
+  {
+   "event_id": "NC2-SP-046",
+   "model": "/Users/lukaka/models/mlx-community/Qwen3.5-9B-4bit",
+   "raw": "{\n  \"type\": \"line\",\n  \"points\": [\n    [850, 680],\n    [750, 750]\n  ]\n}",
+   "geometry": {
+    "type": "line",
+    "coordinates": [
+     [
+      3481.6,
+      1955.0
+     ],
+     [
+      3072.0,
+      2156.25
+     ]
+    ]
+   }
+  },
+  {
+   "event_id": "NC2-SP-047",
+   "model": "/Users/lukaka/models/mlx-community/Qwen3.5-9B-4bit",
+   "raw": "```json\n[\n\t{\"type\": \"box\", \"bbox\": [815, 585, 895, 650]}\n]\n```",
+   "geometry": {
+    "type": "polygon",
+    "coordinates": [
+     [
+      3338.24,
+      1681.88
+     ],
+     [
+      3665.92,
+      1681.88
+     ],
+     [
+      3665.92,
+      1868.75
+     ],
+     [
+      3338.24,
+      1868.75
+     ]
+    ]
+   }
+  },
+  {
+   "event_id": "NC2-SP-048",
+   "geometry": {
+    "type": "polygon",
+    "coordinates": [
+     [
+      2867.2,
+      588.75
+     ],
+     [
+      3891.2,
+      588.75
+     ],
+     [
+      3891.2,
+      2551.25
+     ],
+     [
+      2867.2,
+      2551.25
+     ]
+    ]
+   },
+   "diag_native": "bbox_2d"
+  },
+  {
+   "event_id": "NC2-SP-049",
+   "geometry": {
+    "type": "polygon",
+    "coordinates": [
+     [
+      1597.44,
+      2433.5
+     ],
+     [
+      2048.0,
+      2433.5
+     ],
+     [
+      2048.0,
+      2551.25
+     ],
+     [
+      1597.44,
+      2551.25
+     ]
+    ]
+   },
+   "diag_native": "bbox_2d"
+  },
+  {
+   "event_id": "NC2-SP-050",
+   "geometry": {
+    "type": "point",
+    "coordinates": [
+     [
+      2662.4,
+      1819.62
+     ]
+    ]
+   },
+   "diag_native": "point_2d"
+  },
+  {
+   "event_id": "NC2-SP-051",
+   "geometry": {
+    "type": "polygon",
+    "coordinates": [
+     [
+      2252.8,
+      1456.0
+     ],
+     [
+      2867.2,
+      1456.0
+     ],
+     [
+      2867.2,
+      1680.0
+     ],
+     [
+      2252.8,
+      1680.0
+     ]
+    ]
+   },
+   "diag_native": "bbox_2d"
+  },
+  {
+   "event_id": "NC2-SP-052",
+   "model": "/Users/lukaka/models/mlx-community/Qwen3.5-9B-4bit",
+   "raw": "```json\n{\n  \"type\": \"line\",\n  \"points\": [\n    [466, 600],\n    [300, 450]\n  ]\n}\n```",
+   "geometry": {
+    "type": "line",
+    "coordinates": [
+     [
+      1908.74,
+      1344.0
+     ],
+     [
+      1228.8,
+      1008.0
+     ]
+    ]
+   }
+  },
+  {
+   "event_id": "NC2-SP-053",
+   "geometry": {
+    "type": "point",
+    "coordinates": [
+     [
+      1497.6,
+      2530.8
+     ]
+    ]
+   },
+   "diag_native": "point_2d"
+  },
+  {
+   "event_id": "NC2-SP-054",
+   "model": "/Users/lukaka/models/mlx-community/Qwen3.5-9B-4bit",
+   "raw": "```json\n[\n\t{\"type\": \"line\", \"points\": [[412, 615], [555, 775]]}\n]\n```",
+   "geometry": {
+    "type": "line",
+    "coordinates": [
+     [
+      1483.2,
+      2337.0
+     ],
+     [
+      1998.0,
+      2945.0
+     ]
+    ]
+   }
+  },
+  {
+   "event_id": "NC2-SP-055",
+   "geometry": {
+    "type": "polygon",
+    "coordinates": [
+     [
+      525.0,
+      1512.0
+     ],
+     [
+      1095.0,
+      1512.0
+     ],
+     [
+      1095.0,
+      1918.0
+     ],
+     [
+      525.0,
+      1918.0
+     ]
+    ]
+   },
+   "diag_native": "bbox_2d"
+  },
+  {
+   "event_id": "NC2-SP-056",
+   "model": "/Users/lukaka/models/mlx-community/Qwen3.5-9B-4bit",
+   "raw": "{\n  \"type\": \"line\",\n  \"points\": [\n    [150, 450],\n    [150, 600],\n    [200, 650],\n    [250, 700],\n    [300, 750],\n    [350, 800],\n    [400, 850],\n    [450, 900],\n    [500, 950]\n  ]\n}",
+   "geometry": {
+    "type": "line",
+    "coordinates": [
+     [
+      450.0,
+      1350.0
+     ],
+     [
+      450.0,
+      1800.0
+     ],
+     [
+      600.0,
+      1950.0
+     ],
+     [
+      750.0,
+      2100.0
+     ],
+     [
+      900.0,
+      2250.0
+     ],
+     [
+      1050.0,
+      2400.0
+     ],
+     [
+      1200.0,
+      2550.0
+     ],
+     [
+      1350.0,
+      2700.0
+     ],
+     [
+      1500.0,
+      2850.0
+     ]
+    ]
+   }
+  },
+  {
+   "event_id": "NC2-SP-057",
+   "geometry": {
+    "type": "polygon",
+    "coordinates": [
+     [
+      630.0,
+      1459.5
+     ],
+     [
+      882.0,
+      1459.5
+     ],
+     [
+      882.0,
+      1575.0
+     ],
+     [
+      630.0,
+      1575.0
+     ]
+    ]
+   },
+   "diag_native": "bbox_2d"
+  },
+  {
+   "event_id": "NC2-SP-058",
+   "model": "/Users/lukaka/models/mlx-community/Qwen3.5-9B-4bit",
+   "raw": "{\"type\": \"box\", \"bbox\": [262, 310, 415, 580]}",
+   "geometry": {
+    "type": "polygon",
+    "coordinates": [
+     [
+      681.2,
+      930.0
+     ],
+     [
+      1079.0,
+      930.0
+     ],
+     [
+      1079.0,
+      1740.0
+     ],
+     [
+      681.2,
+      1740.0
+     ]
+    ]
+   }
+  },
+  {
+   "event_id": "NC2-SP-060",
+   "model": "/Users/lukaka/models/mlx-community/Qwen3.5-9B-4bit",
+   "raw": "{\n  \"type\": \"line\",\n  \"points\": [\n    [269, 106],\n    [271, 356]\n  ]\n}",
+   "geometry": {
+    "type": "line",
+    "coordinates": [
+     [
+      1049.1,
+      408.1
+     ],
+     [
+      1056.9,
+      1370.6
+     ]
+    ]
+   }
+  },
+  {
+   "event_id": "Z0002",
+   "model": "/Users/lukaka/models/mlx-community/Qwen3.5-9B-4bit",
+   "raw": "```json\n{\n  \"type\": \"box\",\n  \"bbox\": [\n    450,\n    450,\n    650,\n    650\n  ]\n}\n```",
+   "geometry": {
+    "type": "polygon",
+    "coordinates": [
+     [
+      692.1,
+      789.3
+     ],
+     [
+      999.7,
+      789.3
+     ],
+     [
+      999.7,
+      1140.1
+     ],
+     [
+      692.1,
+      1140.1
+     ]
+    ]
+   }
+  },
+  {
+   "event_id": "Z0009",
+   "model": "/Users/lukaka/models/mlx-community/Qwen3.5-9B-4bit",
+   "raw": "{\"type\": \"line\", \"points\": [[625, 455], [750, 475], [850, 490], [950, 505]]}",
+   "geometry": {
+    "type": "line",
+    "coordinates": [
+     [
+      961.25,
+      798.07
+     ],
+     [
+      1153.5,
+      833.15
+     ],
+     [
+      1307.3,
+      859.46
+     ],
+     [
+      1461.1,
+      885.77
+     ]
+    ]
+   }
+  },
+  {
+   "event_id": "Z0010",
+   "model": "/Users/lukaka/models/mlx-community/Qwen3.5-9B-4bit",
+   "raw": "{\"type\": \"box\", \"bbox\": [726, 200, 851, 325]}",
+   "geometry": {
+    "type": "polygon",
+    "coordinates": [
+     [
+      1116.59,
+      350.8
+     ],
+     [
+      1308.84,
+      350.8
+     ],
+     [
+      1308.84,
+      570.05
+     ],
+     [
+      1116.59,
+      570.05
+     ]
+    ]
+   }
+  }
+ ]
+}

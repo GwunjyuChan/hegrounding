@@ -1,0 +1,723 @@
+{
+  "observations" : [
+    {
+      "bbox" : [
+        616.18606072524676,
+        15.627907081208491,
+        1533.767420588528,
+        71.44186048086658
+      ],
+      "tile" : 0,
+      "text" : "Plan der Schlacht von PULTISK den 26Dec",
+      "conf" : 1
+    },
+    {
+      "tile" : 0,
+      "text" : "Plocochowo",
+      "conf" : 1,
+      "bbox" : [
+        1019.9968329546332,
+        234.78344827753421,
+        1185.7706061479926,
+        265.30957513910653
+      ]
+    },
+    {
+      "conf" : 1,
+      "bbox" : [
+        167.44185975648799,
+        1058.2325578325199,
+        279.06976655580439,
+        1091.7209306352543
+      ],
+      "text" : "Kalcice",
+      "tile" : 0
+    },
+    {
+      "text" : "* Warschan",
+      "conf" : 1,
+      "bbox" : [
+        103.32279164482193,
+        1161.0195355690216,
+        189.32093007255631,
+        1188.6139531410431
+      ],
+      "tile" : 0
+    },
+    {
+      "text" : "Renroi",
+      "tile" : 0,
+      "conf" : 1,
+      "bbox" : [
+        138.33164794147967,
+        1216.5191989367859,
+        218.87765319050311,
+        1248.2249865954773
+      ]
+    },
+    {
+      "text" : "A.L. Iupulleny de rueracien infintene in 3 2kfim",
+      "tile" : 0,
+      "bbox" : [
+        28.218046966397907,
+        1258.7177411057987,
+        313.5507190855385,
+        1293.9072514512577
+      ],
+      "conf" : 0.5
+    },
+    {
+      "conf" : 1,
+      "tile" : 0,
+      "bbox" : [
+        12.430926626630139,
+        1272.0104577800475,
+        284.87938243717701,
+        1311.6121881267272
+      ],
+      "text" : "B'B\"Bfrantgarde des Groumals Barday de Jollu"
+    },
+    {
+      "bbox" : [
+        30.537699539123821,
+        1287.4154315673695,
+        262.26458247369413,
+        1320.6387019836293
+      ],
+      "conf" : 1,
+      "text" : "C. C. Detaschenent ales beneras Buagpratt",
+      "tile" : 0
+    },
+    {
+      "tile" : 0,
+      "text" : "D.D.",
+      "conf" : 1,
+      "bbox" : [
+        29.023256813897156,
+        1310.5116279618346,
+        58.046511208428413,
+        1323.9069765107238
+      ]
+    },
+    {
+      "conf" : 1,
+      "text" : "Jorpeschobene dirallerie.",
+      "bbox" : [
+        66.976741103558851,
+        1310.5116284170817,
+        198.69767311039482,
+        1328.3720925131511
+      ],
+      "tile" : 0
+    },
+    {
+      "bbox" : [
+        28.409202009039234,
+        1322.1377748392365,
+        360.05495396216423,
+        1354.7200616739533
+      ],
+      "text" : "E.E. hostekmnchaine, unteestube sheml(0.Nbardonedbesuneu",
+      "conf" : 0.5,
+      "tile" : 0
+    },
+    {
+      "tile" : 0,
+      "text" : "An Bateailor der Ae~ Dinaiman deVarnr Bsidke",
+      "bbox" : [
+        64.166300055197013,
+        1337.8917791778995,
+        347.00339722316573,
+        1372.2338240082217
+      ],
+      "conf" : 1
+    },
+    {
+      "tile" : 0,
+      "bbox" : [
+        30.59593183337023,
+        1351.6905239800221,
+        360.34556562243273,
+        1390.245892403484
+      ],
+      "text" : "G.G. Pormation desforpader Merchallcbannes cum.dngn\/\/",
+      "conf" : 1
+    },
+    {
+      "tile" : 0,
+      "bbox" : [
+        66.21692409120169,
+        1369.6761679103938,
+        476.05051173768607,
+        1410.619307940301
+      ],
+      "conf" : 1,
+      "text" : "Die havalleric des Genernls Baggnrut nele ach gegenden tinken Ehigel"
+    },
+    {
+      "conf" : 1,
+      "bbox" : [
+        66.976749658132633,
+        1390.8837210561558,
+        214.32558083489045,
+        1406.9999997045322
+      ],
+      "tile" : 0,
+      "text" : "des Detaschements sumnick."
+    },
+    {
+      "text" : "I. T. Das4* Jager Regiment sahmarmt vor derFront des Oonerals Daddonnut aus",
+      "conf" : 1,
+      "bbox" : [
+        32.961291147258464,
+        1405.0684826205531,
+        484.82704432108653,
+        1440.6821148227016
+      ],
+      "tile" : 0
+    },
+    {
+      "tile" : 0,
+      "text" : "K.K",
+      "conf" : 1,
+      "bbox" : [
+        29.023255040493282,
+        1422.1395350561556,
+        62.511627843227657,
+        1437.767441855472
+      ]
+    },
+    {
+      "text" : "Goneral Bominsc seadet +Batallme an Toutarlung duser bencrulr",
+      "bbox" : [
+        64.352119799113922,
+        1419.4218996331563,
+        447.05643498466077,
+        1452.8443105981221
+      ],
+      "conf" : 1,
+      "tile" : 0
+    },
+    {
+      "bbox" : [
+        32.88498648143343,
+        1433.3765871219284,
+        514.0662303779178,
+        1469.7403680972702
+      ],
+      "conf" : 1,
+      "tile" : 0,
+      "text" : "WI. Ihe varyeschobene russrische davelleve scht sich bemctranaravder Franzosar"
+    },
+    {
+      "conf" : 1,
+      "text" : "allmahlig sınid; Geheral Anhükmll YSHasndronemuf dau reddm Mügel des",
+      "tile" : 0,
+      "bbox" : [
+        68.699137289676173,
+        1450.9664951675768,
+        505.29258211389492,
+        1491.0113674515123
+      ]
+    },
+    {
+      "text" : "Generale Baagomut",
+      "bbox" : [
+        66.9767448810817,
+        1471.0000002657005,
+        180.83721088449965,
+        1491.3488371645042
+      ],
+      "conf" : 1,
+      "tile" : 0
+    },
+    {
+      "bbox" : [
+        28.160251570990056,
+        1481.3734056682556,
+        489.44238658075568,
+        1524.5831968517273
+      ],
+      "tile" : 0,
+      "conf" : 1,
+      "text" : "ML.NL. Dasfentrum der bronxasm noendet sich ebcufells gegen diesen Grneral, mird"
+    },
+    {
+      "bbox" : [
+        70.777216893877267,
+        1500.9514026452439,
+        505.08651254817414,
+        1538.7070178796189
+      ],
+      "conf" : 1,
+      "tile" : 0,
+      "text" : "lurch eBatnitlone inderhont, unddev Gencral hasclum inderlinken\/Planke"
+    },
+    {
+      "text" : "anocgriton derteide Fhie",
+      "tile" : 0,
+      "conf" : 0.30000001192092896,
+      "bbox" : [
+        69.209303716828629,
+        1519.9999999109186,
+        265.67442212503175,
+        1533.9999999109186
+      ]
+    },
+    {
+      "conf" : 1,
+      "tile" : 0,
+      "bbox" : [
+        1176.5581398254103,
+        1366.3255816829335,
+        1216.7441864257521,
+        1388.6511622798573
+      ],
+      "text" : "Garki"
+    },
+    {
+      "conf" : 1,
+      "text" : "PEITI",
+      "bbox" : [
+        1442.2325587436364,
+        1460.0930228304555,
+        1533.7674403354333,
+        1489.1162791323354
+      ],
+      "tile" : 0
+    },
+    {
+      "text" : "A den 26t*December 1806.",
+      "tile" : 1,
+      "bbox" : [
+        1279.7354870885911,
+        22.102333662361787,
+        1740.1157666296067,
+        67.520821211189912
+      ],
+      "conf" : 1
+    },
+    {
+      "conf" : 1,
+      "tile" : 1,
+      "text" : "1:20,00",
+      "bbox" : [
+        2237.6273712872121,
+        4.2655216669417086,
+        2353.8249115704152,
+        38.153083465037355
+      ]
+    },
+    {
+      "conf" : 1,
+      "bbox" : [
+        2318.0497923442717,
+        64.744186668244424,
+        2353.7676344463225,
+        82.604650764313647
+      ],
+      "tile" : 1,
+      "text" : "PLE"
+    },
+    {
+      "text" : "Mosuio",
+      "tile" : 1,
+      "conf" : 1,
+      "bbox" : [
+        2036.7717866329431,
+        687.62790733874738,
+        2121.6016587642907,
+        709.95348793567121
+      ]
+    },
+    {
+      "bbox" : [
+        2141.6929462333669,
+        814.88372126173294,
+        2157.319501676177,
+        832.74418535780205
+      ],
+      "text" : "B",
+      "tile" : 1,
+      "conf" : 1
+    },
+    {
+      "text" : "Bialowizna",
+      "bbox" : [
+        2123.7228827841591,
+        1278.6305463307813,
+        2271.2812629111122,
+        1306.6717793935254
+      ],
+      "conf" : 1,
+      "tile" : 1
+    },
+    {
+      "conf" : 1,
+      "bbox" : [
+        1436.2655588342539,
+        1464.5581399125062,
+        1594.7634836389414,
+        1491.3488370102846
+      ],
+      "tile" : 1,
+      "text" : "PELTUSK"
+    },
+    {
+      "tile" : 2,
+      "text" : "B'B\"Brontgardeder berm ardauea",
+      "conf" : 0.30000001192092896,
+      "bbox" : [
+        12.430954055916175,
+        1272.2187074672863,
+        287.13783271802555,
+        1312.4421609890148
+      ]
+    },
+    {
+      "conf" : 1,
+      "bbox" : [
+        30.518969614037502,
+        1290.4027989859276,
+        262.14207752419372,
+        1321.6673797125511
+      ],
+      "tile" : 2,
+      "text" : "C. C. Detasohmunt iles beneris Bnggosart"
+    },
+    {
+      "text" : "D.D.",
+      "tile" : 2,
+      "bbox" : [
+        29.023256813897156,
+        1311.2039803448461,
+        58.046511208428413,
+        1324.5771140042089
+      ],
+      "conf" : 1
+    },
+    {
+      "conf" : 1,
+      "text" : "Targeschobene davallonie:",
+      "bbox" : [
+        64.744182394531322,
+        1311.0000001739329,
+        198.69767360546882,
+        1329.0348254989451
+      ],
+      "tile" : 2
+    },
+    {
+      "bbox" : [
+        28.404420900302085,
+        1322.8107238967029,
+        362.28274731631768,
+        1355.5451561171619
+      ],
+      "conf" : 1,
+      "text" : "E.E. hontarnchaine, understibe sheml 10Neandenndhesuren",
+      "tile" : 2
+    },
+    {
+      "text" : "Em Batenilon der He-Zinuiman de Tarnr-Bride",
+      "conf" : 1,
+      "bbox" : [
+        64.078588431864858,
+        1340.0289258795194,
+        346.80148882248989,
+        1372.0486898260526
+      ],
+      "tile" : 2
+    },
+    {
+      "tile" : 2,
+      "conf" : 1,
+      "bbox" : [
+        30.485688487347261,
+        1353.6150734315806,
+        360.28976563578476,
+        1389.915047873109
+      ],
+      "text" : "G.G. Tormation desforpader Murachallchannes kum sngniff:"
+    },
+    {
+      "text" : "The havallerie des Generats Baggorut nele ach gegevdenlinker Fhigel",
+      "tile" : 2,
+      "bbox" : [
+        64.014571549681989,
+        1370.3422020400947,
+        476.14894044616636,
+        1410.5774601425117
+      ],
+      "conf" : 1
+    },
+    {
+      "text" : "des Detaschementr sumuck.",
+      "tile" : 2,
+      "conf" : 1,
+      "bbox" : [
+        66.513944800147101,
+        1390.3115961611165,
+        214.84322946811585,
+        1411.2373278200521
+      ]
+    },
+    {
+      "tile" : 2,
+      "bbox" : [
+        32.998567283652051,
+        1405.9701340010456,
+        484.8650833969333,
+        1439.389544706612
+      ],
+      "text" : "LI Das4* Jager Regiment sdrarmt vor derProut des omerols baguonout aus",
+      "conf" : 1
+    },
+    {
+      "text" : "RK General Romigsen sendet +Batcallone no Toutarlung dieser ürnerulr.",
+      "conf" : 1,
+      "tile" : 2,
+      "bbox" : [
+        33.038132316210891,
+        1418.1686818155126,
+        449.28480590019524,
+        1454.2349774392919
+      ]
+    },
+    {
+      "bbox" : [
+        32.856992088819425,
+        1434.1118008459641,
+        514.06002553608505,
+        1470.8014904821946
+      ],
+      "tile" : 2,
+      "text" : "L.I. TIhe vargeschobene russirche hamllene scht sich bemcranaravder Franzosa",
+      "conf" : 1
+    },
+    {
+      "tile" : 2,
+      "conf" : 1,
+      "text" : "allmahlig sınid; Geheral Aanhükmll YSasndronemuf dau reddm Mügel des",
+      "bbox" : [
+        68.599173700967185,
+        1451.3214940641581,
+        505.29708019510781,
+        1491.4045209501444
+      ]
+    },
+    {
+      "tile" : 2,
+      "bbox" : [
+        69.209301018946491,
+        1471.6815925415192,
+        180.8372078182629,
+        1489.9999996002352
+      ],
+      "conf" : 1,
+      "text" : "Geerala baagomat."
+    },
+    {
+      "conf" : 1,
+      "bbox" : [
+        26.032993207252161,
+        1480.1589569542489,
+        489.47919071701779,
+        1525.382168242701
+      ],
+      "tile" : 2,
+      "text" : "MLNL. Daslentrum de bransorm roendet aichu ebeufalls gegen diesen General, murd"
+    },
+    {
+      "conf" : 1,
+      "text" : "durch Batnilimne in deelont, und der General hasrlum m de linkouElanke.",
+      "bbox" : [
+        70.939754966797636,
+        1502.9456805085288,
+        511.77184725195389,
+        1535.7307795380698
+      ],
+      "tile" : 2
+    },
+    {
+      "tile" : 2,
+      "conf" : 1,
+      "text" : "anocarifau, der recite chigil der Branserw beafalls aufochalter",
+      "bbox" : [
+        70.945253808721162,
+        1516.7671288685742,
+        431.53598256848682,
+        1550.2841042714062
+      ]
+    },
+    {
+      "tile" : 2,
+      "conf" : 1,
+      "bbox" : [
+        30.706186542002087,
+        1530.4920568860161,
+        384.61139894434586,
+        1565.5209551251519
+      ],
+      "text" : "V.V. Die rusasche harullerie seht aích aard die bimterieno"
+    },
+    {
+      "tile" : 2,
+      "conf" : 1,
+      "bbox" : [
+        28.236734310769918,
+        1546.3354677369261,
+        509.72467986741054,
+        1591.1306986024047
+      ],
+      "text" : "0.0. baeraz Suctelmrt der borerul Banlande Jollyaus dem vorderer Theil des"
+    },
+    {
+      "bbox" : [
+        69.167567427161387,
+        1562.8432539082655,
+        163.01848142862622,
+        1581.1169450856337
+      ],
+      "tile" : 2,
+      "conf" : 1,
+      "text" : "Josincibeholes"
+    },
+    {
+      "bbox" : [
+        30.501644072562613,
+        1573.9173588448616,
+        494.11477273467199,
+        1619.72288557826
+      ],
+      "tile" : 2,
+      "conf" : 0.5,
+      "text" : "E.P: Imansc doDiiain Gueinwon lopeles Merdaltdusaut zum dugrift des"
+    },
+    {
+      "tile" : 2,
+      "text" : "Genemale Burclayde Zelly",
+      "conf" : 1,
+      "bbox" : [
+        66.391864045054888,
+        1593.4781162867746,
+        221.79002688685176,
+        1621.7235758433542
+      ]
+    },
+    {
+      "conf" : 1,
+      "bbox" : [
+        30.693385140071484,
+        1610.6256072728681,
+        496.18538953460268,
+        1649.406395694499
+      ],
+      "tile" : 2,
+      "text" : "0.0. bmeral Zeumasanent deercite Zagd erbfentete anich und resarht"
+    },
+    {
+      "tile" : 2,
+      "conf" : 1,
+      "text" : "đie tromeanic dinnh 6Bwtalltone undSD Schnadronou",
+      "bbox" : [
+        70.800485941127818,
+        1624.7731833729299,
+        380.34931406612782,
+        1661.100907829717
+      ]
+    },
+    {
+      "tile" : 2,
+      "conf" : 1,
+      "bbox" : [
+        37.953488484603582,
+        1643.3034826720277,
+        62.511628285628973,
+        1658.9054724181215
+      ],
+      "text" : "R."
+    },
+    {
+      "conf" : 1,
+      "bbox" : [
+        66.183544700942491,
+        1642.6582616690243,
+        509.49143654664567,
+        1682.9401582602109
+      ],
+      "text" : "Grose Betteriegegen die rechte Ploals ifsrin 6-hale rargedrungener Hansoren",
+      "tile" : 2
+    },
+    {
+      "tile" : 2,
+      "text" : "hiekurg doatben",
+      "conf" : 0.30000001192092896,
+      "bbox" : [
+        71.373939399952661,
+        1658.4980214395837,
+        176.44001758598785,
+        1677.1437695780114
+      ]
+    },
+    {
+      "conf" : 1,
+      "bbox" : [
+        32.816278809805567,
+        1669.2545609867771,
+        527.62484204222744,
+        1713.9055123722751
+      ],
+      "tile" : 2,
+      "text" : "S.S. Tostantumgdes finerala Buusamet ausckc batsültonesnd Arfrellang ano-Batterie"
+    },
+    {
+      "tile" : 2,
+      "conf" : 1,
+      "bbox" : [
+        70.787655084590369,
+        1687.6924756297676,
+        295.64353582189506,
+        1718.8389542827217
+      ],
+      "text" : "surEnterafiitamg des cracwerten dron\/\/"
+    },
+    {
+      "bbox" : [
+        1435.5348822063215,
+        1460.5373138702248,
+        1533.7674414104231,
+        1491.7412933624123
+      ],
+      "text" : "PELTI",
+      "conf" : 1,
+      "tile" : 2
+    },
+    {
+      "tile" : 3,
+      "text" : "PELTUSK",
+      "conf" : 1,
+      "bbox" : [
+        1437.9999988857144,
+        1464.0000000857144,
+        1593.9999988857144,
+        1492.0000000857144
+      ]
+    },
+    {
+      "conf" : 1,
+      "tile" : 3,
+      "text" : "Bialowizna",
+      "bbox" : [
+        2127.8617694127406,
+        1279.1998949417391,
+        2274.138228152975,
+        1306.8001051315584
+      ]
+    }
+  ],
+  "image" : "..\/images\/pultusk_1806.jpg",
+  "tiles" : 4,
+  "width" : 2356,
+  "height" : 1728
+}

@@ -1,0 +1,6 @@
+server up Mon Nov 30 08:22:41 UTC 2026
+[1/3] MF0005: ```json [     {"point_2d": [856, 580], "label": "village lies about two miles no
+[2/3] NC2-SP-048: ```json [     {"image_id": "Picture 1.png", "bbox_2d": [700, 150, 950, 650]} ] `
+[3/3] NC2-SP-060: {   "type": "line",   "points": [     [269, 106],     [271, 356]   ] }
+client exit 0 Mon Nov 30 08:27:20 UTC 2026
+done Mon Nov 30 08:27:20 UTC 2026

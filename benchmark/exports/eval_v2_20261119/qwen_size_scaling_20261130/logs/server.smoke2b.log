@@ -1,0 +1,555 @@
+INFO:     Started server process [8728]
+INFO:     Waiting for application startup.
+INFO:     Application startup complete.
+INFO:     Uvicorn running on http://127.0.0.1:8094 (Press CTRL+C to quit)
+INFO:     127.0.0.1:51749 - "GET /v1/models HTTP/1.1" 200 OK
+2026-11-30 10:54:32,039 - INFO - Loading model: /Users/lukaka/models/mlx-community/Qwen3.5-2B-4bit
+2026-11-30 10:54:32,904 - INFO - Model and processor loaded successfully.
+2026-11-30 10:54:32,972 - INFO - Request started: endpoint=/chat/completions model=/Users/lukaka/models/mlx-community/Qwen3.5-2B-4bit stream=False in_flight=1
+2026-11-30 10:54:32,999 - INFO - Generation queued: request=11874a240 prompt_tokens=2516 max_tokens=2048 images=1 audio=0 videos=0
+2026-11-30 10:54:32,999 - INFO - Prefill started: request=11874a240 backend=continuous_batching prompt_tokens=2516 images=1 audio=0 videos=0
+2026-11-30 10:54:34,222 - INFO - Prefill progress: request=11874a240 tokens=128/2516 (5.1%)
+2026-11-30 10:54:34,267 - INFO - Prefill progress: request=11874a240 tokens=256/2516 (10.2%)
+2026-11-30 10:54:34,318 - INFO - Prefill progress: request=11874a240 tokens=384/2516 (15.3%)
+2026-11-30 10:54:34,361 - INFO - Prefill progress: request=11874a240 tokens=512/2516 (20.3%)
+2026-11-30 10:54:34,409 - INFO - Prefill progress: request=11874a240 tokens=640/2516 (25.4%)
+2026-11-30 10:54:34,454 - INFO - Prefill progress: request=11874a240 tokens=768/2516 (30.5%)
+2026-11-30 10:54:34,503 - INFO - Prefill progress: request=11874a240 tokens=896/2516 (35.6%)
+2026-11-30 10:54:34,546 - INFO - Prefill progress: request=11874a240 tokens=1024/2516 (40.7%)
+2026-11-30 10:54:34,596 - INFO - Prefill progress: request=11874a240 tokens=1152/2516 (45.8%)
+2026-11-30 10:54:34,641 - INFO - Prefill progress: request=11874a240 tokens=1280/2516 (50.9%)
+2026-11-30 10:54:34,691 - INFO - Prefill progress: request=11874a240 tokens=1408/2516 (56.0%)
+2026-11-30 10:54:34,736 - INFO - Prefill progress: request=11874a240 tokens=1536/2516 (61.0%)
+2026-11-30 10:54:34,787 - INFO - Prefill progress: request=11874a240 tokens=1664/2516 (66.1%)
+2026-11-30 10:54:34,833 - INFO - Prefill progress: request=11874a240 tokens=1792/2516 (71.2%)
+2026-11-30 10:54:34,883 - INFO - Prefill progress: request=11874a240 tokens=1920/2516 (76.3%)
+2026-11-30 10:54:34,927 - INFO - Prefill progress: request=11874a240 tokens=2048/2516 (81.4%)
+2026-11-30 10:54:34,976 - INFO - Prefill progress: request=11874a240 tokens=2176/2516 (86.5%)
+2026-11-30 10:54:35,022 - INFO - Prefill progress: request=11874a240 tokens=2304/2516 (91.6%)
+2026-11-30 10:54:35,071 - INFO - Prefill progress: request=11874a240 tokens=2432/2516 (96.7%)
+2026-11-30 10:54:35,113 - INFO - Prefill progress: request=11874a240 tokens=2515/2516 (100.0%)
+2026-11-30 10:54:35,180 - INFO - Prefill completed: request=11874a240 prompt_tokens=2516 cached_tokens=0 elapsed=1.104s rate=2279.5 tok/s
+2026-11-30 10:54:35,185 - INFO - Decode started: request=11874a240 time_to_first_token=2.213s
+2026-11-30 10:54:35,261 - INFO - Decode progress: request=11874a240 generated_tokens=10 elapsed=0.076s rate=114.5 tok/s
+2026-11-30 10:54:35,347 - INFO - Decode progress: request=11874a240 generated_tokens=20 elapsed=0.162s rate=116.5 tok/s
+2026-11-30 10:54:35,434 - INFO - Decode progress: request=11874a240 generated_tokens=30 elapsed=0.249s rate=110.5 tok/s
+2026-11-30 10:54:35,482 - INFO - Decode completed: request=11874a240 generated_tokens=35 elapsed=0.298s rate=114.3 tok/s finish_reason=stop
+2026-11-30 10:54:35,500 - INFO - Request completed: endpoint=/chat/completions model=/Users/lukaka/models/mlx-community/Qwen3.5-2B-4bit stream=False backend=continuous_batching prompt_tokens=2516 generated_tokens=35 elapsed=3.469s prefill=2279.5 tok/s decode=117.6 tok/s finish_reason=stop in_flight=0
+INFO:     127.0.0.1:51750 - "POST /v1/chat/completions HTTP/1.1" 200 OK
+2026-11-30 10:54:35,795 - INFO - Request started: endpoint=/chat/completions model=/Users/lukaka/models/mlx-community/Qwen3.5-2B-4bit stream=False in_flight=1
+2026-11-30 10:54:36,031 - INFO - Generation queued: request=700dc1f5f0 prompt_tokens=16616 max_tokens=2048 images=1 audio=0 videos=0
+2026-11-30 10:54:36,031 - INFO - Prefill started: request=700dc1f5f0 backend=continuous_batching prompt_tokens=16616 images=1 audio=0 videos=0
+2026-11-30 10:56:17,732 - INFO - Prefill progress: request=700dc1f5f0 tokens=128/16616 (0.8%)
+2026-11-30 10:56:17,778 - INFO - Prefill progress: request=700dc1f5f0 tokens=256/16616 (1.5%)
+2026-11-30 10:56:17,829 - INFO - Prefill progress: request=700dc1f5f0 tokens=384/16616 (2.3%)
+2026-11-30 10:56:17,872 - INFO - Prefill progress: request=700dc1f5f0 tokens=512/16616 (3.1%)
+2026-11-30 10:56:17,920 - INFO - Prefill progress: request=700dc1f5f0 tokens=640/16616 (3.9%)
+2026-11-30 10:56:17,965 - INFO - Prefill progress: request=700dc1f5f0 tokens=768/16616 (4.6%)
+2026-11-30 10:56:18,015 - INFO - Prefill progress: request=700dc1f5f0 tokens=896/16616 (5.4%)
+2026-11-30 10:56:18,058 - INFO - Prefill progress: request=700dc1f5f0 tokens=1024/16616 (6.2%)
+2026-11-30 10:56:18,108 - INFO - Prefill progress: request=700dc1f5f0 tokens=1152/16616 (6.9%)
+2026-11-30 10:56:18,153 - INFO - Prefill progress: request=700dc1f5f0 tokens=1280/16616 (7.7%)
+2026-11-30 10:56:18,203 - INFO - Prefill progress: request=700dc1f5f0 tokens=1408/16616 (8.5%)
+2026-11-30 10:56:18,249 - INFO - Prefill progress: request=700dc1f5f0 tokens=1536/16616 (9.2%)
+2026-11-30 10:56:18,299 - INFO - Prefill progress: request=700dc1f5f0 tokens=1664/16616 (10.0%)
+2026-11-30 10:56:18,344 - INFO - Prefill progress: request=700dc1f5f0 tokens=1792/16616 (10.8%)
+2026-11-30 10:56:18,394 - INFO - Prefill progress: request=700dc1f5f0 tokens=1920/16616 (11.6%)
+2026-11-30 10:56:18,438 - INFO - Prefill progress: request=700dc1f5f0 tokens=2048/16616 (12.3%)
+2026-11-30 10:56:18,487 - INFO - Prefill progress: request=700dc1f5f0 tokens=2176/16616 (13.1%)
+2026-11-30 10:56:18,533 - INFO - Prefill progress: request=700dc1f5f0 tokens=2304/16616 (13.9%)
+2026-11-30 10:56:18,583 - INFO - Prefill progress: request=700dc1f5f0 tokens=2432/16616 (14.6%)
+2026-11-30 10:56:18,627 - INFO - Prefill progress: request=700dc1f5f0 tokens=2560/16616 (15.4%)
+2026-11-30 10:56:18,678 - INFO - Prefill progress: request=700dc1f5f0 tokens=2688/16616 (16.2%)
+2026-11-30 10:56:18,721 - INFO - Prefill progress: request=700dc1f5f0 tokens=2816/16616 (16.9%)
+2026-11-30 10:56:18,771 - INFO - Prefill progress: request=700dc1f5f0 tokens=2944/16616 (17.7%)
+2026-11-30 10:56:18,817 - INFO - Prefill progress: request=700dc1f5f0 tokens=3072/16616 (18.5%)
+2026-11-30 10:56:18,867 - INFO - Prefill progress: request=700dc1f5f0 tokens=3200/16616 (19.3%)
+2026-11-30 10:56:18,911 - INFO - Prefill progress: request=700dc1f5f0 tokens=3328/16616 (20.0%)
+2026-11-30 10:56:18,962 - INFO - Prefill progress: request=700dc1f5f0 tokens=3456/16616 (20.8%)
+2026-11-30 10:56:19,007 - INFO - Prefill progress: request=700dc1f5f0 tokens=3584/16616 (21.6%)
+2026-11-30 10:56:19,058 - INFO - Prefill progress: request=700dc1f5f0 tokens=3712/16616 (22.3%)
+2026-11-30 10:56:19,105 - INFO - Prefill progress: request=700dc1f5f0 tokens=3840/16616 (23.1%)
+2026-11-30 10:56:19,155 - INFO - Prefill progress: request=700dc1f5f0 tokens=3968/16616 (23.9%)
+2026-11-30 10:56:19,200 - INFO - Prefill progress: request=700dc1f5f0 tokens=4096/16616 (24.7%)
+2026-11-30 10:56:19,252 - INFO - Prefill progress: request=700dc1f5f0 tokens=4224/16616 (25.4%)
+2026-11-30 10:56:19,297 - INFO - Prefill progress: request=700dc1f5f0 tokens=4352/16616 (26.2%)
+2026-11-30 10:56:19,347 - INFO - Prefill progress: request=700dc1f5f0 tokens=4480/16616 (27.0%)
+2026-11-30 10:56:19,395 - INFO - Prefill progress: request=700dc1f5f0 tokens=4608/16616 (27.7%)
+2026-11-30 10:56:19,446 - INFO - Prefill progress: request=700dc1f5f0 tokens=4736/16616 (28.5%)
+2026-11-30 10:56:19,492 - INFO - Prefill progress: request=700dc1f5f0 tokens=4864/16616 (29.3%)
+2026-11-30 10:56:19,543 - INFO - Prefill progress: request=700dc1f5f0 tokens=4992/16616 (30.0%)
+2026-11-30 10:56:19,589 - INFO - Prefill progress: request=700dc1f5f0 tokens=5120/16616 (30.8%)
+2026-11-30 10:56:19,641 - INFO - Prefill progress: request=700dc1f5f0 tokens=5248/16616 (31.6%)
+2026-11-30 10:56:19,689 - INFO - Prefill progress: request=700dc1f5f0 tokens=5376/16616 (32.4%)
+2026-11-30 10:56:19,739 - INFO - Prefill progress: request=700dc1f5f0 tokens=5504/16616 (33.1%)
+2026-11-30 10:56:19,786 - INFO - Prefill progress: request=700dc1f5f0 tokens=5632/16616 (33.9%)
+2026-11-30 10:56:19,838 - INFO - Prefill progress: request=700dc1f5f0 tokens=5760/16616 (34.7%)
+2026-11-30 10:56:19,885 - INFO - Prefill progress: request=700dc1f5f0 tokens=5888/16616 (35.4%)
+2026-11-30 10:56:19,935 - INFO - Prefill progress: request=700dc1f5f0 tokens=6016/16616 (36.2%)
+2026-11-30 10:56:19,984 - INFO - Prefill progress: request=700dc1f5f0 tokens=6144/16616 (37.0%)
+2026-11-30 10:56:20,036 - INFO - Prefill progress: request=700dc1f5f0 tokens=6272/16616 (37.7%)
+2026-11-30 10:56:20,085 - INFO - Prefill progress: request=700dc1f5f0 tokens=6400/16616 (38.5%)
+2026-11-30 10:56:20,137 - INFO - Prefill progress: request=700dc1f5f0 tokens=6528/16616 (39.3%)
+2026-11-30 10:56:20,183 - INFO - Prefill progress: request=700dc1f5f0 tokens=6656/16616 (40.1%)
+2026-11-30 10:56:20,236 - INFO - Prefill progress: request=700dc1f5f0 tokens=6784/16616 (40.8%)
+2026-11-30 10:56:20,284 - INFO - Prefill progress: request=700dc1f5f0 tokens=6912/16616 (41.6%)
+2026-11-30 10:56:20,335 - INFO - Prefill progress: request=700dc1f5f0 tokens=7040/16616 (42.4%)
+2026-11-30 10:56:20,385 - INFO - Prefill progress: request=700dc1f5f0 tokens=7168/16616 (43.1%)
+2026-11-30 10:56:20,437 - INFO - Prefill progress: request=700dc1f5f0 tokens=7296/16616 (43.9%)
+2026-11-30 10:56:20,484 - INFO - Prefill progress: request=700dc1f5f0 tokens=7424/16616 (44.7%)
+2026-11-30 10:56:20,537 - INFO - Prefill progress: request=700dc1f5f0 tokens=7552/16616 (45.5%)
+2026-11-30 10:56:20,585 - INFO - Prefill progress: request=700dc1f5f0 tokens=7680/16616 (46.2%)
+2026-11-30 10:56:20,636 - INFO - Prefill progress: request=700dc1f5f0 tokens=7808/16616 (47.0%)
+2026-11-30 10:56:20,687 - INFO - Prefill progress: request=700dc1f5f0 tokens=7936/16616 (47.8%)
+2026-11-30 10:56:20,738 - INFO - Prefill progress: request=700dc1f5f0 tokens=8064/16616 (48.5%)
+2026-11-30 10:56:20,786 - INFO - Prefill progress: request=700dc1f5f0 tokens=8192/16616 (49.3%)
+2026-11-30 10:56:20,839 - INFO - Prefill progress: request=700dc1f5f0 tokens=8320/16616 (50.1%)
+2026-11-30 10:56:20,887 - INFO - Prefill progress: request=700dc1f5f0 tokens=8448/16616 (50.8%)
+2026-11-30 10:56:20,939 - INFO - Prefill progress: request=700dc1f5f0 tokens=8576/16616 (51.6%)
+2026-11-30 10:56:20,989 - INFO - Prefill progress: request=700dc1f5f0 tokens=8704/16616 (52.4%)
+2026-11-30 10:56:21,043 - INFO - Prefill progress: request=700dc1f5f0 tokens=8832/16616 (53.2%)
+2026-11-30 10:56:21,090 - INFO - Prefill progress: request=700dc1f5f0 tokens=8960/16616 (53.9%)
+2026-11-30 10:56:21,145 - INFO - Prefill progress: request=700dc1f5f0 tokens=9088/16616 (54.7%)
+2026-11-30 10:56:21,192 - INFO - Prefill progress: request=700dc1f5f0 tokens=9216/16616 (55.5%)
+2026-11-30 10:56:21,247 - INFO - Prefill progress: request=700dc1f5f0 tokens=9344/16616 (56.2%)
+2026-11-30 10:56:21,298 - INFO - Prefill progress: request=700dc1f5f0 tokens=9472/16616 (57.0%)
+2026-11-30 10:56:21,351 - INFO - Prefill progress: request=700dc1f5f0 tokens=9600/16616 (57.8%)
+2026-11-30 10:56:21,401 - INFO - Prefill progress: request=700dc1f5f0 tokens=9728/16616 (58.5%)
+2026-11-30 10:56:21,455 - INFO - Prefill progress: request=700dc1f5f0 tokens=9856/16616 (59.3%)
+2026-11-30 10:56:21,505 - INFO - Prefill progress: request=700dc1f5f0 tokens=9984/16616 (60.1%)
+2026-11-30 10:56:21,558 - INFO - Prefill progress: request=700dc1f5f0 tokens=10112/16616 (60.9%)
+2026-11-30 10:56:21,610 - INFO - Prefill progress: request=700dc1f5f0 tokens=10240/16616 (61.6%)
+2026-11-30 10:56:21,664 - INFO - Prefill progress: request=700dc1f5f0 tokens=10368/16616 (62.4%)
+2026-11-30 10:56:21,713 - INFO - Prefill progress: request=700dc1f5f0 tokens=10496/16616 (63.2%)
+2026-11-30 10:56:21,768 - INFO - Prefill progress: request=700dc1f5f0 tokens=10624/16616 (63.9%)
+2026-11-30 10:56:21,819 - INFO - Prefill progress: request=700dc1f5f0 tokens=10752/16616 (64.7%)
+2026-11-30 10:56:21,874 - INFO - Prefill progress: request=700dc1f5f0 tokens=10880/16616 (65.5%)
+2026-11-30 10:56:21,925 - INFO - Prefill progress: request=700dc1f5f0 tokens=11008/16616 (66.2%)
+2026-11-30 10:56:21,978 - INFO - Prefill progress: request=700dc1f5f0 tokens=11136/16616 (67.0%)
+2026-11-30 10:56:22,028 - INFO - Prefill progress: request=700dc1f5f0 tokens=11264/16616 (67.8%)
+2026-11-30 10:56:22,085 - INFO - Prefill progress: request=700dc1f5f0 tokens=11392/16616 (68.6%)
+2026-11-30 10:56:22,135 - INFO - Prefill progress: request=700dc1f5f0 tokens=11520/16616 (69.3%)
+2026-11-30 10:56:22,189 - INFO - Prefill progress: request=700dc1f5f0 tokens=11648/16616 (70.1%)
+2026-11-30 10:56:22,242 - INFO - Prefill progress: request=700dc1f5f0 tokens=11776/16616 (70.9%)
+2026-11-30 10:56:22,297 - INFO - Prefill progress: request=700dc1f5f0 tokens=11904/16616 (71.6%)
+2026-11-30 10:56:22,346 - INFO - Prefill progress: request=700dc1f5f0 tokens=12032/16616 (72.4%)
+2026-11-30 10:56:22,404 - INFO - Prefill progress: request=700dc1f5f0 tokens=12160/16616 (73.2%)
+2026-11-30 10:56:22,454 - INFO - Prefill progress: request=700dc1f5f0 tokens=12288/16616 (74.0%)
+2026-11-30 10:56:22,509 - INFO - Prefill progress: request=700dc1f5f0 tokens=12416/16616 (74.7%)
+2026-11-30 10:56:22,563 - INFO - Prefill progress: request=700dc1f5f0 tokens=12544/16616 (75.5%)
+2026-11-30 10:56:22,619 - INFO - Prefill progress: request=700dc1f5f0 tokens=12672/16616 (76.3%)
+2026-11-30 10:56:22,670 - INFO - Prefill progress: request=700dc1f5f0 tokens=12800/16616 (77.0%)
+2026-11-30 10:56:22,726 - INFO - Prefill progress: request=700dc1f5f0 tokens=12928/16616 (77.8%)
+2026-11-30 10:56:22,777 - INFO - Prefill progress: request=700dc1f5f0 tokens=13056/16616 (78.6%)
+2026-11-30 10:56:22,833 - INFO - Prefill progress: request=700dc1f5f0 tokens=13184/16616 (79.3%)
+2026-11-30 10:56:22,886 - INFO - Prefill progress: request=700dc1f5f0 tokens=13312/16616 (80.1%)
+2026-11-30 10:56:22,943 - INFO - Prefill progress: request=700dc1f5f0 tokens=13440/16616 (80.9%)
+2026-11-30 10:56:22,994 - INFO - Prefill progress: request=700dc1f5f0 tokens=13568/16616 (81.7%)
+2026-11-30 10:56:23,052 - INFO - Prefill progress: request=700dc1f5f0 tokens=13696/16616 (82.4%)
+2026-11-30 10:56:23,105 - INFO - Prefill progress: request=700dc1f5f0 tokens=13824/16616 (83.2%)
+2026-11-30 10:56:23,162 - INFO - Prefill progress: request=700dc1f5f0 tokens=13952/16616 (84.0%)
+2026-11-30 10:56:23,216 - INFO - Prefill progress: request=700dc1f5f0 tokens=14080/16616 (84.7%)
+2026-11-30 10:56:23,273 - INFO - Prefill progress: request=700dc1f5f0 tokens=14208/16616 (85.5%)
+2026-11-30 10:56:23,327 - INFO - Prefill progress: request=700dc1f5f0 tokens=14336/16616 (86.3%)
+2026-11-30 10:56:23,384 - INFO - Prefill progress: request=700dc1f5f0 tokens=14464/16616 (87.0%)
+2026-11-30 10:56:23,438 - INFO - Prefill progress: request=700dc1f5f0 tokens=14592/16616 (87.8%)
+2026-11-30 10:56:23,497 - INFO - Prefill progress: request=700dc1f5f0 tokens=14720/16616 (88.6%)
+2026-11-30 10:56:23,552 - INFO - Prefill progress: request=700dc1f5f0 tokens=14848/16616 (89.4%)
+2026-11-30 10:56:23,611 - INFO - Prefill progress: request=700dc1f5f0 tokens=14976/16616 (90.1%)
+2026-11-30 10:56:23,666 - INFO - Prefill progress: request=700dc1f5f0 tokens=15104/16616 (90.9%)
+2026-11-30 10:56:23,724 - INFO - Prefill progress: request=700dc1f5f0 tokens=15232/16616 (91.7%)
+2026-11-30 10:56:23,780 - INFO - Prefill progress: request=700dc1f5f0 tokens=15360/16616 (92.4%)
+2026-11-30 10:56:23,837 - INFO - Prefill progress: request=700dc1f5f0 tokens=15488/16616 (93.2%)
+2026-11-30 10:56:23,892 - INFO - Prefill progress: request=700dc1f5f0 tokens=15616/16616 (94.0%)
+2026-11-30 10:56:23,949 - INFO - Prefill progress: request=700dc1f5f0 tokens=15744/16616 (94.8%)
+2026-11-30 10:56:24,005 - INFO - Prefill progress: request=700dc1f5f0 tokens=15872/16616 (95.5%)
+2026-11-30 10:56:24,063 - INFO - Prefill progress: request=700dc1f5f0 tokens=16000/16616 (96.3%)
+2026-11-30 10:56:24,119 - INFO - Prefill progress: request=700dc1f5f0 tokens=16128/16616 (97.1%)
+2026-11-30 10:56:24,176 - INFO - Prefill progress: request=700dc1f5f0 tokens=16256/16616 (97.8%)
+2026-11-30 10:56:24,232 - INFO - Prefill progress: request=700dc1f5f0 tokens=16384/16616 (98.6%)
+2026-11-30 10:56:24,290 - INFO - Prefill progress: request=700dc1f5f0 tokens=16512/16616 (99.4%)
+2026-11-30 10:56:24,352 - INFO - Prefill progress: request=700dc1f5f0 tokens=16615/16616 (100.0%)
+2026-11-30 10:56:24,390 - INFO - Prefill completed: request=700dc1f5f0 prompt_tokens=16616 cached_tokens=0 elapsed=6.655s rate=2496.6 tok/s
+2026-11-30 10:56:24,401 - INFO - Decode started: request=700dc1f5f0 time_to_first_token=108.606s
+2026-11-30 10:56:24,492 - INFO - Decode progress: request=700dc1f5f0 generated_tokens=10 elapsed=0.091s rate=98.0 tok/s
+2026-11-30 10:56:24,595 - INFO - Decode progress: request=700dc1f5f0 generated_tokens=20 elapsed=0.195s rate=96.7 tok/s
+2026-11-30 10:56:24,699 - INFO - Decode progress: request=700dc1f5f0 generated_tokens=30 elapsed=0.299s rate=94.9 tok/s
+2026-11-30 10:56:24,802 - INFO - Decode progress: request=700dc1f5f0 generated_tokens=40 elapsed=0.401s rate=97.4 tok/s
+2026-11-30 10:56:24,912 - INFO - Decode progress: request=700dc1f5f0 generated_tokens=50 elapsed=0.512s rate=55.8 tok/s
+2026-11-30 10:56:25,011 - INFO - Decode progress: request=700dc1f5f0 generated_tokens=60 elapsed=0.611s rate=96.4 tok/s
+2026-11-30 10:56:25,115 - INFO - Decode progress: request=700dc1f5f0 generated_tokens=70 elapsed=0.715s rate=96.2 tok/s
+2026-11-30 10:56:25,219 - INFO - Decode progress: request=700dc1f5f0 generated_tokens=80 elapsed=0.818s rate=96.0 tok/s
+2026-11-30 10:56:25,323 - INFO - Decode progress: request=700dc1f5f0 generated_tokens=90 elapsed=0.922s rate=97.0 tok/s
+2026-11-30 10:56:25,435 - INFO - Decode progress: request=700dc1f5f0 generated_tokens=100 elapsed=1.034s rate=55.3 tok/s
+2026-11-30 10:56:25,532 - INFO - Decode progress: request=700dc1f5f0 generated_tokens=110 elapsed=1.131s rate=96.1 tok/s
+2026-11-30 10:56:25,635 - INFO - Decode progress: request=700dc1f5f0 generated_tokens=120 elapsed=1.235s rate=97.1 tok/s
+2026-11-30 10:56:25,738 - INFO - Decode progress: request=700dc1f5f0 generated_tokens=130 elapsed=1.337s rate=97.5 tok/s
+2026-11-30 10:56:25,840 - INFO - Decode progress: request=700dc1f5f0 generated_tokens=140 elapsed=1.440s rate=98.0 tok/s
+2026-11-30 10:56:25,951 - INFO - Decode progress: request=700dc1f5f0 generated_tokens=150 elapsed=1.550s rate=56.2 tok/s
+2026-11-30 10:56:26,050 - INFO - Decode progress: request=700dc1f5f0 generated_tokens=160 elapsed=1.650s rate=96.3 tok/s
+2026-11-30 10:56:26,153 - INFO - Decode progress: request=700dc1f5f0 generated_tokens=170 elapsed=1.753s rate=94.8 tok/s
+2026-11-30 10:56:26,257 - INFO - Decode progress: request=700dc1f5f0 generated_tokens=180 elapsed=1.857s rate=98.1 tok/s
+2026-11-30 10:56:26,361 - INFO - Decode progress: request=700dc1f5f0 generated_tokens=190 elapsed=1.961s rate=95.8 tok/s
+2026-11-30 10:56:26,473 - INFO - Decode progress: request=700dc1f5f0 generated_tokens=200 elapsed=2.072s rate=56.5 tok/s
+2026-11-30 10:56:26,573 - INFO - Decode progress: request=700dc1f5f0 generated_tokens=210 elapsed=2.173s rate=98.4 tok/s
+2026-11-30 10:56:26,676 - INFO - Decode progress: request=700dc1f5f0 generated_tokens=220 elapsed=2.276s rate=97.0 tok/s
+2026-11-30 10:56:26,780 - INFO - Decode progress: request=700dc1f5f0 generated_tokens=230 elapsed=2.379s rate=94.7 tok/s
+2026-11-30 10:56:26,883 - INFO - Decode progress: request=700dc1f5f0 generated_tokens=240 elapsed=2.483s rate=97.2 tok/s
+2026-11-30 10:56:26,995 - INFO - Decode progress: request=700dc1f5f0 generated_tokens=250 elapsed=2.594s rate=55.3 tok/s
+2026-11-30 10:56:27,094 - INFO - Decode progress: request=700dc1f5f0 generated_tokens=260 elapsed=2.694s rate=97.3 tok/s
+2026-11-30 10:56:27,198 - INFO - Decode progress: request=700dc1f5f0 generated_tokens=270 elapsed=2.798s rate=95.3 tok/s
+2026-11-30 10:56:27,302 - INFO - Decode progress: request=700dc1f5f0 generated_tokens=280 elapsed=2.901s rate=95.9 tok/s
+2026-11-30 10:56:27,406 - INFO - Decode progress: request=700dc1f5f0 generated_tokens=290 elapsed=3.005s rate=98.3 tok/s
+2026-11-30 10:56:27,518 - INFO - Decode progress: request=700dc1f5f0 generated_tokens=300 elapsed=3.117s rate=56.4 tok/s
+2026-11-30 10:56:27,617 - INFO - Decode progress: request=700dc1f5f0 generated_tokens=310 elapsed=3.216s rate=95.6 tok/s
+2026-11-30 10:56:27,721 - INFO - Decode progress: request=700dc1f5f0 generated_tokens=320 elapsed=3.321s rate=95.8 tok/s
+2026-11-30 10:56:27,824 - INFO - Decode progress: request=700dc1f5f0 generated_tokens=330 elapsed=3.424s rate=98.5 tok/s
+2026-11-30 10:56:27,928 - INFO - Decode progress: request=700dc1f5f0 generated_tokens=340 elapsed=3.527s rate=96.6 tok/s
+2026-11-30 10:56:28,039 - INFO - Decode progress: request=700dc1f5f0 generated_tokens=350 elapsed=3.638s rate=56.1 tok/s
+2026-11-30 10:56:28,138 - INFO - Decode progress: request=700dc1f5f0 generated_tokens=360 elapsed=3.737s rate=97.4 tok/s
+2026-11-30 10:56:28,242 - INFO - Decode progress: request=700dc1f5f0 generated_tokens=370 elapsed=3.841s rate=97.6 tok/s
+2026-11-30 10:56:28,346 - INFO - Decode progress: request=700dc1f5f0 generated_tokens=380 elapsed=3.945s rate=96.2 tok/s
+2026-11-30 10:56:28,450 - INFO - Decode progress: request=700dc1f5f0 generated_tokens=390 elapsed=4.049s rate=96.0 tok/s
+2026-11-30 10:56:28,518 - INFO - Decode completed: request=700dc1f5f0 generated_tokens=396 elapsed=4.117s rate=95.9 tok/s finish_reason=stop
+2026-11-30 10:56:28,554 - INFO - Request completed: endpoint=/chat/completions model=/Users/lukaka/models/mlx-community/Qwen3.5-2B-4bit stream=False backend=continuous_batching prompt_tokens=16616 generated_tokens=396 elapsed=113.026s prefill=2496.6 tok/s decode=96.2 tok/s finish_reason=stop in_flight=0
+INFO:     127.0.0.1:51750 - "POST /v1/chat/completions HTTP/1.1" 200 OK
+2026-11-30 10:56:28,862 - INFO - Request started: endpoint=/chat/completions model=/Users/lukaka/models/mlx-community/Qwen3.5-2B-4bit stream=False in_flight=1
+2026-11-30 10:56:29,095 - INFO - Generation queued: request=700dc1f440 prompt_tokens=15445 max_tokens=2048 images=1 audio=0 videos=0
+2026-11-30 10:56:29,095 - INFO - Prefill started: request=700dc1f440 backend=continuous_batching prompt_tokens=15445 images=1 audio=0 videos=0
+2026-11-30 10:57:54,097 - INFO - Prefill progress: request=700dc1f440 tokens=128/15445 (0.8%)
+2026-11-30 10:57:54,139 - INFO - Prefill progress: request=700dc1f440 tokens=256/15445 (1.7%)
+2026-11-30 10:57:54,190 - INFO - Prefill progress: request=700dc1f440 tokens=384/15445 (2.5%)
+2026-11-30 10:57:54,233 - INFO - Prefill progress: request=700dc1f440 tokens=512/15445 (3.3%)
+2026-11-30 10:57:54,282 - INFO - Prefill progress: request=700dc1f440 tokens=640/15445 (4.1%)
+2026-11-30 10:57:54,326 - INFO - Prefill progress: request=700dc1f440 tokens=768/15445 (5.0%)
+2026-11-30 10:57:54,375 - INFO - Prefill progress: request=700dc1f440 tokens=896/15445 (5.8%)
+2026-11-30 10:57:54,419 - INFO - Prefill progress: request=700dc1f440 tokens=1024/15445 (6.6%)
+2026-11-30 10:57:54,468 - INFO - Prefill progress: request=700dc1f440 tokens=1152/15445 (7.5%)
+2026-11-30 10:57:54,514 - INFO - Prefill progress: request=700dc1f440 tokens=1280/15445 (8.3%)
+2026-11-30 10:57:54,563 - INFO - Prefill progress: request=700dc1f440 tokens=1408/15445 (9.1%)
+2026-11-30 10:57:54,608 - INFO - Prefill progress: request=700dc1f440 tokens=1536/15445 (9.9%)
+2026-11-30 10:57:54,659 - INFO - Prefill progress: request=700dc1f440 tokens=1664/15445 (10.8%)
+2026-11-30 10:57:54,705 - INFO - Prefill progress: request=700dc1f440 tokens=1792/15445 (11.6%)
+2026-11-30 10:57:54,755 - INFO - Prefill progress: request=700dc1f440 tokens=1920/15445 (12.4%)
+2026-11-30 10:57:54,799 - INFO - Prefill progress: request=700dc1f440 tokens=2048/15445 (13.3%)
+2026-11-30 10:57:54,848 - INFO - Prefill progress: request=700dc1f440 tokens=2176/15445 (14.1%)
+2026-11-30 10:57:54,894 - INFO - Prefill progress: request=700dc1f440 tokens=2304/15445 (14.9%)
+2026-11-30 10:57:54,943 - INFO - Prefill progress: request=700dc1f440 tokens=2432/15445 (15.7%)
+2026-11-30 10:57:54,987 - INFO - Prefill progress: request=700dc1f440 tokens=2560/15445 (16.6%)
+2026-11-30 10:57:55,038 - INFO - Prefill progress: request=700dc1f440 tokens=2688/15445 (17.4%)
+2026-11-30 10:57:55,082 - INFO - Prefill progress: request=700dc1f440 tokens=2816/15445 (18.2%)
+2026-11-30 10:57:55,131 - INFO - Prefill progress: request=700dc1f440 tokens=2944/15445 (19.1%)
+2026-11-30 10:57:55,177 - INFO - Prefill progress: request=700dc1f440 tokens=3072/15445 (19.9%)
+2026-11-30 10:57:55,227 - INFO - Prefill progress: request=700dc1f440 tokens=3200/15445 (20.7%)
+2026-11-30 10:57:55,271 - INFO - Prefill progress: request=700dc1f440 tokens=3328/15445 (21.5%)
+2026-11-30 10:57:55,322 - INFO - Prefill progress: request=700dc1f440 tokens=3456/15445 (22.4%)
+2026-11-30 10:57:55,366 - INFO - Prefill progress: request=700dc1f440 tokens=3584/15445 (23.2%)
+2026-11-30 10:57:55,417 - INFO - Prefill progress: request=700dc1f440 tokens=3712/15445 (24.0%)
+2026-11-30 10:57:55,464 - INFO - Prefill progress: request=700dc1f440 tokens=3840/15445 (24.9%)
+2026-11-30 10:57:55,514 - INFO - Prefill progress: request=700dc1f440 tokens=3968/15445 (25.7%)
+2026-11-30 10:57:55,558 - INFO - Prefill progress: request=700dc1f440 tokens=4096/15445 (26.5%)
+2026-11-30 10:57:55,610 - INFO - Prefill progress: request=700dc1f440 tokens=4224/15445 (27.3%)
+2026-11-30 10:57:55,655 - INFO - Prefill progress: request=700dc1f440 tokens=4352/15445 (28.2%)
+2026-11-30 10:57:55,705 - INFO - Prefill progress: request=700dc1f440 tokens=4480/15445 (29.0%)
+2026-11-30 10:57:55,753 - INFO - Prefill progress: request=700dc1f440 tokens=4608/15445 (29.8%)
+2026-11-30 10:57:55,804 - INFO - Prefill progress: request=700dc1f440 tokens=4736/15445 (30.7%)
+2026-11-30 10:57:55,849 - INFO - Prefill progress: request=700dc1f440 tokens=4864/15445 (31.5%)
+2026-11-30 10:57:55,901 - INFO - Prefill progress: request=700dc1f440 tokens=4992/15445 (32.3%)
+2026-11-30 10:57:55,947 - INFO - Prefill progress: request=700dc1f440 tokens=5120/15445 (33.1%)
+2026-11-30 10:57:55,999 - INFO - Prefill progress: request=700dc1f440 tokens=5248/15445 (34.0%)
+2026-11-30 10:57:56,047 - INFO - Prefill progress: request=700dc1f440 tokens=5376/15445 (34.8%)
+2026-11-30 10:57:56,097 - INFO - Prefill progress: request=700dc1f440 tokens=5504/15445 (35.6%)
+2026-11-30 10:57:56,144 - INFO - Prefill progress: request=700dc1f440 tokens=5632/15445 (36.5%)
+2026-11-30 10:57:56,196 - INFO - Prefill progress: request=700dc1f440 tokens=5760/15445 (37.3%)
+2026-11-30 10:57:56,243 - INFO - Prefill progress: request=700dc1f440 tokens=5888/15445 (38.1%)
+2026-11-30 10:57:56,294 - INFO - Prefill progress: request=700dc1f440 tokens=6016/15445 (39.0%)
+2026-11-30 10:57:56,342 - INFO - Prefill progress: request=700dc1f440 tokens=6144/15445 (39.8%)
+2026-11-30 10:57:56,393 - INFO - Prefill progress: request=700dc1f440 tokens=6272/15445 (40.6%)
+2026-11-30 10:57:56,442 - INFO - Prefill progress: request=700dc1f440 tokens=6400/15445 (41.4%)
+2026-11-30 10:57:56,494 - INFO - Prefill progress: request=700dc1f440 tokens=6528/15445 (42.3%)
+2026-11-30 10:57:56,541 - INFO - Prefill progress: request=700dc1f440 tokens=6656/15445 (43.1%)
+2026-11-30 10:57:56,594 - INFO - Prefill progress: request=700dc1f440 tokens=6784/15445 (43.9%)
+2026-11-30 10:57:56,641 - INFO - Prefill progress: request=700dc1f440 tokens=6912/15445 (44.8%)
+2026-11-30 10:57:56,693 - INFO - Prefill progress: request=700dc1f440 tokens=7040/15445 (45.6%)
+2026-11-30 10:57:56,742 - INFO - Prefill progress: request=700dc1f440 tokens=7168/15445 (46.4%)
+2026-11-30 10:57:56,794 - INFO - Prefill progress: request=700dc1f440 tokens=7296/15445 (47.2%)
+2026-11-30 10:57:56,841 - INFO - Prefill progress: request=700dc1f440 tokens=7424/15445 (48.1%)
+2026-11-30 10:57:56,894 - INFO - Prefill progress: request=700dc1f440 tokens=7552/15445 (48.9%)
+2026-11-30 10:57:56,942 - INFO - Prefill progress: request=700dc1f440 tokens=7680/15445 (49.7%)
+2026-11-30 10:57:56,995 - INFO - Prefill progress: request=700dc1f440 tokens=7808/15445 (50.6%)
+2026-11-30 10:57:57,045 - INFO - Prefill progress: request=700dc1f440 tokens=7936/15445 (51.4%)
+2026-11-30 10:57:57,097 - INFO - Prefill progress: request=700dc1f440 tokens=8064/15445 (52.2%)
+2026-11-30 10:57:57,144 - INFO - Prefill progress: request=700dc1f440 tokens=8192/15445 (53.0%)
+2026-11-30 10:57:57,199 - INFO - Prefill progress: request=700dc1f440 tokens=8320/15445 (53.9%)
+2026-11-30 10:57:57,247 - INFO - Prefill progress: request=700dc1f440 tokens=8448/15445 (54.7%)
+2026-11-30 10:57:57,299 - INFO - Prefill progress: request=700dc1f440 tokens=8576/15445 (55.5%)
+2026-11-30 10:57:57,350 - INFO - Prefill progress: request=700dc1f440 tokens=8704/15445 (56.4%)
+2026-11-30 10:57:57,402 - INFO - Prefill progress: request=700dc1f440 tokens=8832/15445 (57.2%)
+2026-11-30 10:57:57,451 - INFO - Prefill progress: request=700dc1f440 tokens=8960/15445 (58.0%)
+2026-11-30 10:57:57,505 - INFO - Prefill progress: request=700dc1f440 tokens=9088/15445 (58.8%)
+2026-11-30 10:57:57,553 - INFO - Prefill progress: request=700dc1f440 tokens=9216/15445 (59.7%)
+2026-11-30 10:57:57,607 - INFO - Prefill progress: request=700dc1f440 tokens=9344/15445 (60.5%)
+2026-11-30 10:57:57,658 - INFO - Prefill progress: request=700dc1f440 tokens=9472/15445 (61.3%)
+2026-11-30 10:57:57,710 - INFO - Prefill progress: request=700dc1f440 tokens=9600/15445 (62.2%)
+2026-11-30 10:57:57,758 - INFO - Prefill progress: request=700dc1f440 tokens=9728/15445 (63.0%)
+2026-11-30 10:57:57,813 - INFO - Prefill progress: request=700dc1f440 tokens=9856/15445 (63.8%)
+2026-11-30 10:57:57,862 - INFO - Prefill progress: request=700dc1f440 tokens=9984/15445 (64.6%)
+2026-11-30 10:57:57,916 - INFO - Prefill progress: request=700dc1f440 tokens=10112/15445 (65.5%)
+2026-11-30 10:57:57,964 - INFO - Prefill progress: request=700dc1f440 tokens=10240/15445 (66.3%)
+2026-11-30 10:57:58,019 - INFO - Prefill progress: request=700dc1f440 tokens=10368/15445 (67.1%)
+2026-11-30 10:57:58,068 - INFO - Prefill progress: request=700dc1f440 tokens=10496/15445 (68.0%)
+2026-11-30 10:57:58,122 - INFO - Prefill progress: request=700dc1f440 tokens=10624/15445 (68.8%)
+2026-11-30 10:57:58,174 - INFO - Prefill progress: request=700dc1f440 tokens=10752/15445 (69.6%)
+2026-11-30 10:57:58,230 - INFO - Prefill progress: request=700dc1f440 tokens=10880/15445 (70.4%)
+2026-11-30 10:57:58,278 - INFO - Prefill progress: request=700dc1f440 tokens=11008/15445 (71.3%)
+2026-11-30 10:57:58,335 - INFO - Prefill progress: request=700dc1f440 tokens=11136/15445 (72.1%)
+2026-11-30 10:57:58,384 - INFO - Prefill progress: request=700dc1f440 tokens=11264/15445 (72.9%)
+2026-11-30 10:57:58,439 - INFO - Prefill progress: request=700dc1f440 tokens=11392/15445 (73.8%)
+2026-11-30 10:57:58,491 - INFO - Prefill progress: request=700dc1f440 tokens=11520/15445 (74.6%)
+2026-11-30 10:57:58,546 - INFO - Prefill progress: request=700dc1f440 tokens=11648/15445 (75.4%)
+2026-11-30 10:57:58,597 - INFO - Prefill progress: request=700dc1f440 tokens=11776/15445 (76.2%)
+2026-11-30 10:57:58,652 - INFO - Prefill progress: request=700dc1f440 tokens=11904/15445 (77.1%)
+2026-11-30 10:57:58,704 - INFO - Prefill progress: request=700dc1f440 tokens=12032/15445 (77.9%)
+2026-11-30 10:57:58,758 - INFO - Prefill progress: request=700dc1f440 tokens=12160/15445 (78.7%)
+2026-11-30 10:57:58,811 - INFO - Prefill progress: request=700dc1f440 tokens=12288/15445 (79.6%)
+2026-11-30 10:57:58,866 - INFO - Prefill progress: request=700dc1f440 tokens=12416/15445 (80.4%)
+2026-11-30 10:57:58,916 - INFO - Prefill progress: request=700dc1f440 tokens=12544/15445 (81.2%)
+2026-11-30 10:57:58,973 - INFO - Prefill progress: request=700dc1f440 tokens=12672/15445 (82.0%)
+2026-11-30 10:57:59,025 - INFO - Prefill progress: request=700dc1f440 tokens=12800/15445 (82.9%)
+2026-11-30 10:57:59,080 - INFO - Prefill progress: request=700dc1f440 tokens=12928/15445 (83.7%)
+2026-11-30 10:57:59,133 - INFO - Prefill progress: request=700dc1f440 tokens=13056/15445 (84.5%)
+2026-11-30 10:57:59,190 - INFO - Prefill progress: request=700dc1f440 tokens=13184/15445 (85.4%)
+2026-11-30 10:57:59,241 - INFO - Prefill progress: request=700dc1f440 tokens=13312/15445 (86.2%)
+2026-11-30 10:57:59,302 - INFO - Prefill progress: request=700dc1f440 tokens=13440/15445 (87.0%)
+2026-11-30 10:57:59,350 - INFO - Prefill progress: request=700dc1f440 tokens=13568/15445 (87.8%)
+2026-11-30 10:57:59,406 - INFO - Prefill progress: request=700dc1f440 tokens=13696/15445 (88.7%)
+2026-11-30 10:57:59,459 - INFO - Prefill progress: request=700dc1f440 tokens=13824/15445 (89.5%)
+2026-11-30 10:57:59,516 - INFO - Prefill progress: request=700dc1f440 tokens=13952/15445 (90.3%)
+2026-11-30 10:57:59,571 - INFO - Prefill progress: request=700dc1f440 tokens=14080/15445 (91.2%)
+2026-11-30 10:57:59,628 - INFO - Prefill progress: request=700dc1f440 tokens=14208/15445 (92.0%)
+2026-11-30 10:57:59,682 - INFO - Prefill progress: request=700dc1f440 tokens=14336/15445 (92.8%)
+2026-11-30 10:57:59,738 - INFO - Prefill progress: request=700dc1f440 tokens=14464/15445 (93.6%)
+2026-11-30 10:57:59,792 - INFO - Prefill progress: request=700dc1f440 tokens=14592/15445 (94.5%)
+2026-11-30 10:57:59,851 - INFO - Prefill progress: request=700dc1f440 tokens=14720/15445 (95.3%)
+2026-11-30 10:57:59,905 - INFO - Prefill progress: request=700dc1f440 tokens=14848/15445 (96.1%)
+2026-11-30 10:57:59,962 - INFO - Prefill progress: request=700dc1f440 tokens=14976/15445 (97.0%)
+2026-11-30 10:58:00,018 - INFO - Prefill progress: request=700dc1f440 tokens=15104/15445 (97.8%)
+2026-11-30 10:58:00,078 - INFO - Prefill progress: request=700dc1f440 tokens=15232/15445 (98.6%)
+2026-11-30 10:58:00,133 - INFO - Prefill progress: request=700dc1f440 tokens=15360/15445 (99.4%)
+2026-11-30 10:58:00,192 - INFO - Prefill progress: request=700dc1f440 tokens=15444/15445 (100.0%)
+2026-11-30 10:58:00,226 - INFO - Prefill completed: request=700dc1f440 prompt_tokens=15445 cached_tokens=0 elapsed=6.136s rate=2517.0 tok/s
+2026-11-30 10:58:00,232 - INFO - Decode started: request=700dc1f440 time_to_first_token=91.370s
+2026-11-30 10:58:00,325 - INFO - Decode progress: request=700dc1f440 generated_tokens=10 elapsed=0.094s rate=100.5 tok/s
+2026-11-30 10:58:00,429 - INFO - Decode progress: request=700dc1f440 generated_tokens=20 elapsed=0.197s rate=97.4 tok/s
+2026-11-30 10:58:00,533 - INFO - Decode progress: request=700dc1f440 generated_tokens=30 elapsed=0.301s rate=94.1 tok/s
+2026-11-30 10:58:00,637 - INFO - Decode progress: request=700dc1f440 generated_tokens=40 elapsed=0.405s rate=95.0 tok/s
+2026-11-30 10:58:00,748 - INFO - Decode progress: request=700dc1f440 generated_tokens=50 elapsed=0.516s rate=55.5 tok/s
+2026-11-30 10:58:00,849 - INFO - Decode progress: request=700dc1f440 generated_tokens=60 elapsed=0.617s rate=96.0 tok/s
+2026-11-30 10:58:00,952 - INFO - Decode progress: request=700dc1f440 generated_tokens=70 elapsed=0.721s rate=89.8 tok/s
+2026-11-30 10:58:01,056 - INFO - Decode progress: request=700dc1f440 generated_tokens=80 elapsed=0.824s rate=98.5 tok/s
+2026-11-30 10:58:01,160 - INFO - Decode progress: request=700dc1f440 generated_tokens=90 elapsed=0.928s rate=98.5 tok/s
+2026-11-30 10:58:01,272 - INFO - Decode progress: request=700dc1f440 generated_tokens=100 elapsed=1.040s rate=54.6 tok/s
+2026-11-30 10:58:01,371 - INFO - Decode progress: request=700dc1f440 generated_tokens=110 elapsed=1.140s rate=94.8 tok/s
+2026-11-30 10:58:01,474 - INFO - Decode progress: request=700dc1f440 generated_tokens=120 elapsed=1.242s rate=99.3 tok/s
+2026-11-30 10:58:01,578 - INFO - Decode progress: request=700dc1f440 generated_tokens=130 elapsed=1.346s rate=98.2 tok/s
+2026-11-30 10:58:01,681 - INFO - Decode progress: request=700dc1f440 generated_tokens=140 elapsed=1.449s rate=97.0 tok/s
+2026-11-30 10:58:01,791 - INFO - Decode progress: request=700dc1f440 generated_tokens=150 elapsed=1.560s rate=56.8 tok/s
+2026-11-30 10:58:01,891 - INFO - Decode progress: request=700dc1f440 generated_tokens=160 elapsed=1.659s rate=98.9 tok/s
+2026-11-30 10:58:01,994 - INFO - Decode progress: request=700dc1f440 generated_tokens=170 elapsed=1.762s rate=100.0 tok/s
+2026-11-30 10:58:02,097 - INFO - Decode progress: request=700dc1f440 generated_tokens=180 elapsed=1.866s rate=97.2 tok/s
+2026-11-30 10:58:02,200 - INFO - Decode progress: request=700dc1f440 generated_tokens=190 elapsed=1.968s rate=97.8 tok/s
+2026-11-30 10:58:02,310 - INFO - Decode progress: request=700dc1f440 generated_tokens=200 elapsed=2.079s rate=54.3 tok/s
+2026-11-30 10:58:02,407 - INFO - Decode progress: request=700dc1f440 generated_tokens=210 elapsed=2.176s rate=98.7 tok/s
+2026-11-30 10:58:02,509 - INFO - Decode progress: request=700dc1f440 generated_tokens=220 elapsed=2.278s rate=99.0 tok/s
+2026-11-30 10:58:02,611 - INFO - Decode progress: request=700dc1f440 generated_tokens=230 elapsed=2.379s rate=98.8 tok/s
+2026-11-30 10:58:02,713 - INFO - Decode progress: request=700dc1f440 generated_tokens=240 elapsed=2.482s rate=98.0 tok/s
+2026-11-30 10:58:02,823 - INFO - Decode progress: request=700dc1f440 generated_tokens=250 elapsed=2.591s rate=56.0 tok/s
+2026-11-30 10:58:02,922 - INFO - Decode progress: request=700dc1f440 generated_tokens=260 elapsed=2.690s rate=98.0 tok/s
+2026-11-30 10:58:03,024 - INFO - Decode progress: request=700dc1f440 generated_tokens=270 elapsed=2.793s rate=99.7 tok/s
+2026-11-30 10:58:03,128 - INFO - Decode progress: request=700dc1f440 generated_tokens=280 elapsed=2.896s rate=97.6 tok/s
+2026-11-30 10:58:03,231 - INFO - Decode progress: request=700dc1f440 generated_tokens=290 elapsed=2.999s rate=96.7 tok/s
+2026-11-30 10:58:03,340 - INFO - Decode progress: request=700dc1f440 generated_tokens=300 elapsed=3.108s rate=56.8 tok/s
+2026-11-30 10:58:03,438 - INFO - Decode progress: request=700dc1f440 generated_tokens=310 elapsed=3.207s rate=98.4 tok/s
+2026-11-30 10:58:03,542 - INFO - Decode progress: request=700dc1f440 generated_tokens=320 elapsed=3.310s rate=97.6 tok/s
+2026-11-30 10:58:03,645 - INFO - Decode progress: request=700dc1f440 generated_tokens=330 elapsed=3.413s rate=98.0 tok/s
+2026-11-30 10:58:03,747 - INFO - Decode progress: request=700dc1f440 generated_tokens=340 elapsed=3.516s rate=95.6 tok/s
+2026-11-30 10:58:03,857 - INFO - Decode progress: request=700dc1f440 generated_tokens=350 elapsed=3.625s rate=56.2 tok/s
+2026-11-30 10:58:03,956 - INFO - Decode progress: request=700dc1f440 generated_tokens=360 elapsed=3.724s rate=98.2 tok/s
+2026-11-30 10:58:04,058 - INFO - Decode progress: request=700dc1f440 generated_tokens=370 elapsed=3.827s rate=99.2 tok/s
+2026-11-30 10:58:04,160 - INFO - Decode progress: request=700dc1f440 generated_tokens=380 elapsed=3.929s rate=99.0 tok/s
+2026-11-30 10:58:04,263 - INFO - Decode progress: request=700dc1f440 generated_tokens=390 elapsed=4.031s rate=97.2 tok/s
+2026-11-30 10:58:04,373 - INFO - Decode progress: request=700dc1f440 generated_tokens=400 elapsed=4.141s rate=57.1 tok/s
+2026-11-30 10:58:04,471 - INFO - Decode progress: request=700dc1f440 generated_tokens=410 elapsed=4.239s rate=95.0 tok/s
+2026-11-30 10:58:04,576 - INFO - Decode progress: request=700dc1f440 generated_tokens=420 elapsed=4.344s rate=98.8 tok/s
+2026-11-30 10:58:04,679 - INFO - Decode progress: request=700dc1f440 generated_tokens=430 elapsed=4.448s rate=97.2 tok/s
+2026-11-30 10:58:04,781 - INFO - Decode progress: request=700dc1f440 generated_tokens=440 elapsed=4.549s rate=97.3 tok/s
+2026-11-30 10:58:04,891 - INFO - Decode progress: request=700dc1f440 generated_tokens=450 elapsed=4.659s rate=55.5 tok/s
+2026-11-30 10:58:04,989 - INFO - Decode progress: request=700dc1f440 generated_tokens=460 elapsed=4.757s rate=99.9 tok/s
+2026-11-30 10:58:05,091 - INFO - Decode progress: request=700dc1f440 generated_tokens=470 elapsed=4.860s rate=99.3 tok/s
+2026-11-30 10:58:05,195 - INFO - Decode progress: request=700dc1f440 generated_tokens=480 elapsed=4.963s rate=97.0 tok/s
+2026-11-30 10:58:05,298 - INFO - Decode progress: request=700dc1f440 generated_tokens=490 elapsed=5.066s rate=96.8 tok/s
+2026-11-30 10:58:05,407 - INFO - Decode progress: request=700dc1f440 generated_tokens=500 elapsed=5.176s rate=58.0 tok/s
+2026-11-30 10:58:05,505 - INFO - Decode progress: request=700dc1f440 generated_tokens=510 elapsed=5.273s rate=99.0 tok/s
+2026-11-30 10:58:05,608 - INFO - Decode progress: request=700dc1f440 generated_tokens=520 elapsed=5.376s rate=99.3 tok/s
+2026-11-30 10:58:05,710 - INFO - Decode progress: request=700dc1f440 generated_tokens=530 elapsed=5.478s rate=97.8 tok/s
+2026-11-30 10:58:05,812 - INFO - Decode progress: request=700dc1f440 generated_tokens=540 elapsed=5.581s rate=97.5 tok/s
+2026-11-30 10:58:05,923 - INFO - Decode progress: request=700dc1f440 generated_tokens=550 elapsed=5.691s rate=56.3 tok/s
+2026-11-30 10:58:06,022 - INFO - Decode progress: request=700dc1f440 generated_tokens=560 elapsed=5.790s rate=95.6 tok/s
+2026-11-30 10:58:06,124 - INFO - Decode progress: request=700dc1f440 generated_tokens=570 elapsed=5.892s rate=98.8 tok/s
+2026-11-30 10:58:06,226 - INFO - Decode progress: request=700dc1f440 generated_tokens=580 elapsed=5.994s rate=97.9 tok/s
+2026-11-30 10:58:06,328 - INFO - Decode progress: request=700dc1f440 generated_tokens=590 elapsed=6.097s rate=96.7 tok/s
+2026-11-30 10:58:06,439 - INFO - Decode progress: request=700dc1f440 generated_tokens=600 elapsed=6.207s rate=56.5 tok/s
+2026-11-30 10:58:06,538 - INFO - Decode progress: request=700dc1f440 generated_tokens=610 elapsed=6.306s rate=96.4 tok/s
+2026-11-30 10:58:06,642 - INFO - Decode progress: request=700dc1f440 generated_tokens=620 elapsed=6.410s rate=98.6 tok/s
+2026-11-30 10:58:06,745 - INFO - Decode progress: request=700dc1f440 generated_tokens=630 elapsed=6.514s rate=97.4 tok/s
+2026-11-30 10:58:06,848 - INFO - Decode progress: request=700dc1f440 generated_tokens=640 elapsed=6.616s rate=97.3 tok/s
+2026-11-30 10:58:06,957 - INFO - Decode progress: request=700dc1f440 generated_tokens=650 elapsed=6.726s rate=57.9 tok/s
+2026-11-30 10:58:07,055 - INFO - Decode progress: request=700dc1f440 generated_tokens=660 elapsed=6.823s rate=97.3 tok/s
+2026-11-30 10:58:07,157 - INFO - Decode progress: request=700dc1f440 generated_tokens=670 elapsed=6.926s rate=98.8 tok/s
+2026-11-30 10:58:07,260 - INFO - Decode progress: request=700dc1f440 generated_tokens=680 elapsed=7.028s rate=98.5 tok/s
+2026-11-30 10:58:07,364 - INFO - Decode progress: request=700dc1f440 generated_tokens=690 elapsed=7.132s rate=96.9 tok/s
+2026-11-30 10:58:07,474 - INFO - Decode progress: request=700dc1f440 generated_tokens=700 elapsed=7.243s rate=55.8 tok/s
+2026-11-30 10:58:07,573 - INFO - Decode progress: request=700dc1f440 generated_tokens=710 elapsed=7.341s rate=98.7 tok/s
+2026-11-30 10:58:07,676 - INFO - Decode progress: request=700dc1f440 generated_tokens=720 elapsed=7.444s rate=97.8 tok/s
+2026-11-30 10:58:07,779 - INFO - Decode progress: request=700dc1f440 generated_tokens=730 elapsed=7.547s rate=96.9 tok/s
+2026-11-30 10:58:07,882 - INFO - Decode progress: request=700dc1f440 generated_tokens=740 elapsed=7.650s rate=95.3 tok/s
+2026-11-30 10:58:07,993 - INFO - Decode progress: request=700dc1f440 generated_tokens=750 elapsed=7.761s rate=55.8 tok/s
+2026-11-30 10:58:08,091 - INFO - Decode progress: request=700dc1f440 generated_tokens=760 elapsed=7.860s rate=98.5 tok/s
+2026-11-30 10:58:08,194 - INFO - Decode progress: request=700dc1f440 generated_tokens=770 elapsed=7.962s rate=99.0 tok/s
+2026-11-30 10:58:08,297 - INFO - Decode progress: request=700dc1f440 generated_tokens=780 elapsed=8.066s rate=96.6 tok/s
+2026-11-30 10:58:08,400 - INFO - Decode progress: request=700dc1f440 generated_tokens=790 elapsed=8.169s rate=95.3 tok/s
+2026-11-30 10:58:08,510 - INFO - Decode progress: request=700dc1f440 generated_tokens=800 elapsed=8.278s rate=56.6 tok/s
+2026-11-30 10:58:08,609 - INFO - Decode progress: request=700dc1f440 generated_tokens=810 elapsed=8.377s rate=98.4 tok/s
+2026-11-30 10:58:08,712 - INFO - Decode progress: request=700dc1f440 generated_tokens=820 elapsed=8.480s rate=97.2 tok/s
+2026-11-30 10:58:08,815 - INFO - Decode progress: request=700dc1f440 generated_tokens=830 elapsed=8.584s rate=96.8 tok/s
+2026-11-30 10:58:08,920 - INFO - Decode progress: request=700dc1f440 generated_tokens=840 elapsed=8.688s rate=91.4 tok/s
+2026-11-30 10:58:09,030 - INFO - Decode progress: request=700dc1f440 generated_tokens=850 elapsed=8.798s rate=57.4 tok/s
+2026-11-30 10:58:09,127 - INFO - Decode progress: request=700dc1f440 generated_tokens=860 elapsed=8.895s rate=98.0 tok/s
+2026-11-30 10:58:09,230 - INFO - Decode progress: request=700dc1f440 generated_tokens=870 elapsed=8.998s rate=97.2 tok/s
+2026-11-30 10:58:09,333 - INFO - Decode progress: request=700dc1f440 generated_tokens=880 elapsed=9.101s rate=96.0 tok/s
+2026-11-30 10:58:09,436 - INFO - Decode progress: request=700dc1f440 generated_tokens=890 elapsed=9.204s rate=96.3 tok/s
+2026-11-30 10:58:09,547 - INFO - Decode progress: request=700dc1f440 generated_tokens=900 elapsed=9.315s rate=55.5 tok/s
+2026-11-30 10:58:09,646 - INFO - Decode progress: request=700dc1f440 generated_tokens=910 elapsed=9.414s rate=96.8 tok/s
+2026-11-30 10:58:09,748 - INFO - Decode progress: request=700dc1f440 generated_tokens=920 elapsed=9.516s rate=96.2 tok/s
+2026-11-30 10:58:09,851 - INFO - Decode progress: request=700dc1f440 generated_tokens=930 elapsed=9.620s rate=95.4 tok/s
+2026-11-30 10:58:09,956 - INFO - Decode progress: request=700dc1f440 generated_tokens=940 elapsed=9.725s rate=84.7 tok/s
+2026-11-30 10:58:10,068 - INFO - Decode progress: request=700dc1f440 generated_tokens=950 elapsed=9.836s rate=55.4 tok/s
+2026-11-30 10:58:10,167 - INFO - Decode progress: request=700dc1f440 generated_tokens=960 elapsed=9.935s rate=97.3 tok/s
+2026-11-30 10:58:10,270 - INFO - Decode progress: request=700dc1f440 generated_tokens=970 elapsed=10.039s rate=96.7 tok/s
+2026-11-30 10:58:10,373 - INFO - Decode progress: request=700dc1f440 generated_tokens=980 elapsed=10.142s rate=98.9 tok/s
+2026-11-30 10:58:10,476 - INFO - Decode progress: request=700dc1f440 generated_tokens=990 elapsed=10.244s rate=98.7 tok/s
+2026-11-30 10:58:10,587 - INFO - Decode progress: request=700dc1f440 generated_tokens=1000 elapsed=10.355s rate=56.1 tok/s
+2026-11-30 10:58:10,686 - INFO - Decode progress: request=700dc1f440 generated_tokens=1010 elapsed=10.455s rate=96.3 tok/s
+2026-11-30 10:58:10,790 - INFO - Decode progress: request=700dc1f440 generated_tokens=1020 elapsed=10.558s rate=98.2 tok/s
+2026-11-30 10:58:10,893 - INFO - Decode progress: request=700dc1f440 generated_tokens=1030 elapsed=10.661s rate=97.5 tok/s
+2026-11-30 10:58:10,997 - INFO - Decode progress: request=700dc1f440 generated_tokens=1040 elapsed=10.765s rate=96.9 tok/s
+2026-11-30 10:58:11,108 - INFO - Decode progress: request=700dc1f440 generated_tokens=1050 elapsed=10.876s rate=56.7 tok/s
+2026-11-30 10:58:11,206 - INFO - Decode progress: request=700dc1f440 generated_tokens=1060 elapsed=10.975s rate=98.5 tok/s
+2026-11-30 10:58:11,309 - INFO - Decode progress: request=700dc1f440 generated_tokens=1070 elapsed=11.077s rate=97.9 tok/s
+2026-11-30 10:58:11,412 - INFO - Decode progress: request=700dc1f440 generated_tokens=1080 elapsed=11.180s rate=96.5 tok/s
+2026-11-30 10:58:11,515 - INFO - Decode progress: request=700dc1f440 generated_tokens=1090 elapsed=11.283s rate=96.8 tok/s
+2026-11-30 10:58:11,626 - INFO - Decode progress: request=700dc1f440 generated_tokens=1100 elapsed=11.394s rate=56.7 tok/s
+2026-11-30 10:58:11,725 - INFO - Decode progress: request=700dc1f440 generated_tokens=1110 elapsed=11.493s rate=94.7 tok/s
+2026-11-30 10:58:11,828 - INFO - Decode progress: request=700dc1f440 generated_tokens=1120 elapsed=11.596s rate=98.4 tok/s
+2026-11-30 10:58:11,931 - INFO - Decode progress: request=700dc1f440 generated_tokens=1130 elapsed=11.700s rate=95.4 tok/s
+2026-11-30 10:58:12,035 - INFO - Decode progress: request=700dc1f440 generated_tokens=1140 elapsed=11.803s rate=95.6 tok/s
+2026-11-30 10:58:12,145 - INFO - Decode progress: request=700dc1f440 generated_tokens=1150 elapsed=11.913s rate=56.0 tok/s
+2026-11-30 10:58:12,244 - INFO - Decode progress: request=700dc1f440 generated_tokens=1160 elapsed=12.012s rate=97.6 tok/s
+2026-11-30 10:58:12,347 - INFO - Decode progress: request=700dc1f440 generated_tokens=1170 elapsed=12.115s rate=94.0 tok/s
+2026-11-30 10:58:12,450 - INFO - Decode progress: request=700dc1f440 generated_tokens=1180 elapsed=12.218s rate=96.4 tok/s
+2026-11-30 10:58:12,553 - INFO - Decode progress: request=700dc1f440 generated_tokens=1190 elapsed=12.322s rate=95.9 tok/s
+2026-11-30 10:58:12,665 - INFO - Decode progress: request=700dc1f440 generated_tokens=1200 elapsed=12.433s rate=55.8 tok/s
+2026-11-30 10:58:12,764 - INFO - Decode progress: request=700dc1f440 generated_tokens=1210 elapsed=12.532s rate=97.0 tok/s
+2026-11-30 10:58:12,867 - INFO - Decode progress: request=700dc1f440 generated_tokens=1220 elapsed=12.636s rate=95.9 tok/s
+2026-11-30 10:58:12,970 - INFO - Decode progress: request=700dc1f440 generated_tokens=1230 elapsed=12.739s rate=96.4 tok/s
+2026-11-30 10:58:13,074 - INFO - Decode progress: request=700dc1f440 generated_tokens=1240 elapsed=12.842s rate=97.7 tok/s
+2026-11-30 10:58:13,185 - INFO - Decode progress: request=700dc1f440 generated_tokens=1250 elapsed=12.954s rate=57.2 tok/s
+2026-11-30 10:58:13,284 - INFO - Decode progress: request=700dc1f440 generated_tokens=1260 elapsed=13.052s rate=95.8 tok/s
+2026-11-30 10:58:13,389 - INFO - Decode progress: request=700dc1f440 generated_tokens=1270 elapsed=13.157s rate=96.8 tok/s
+2026-11-30 10:58:13,492 - INFO - Decode progress: request=700dc1f440 generated_tokens=1280 elapsed=13.260s rate=98.0 tok/s
+2026-11-30 10:58:13,595 - INFO - Decode progress: request=700dc1f440 generated_tokens=1290 elapsed=13.363s rate=95.6 tok/s
+2026-11-30 10:58:13,705 - INFO - Decode progress: request=700dc1f440 generated_tokens=1300 elapsed=13.474s rate=57.4 tok/s
+2026-11-30 10:58:13,804 - INFO - Decode progress: request=700dc1f440 generated_tokens=1310 elapsed=13.572s rate=97.2 tok/s
+2026-11-30 10:58:13,907 - INFO - Decode progress: request=700dc1f440 generated_tokens=1320 elapsed=13.676s rate=97.8 tok/s
+2026-11-30 10:58:14,010 - INFO - Decode progress: request=700dc1f440 generated_tokens=1330 elapsed=13.779s rate=96.9 tok/s
+2026-11-30 10:58:14,114 - INFO - Decode progress: request=700dc1f440 generated_tokens=1340 elapsed=13.882s rate=97.0 tok/s
+2026-11-30 10:58:14,224 - INFO - Decode progress: request=700dc1f440 generated_tokens=1350 elapsed=13.992s rate=56.3 tok/s
+2026-11-30 10:58:14,323 - INFO - Decode progress: request=700dc1f440 generated_tokens=1360 elapsed=14.091s rate=98.6 tok/s
+2026-11-30 10:58:14,426 - INFO - Decode progress: request=700dc1f440 generated_tokens=1370 elapsed=14.194s rate=98.3 tok/s
+2026-11-30 10:58:14,529 - INFO - Decode progress: request=700dc1f440 generated_tokens=1380 elapsed=14.297s rate=96.3 tok/s
+2026-11-30 10:58:14,632 - INFO - Decode progress: request=700dc1f440 generated_tokens=1390 elapsed=14.401s rate=95.8 tok/s
+2026-11-30 10:58:14,743 - INFO - Decode progress: request=700dc1f440 generated_tokens=1400 elapsed=14.511s rate=56.2 tok/s
+2026-11-30 10:58:14,842 - INFO - Decode progress: request=700dc1f440 generated_tokens=1410 elapsed=14.611s rate=97.7 tok/s
+2026-11-30 10:58:14,946 - INFO - Decode progress: request=700dc1f440 generated_tokens=1420 elapsed=14.714s rate=96.4 tok/s
+2026-11-30 10:58:15,049 - INFO - Decode progress: request=700dc1f440 generated_tokens=1430 elapsed=14.818s rate=96.2 tok/s
+2026-11-30 10:58:15,153 - INFO - Decode progress: request=700dc1f440 generated_tokens=1440 elapsed=14.922s rate=94.7 tok/s
+2026-11-30 10:58:15,264 - INFO - Decode progress: request=700dc1f440 generated_tokens=1450 elapsed=15.033s rate=56.0 tok/s
+2026-11-30 10:58:15,366 - INFO - Decode progress: request=700dc1f440 generated_tokens=1460 elapsed=15.134s rate=96.1 tok/s
+2026-11-30 10:58:15,469 - INFO - Decode progress: request=700dc1f440 generated_tokens=1470 elapsed=15.237s rate=95.9 tok/s
+2026-11-30 10:58:15,574 - INFO - Decode progress: request=700dc1f440 generated_tokens=1480 elapsed=15.342s rate=97.7 tok/s
+2026-11-30 10:58:15,677 - INFO - Decode progress: request=700dc1f440 generated_tokens=1490 elapsed=15.445s rate=98.4 tok/s
+2026-11-30 10:58:15,787 - INFO - Decode progress: request=700dc1f440 generated_tokens=1500 elapsed=15.556s rate=56.9 tok/s
+2026-11-30 10:58:15,886 - INFO - Decode progress: request=700dc1f440 generated_tokens=1510 elapsed=15.655s rate=95.7 tok/s
+2026-11-30 10:58:15,989 - INFO - Decode progress: request=700dc1f440 generated_tokens=1520 elapsed=15.758s rate=98.7 tok/s
+2026-11-30 10:58:16,092 - INFO - Decode progress: request=700dc1f440 generated_tokens=1530 elapsed=15.861s rate=99.0 tok/s
+2026-11-30 10:58:16,196 - INFO - Decode progress: request=700dc1f440 generated_tokens=1540 elapsed=15.964s rate=94.7 tok/s
+2026-11-30 10:58:16,308 - INFO - Decode progress: request=700dc1f440 generated_tokens=1550 elapsed=16.076s rate=55.8 tok/s
+2026-11-30 10:58:16,408 - INFO - Decode progress: request=700dc1f440 generated_tokens=1560 elapsed=16.176s rate=97.9 tok/s
+2026-11-30 10:58:16,513 - INFO - Decode progress: request=700dc1f440 generated_tokens=1570 elapsed=16.281s rate=94.9 tok/s
+2026-11-30 10:58:16,617 - INFO - Decode progress: request=700dc1f440 generated_tokens=1580 elapsed=16.386s rate=95.2 tok/s
+2026-11-30 10:58:16,722 - INFO - Decode progress: request=700dc1f440 generated_tokens=1590 elapsed=16.490s rate=98.9 tok/s
+2026-11-30 10:58:16,833 - INFO - Decode progress: request=700dc1f440 generated_tokens=1600 elapsed=16.601s rate=56.1 tok/s
+2026-11-30 10:58:16,933 - INFO - Decode progress: request=700dc1f440 generated_tokens=1610 elapsed=16.701s rate=97.0 tok/s
+2026-11-30 10:58:17,037 - INFO - Decode progress: request=700dc1f440 generated_tokens=1620 elapsed=16.805s rate=94.1 tok/s
+2026-11-30 10:58:17,141 - INFO - Decode progress: request=700dc1f440 generated_tokens=1630 elapsed=16.910s rate=96.8 tok/s
+2026-11-30 10:58:17,246 - INFO - Decode progress: request=700dc1f440 generated_tokens=1640 elapsed=17.014s rate=94.6 tok/s
+2026-11-30 10:58:17,358 - INFO - Decode progress: request=700dc1f440 generated_tokens=1650 elapsed=17.126s rate=55.6 tok/s
+2026-11-30 10:58:17,458 - INFO - Decode progress: request=700dc1f440 generated_tokens=1660 elapsed=17.226s rate=96.7 tok/s
+2026-11-30 10:58:17,563 - INFO - Decode progress: request=700dc1f440 generated_tokens=1670 elapsed=17.331s rate=93.2 tok/s
+2026-11-30 10:58:17,667 - INFO - Decode progress: request=700dc1f440 generated_tokens=1680 elapsed=17.435s rate=95.1 tok/s
+2026-11-30 10:58:17,772 - INFO - Decode progress: request=700dc1f440 generated_tokens=1690 elapsed=17.540s rate=97.0 tok/s
+2026-11-30 10:58:17,882 - INFO - Decode progress: request=700dc1f440 generated_tokens=1700 elapsed=17.650s rate=57.1 tok/s
+2026-11-30 10:58:17,981 - INFO - Decode progress: request=700dc1f440 generated_tokens=1710 elapsed=17.750s rate=95.6 tok/s
+2026-11-30 10:58:18,084 - INFO - Decode progress: request=700dc1f440 generated_tokens=1720 elapsed=17.853s rate=95.9 tok/s
+2026-11-30 10:58:18,189 - INFO - Decode progress: request=700dc1f440 generated_tokens=1730 elapsed=17.957s rate=95.0 tok/s
+2026-11-30 10:58:18,292 - INFO - Decode progress: request=700dc1f440 generated_tokens=1740 elapsed=18.061s rate=97.3 tok/s
+2026-11-30 10:58:18,404 - INFO - Decode progress: request=700dc1f440 generated_tokens=1750 elapsed=18.173s rate=54.6 tok/s
+2026-11-30 10:58:18,504 - INFO - Decode progress: request=700dc1f440 generated_tokens=1760 elapsed=18.272s rate=96.1 tok/s
+2026-11-30 10:58:18,607 - INFO - Decode progress: request=700dc1f440 generated_tokens=1770 elapsed=18.376s rate=97.6 tok/s
+2026-11-30 10:58:18,711 - INFO - Decode progress: request=700dc1f440 generated_tokens=1780 elapsed=18.479s rate=96.7 tok/s
+2026-11-30 10:58:18,815 - INFO - Decode progress: request=700dc1f440 generated_tokens=1790 elapsed=18.584s rate=93.8 tok/s
+2026-11-30 10:58:18,927 - INFO - Decode progress: request=700dc1f440 generated_tokens=1800 elapsed=18.695s rate=55.2 tok/s
+2026-11-30 10:58:19,026 - INFO - Decode progress: request=700dc1f440 generated_tokens=1810 elapsed=18.795s rate=97.2 tok/s
+2026-11-30 10:58:19,131 - INFO - Decode progress: request=700dc1f440 generated_tokens=1820 elapsed=18.900s rate=94.0 tok/s
+2026-11-30 10:58:19,236 - INFO - Decode progress: request=700dc1f440 generated_tokens=1830 elapsed=19.005s rate=94.8 tok/s
+2026-11-30 10:58:19,341 - INFO - Decode progress: request=700dc1f440 generated_tokens=1840 elapsed=19.109s rate=96.8 tok/s
+2026-11-30 10:58:19,453 - INFO - Decode progress: request=700dc1f440 generated_tokens=1850 elapsed=19.221s rate=55.5 tok/s
+2026-11-30 10:58:19,554 - INFO - Decode progress: request=700dc1f440 generated_tokens=1860 elapsed=19.322s rate=94.9 tok/s
+2026-11-30 10:58:19,658 - INFO - Decode progress: request=700dc1f440 generated_tokens=1870 elapsed=19.426s rate=96.7 tok/s
+2026-11-30 10:58:19,762 - INFO - Decode progress: request=700dc1f440 generated_tokens=1880 elapsed=19.530s rate=93.4 tok/s
+2026-11-30 10:58:19,866 - INFO - Decode progress: request=700dc1f440 generated_tokens=1890 elapsed=19.634s rate=94.7 tok/s
+2026-11-30 10:58:19,978 - INFO - Decode progress: request=700dc1f440 generated_tokens=1900 elapsed=19.747s rate=57.4 tok/s
+2026-11-30 10:58:20,076 - INFO - Decode progress: request=700dc1f440 generated_tokens=1910 elapsed=19.845s rate=97.6 tok/s
+2026-11-30 10:58:20,181 - INFO - Decode progress: request=700dc1f440 generated_tokens=1920 elapsed=19.949s rate=94.8 tok/s
+2026-11-30 10:58:20,285 - INFO - Decode progress: request=700dc1f440 generated_tokens=1930 elapsed=20.053s rate=97.0 tok/s
+2026-11-30 10:58:20,389 - INFO - Decode progress: request=700dc1f440 generated_tokens=1940 elapsed=20.157s rate=96.7 tok/s
+2026-11-30 10:58:20,500 - INFO - Decode progress: request=700dc1f440 generated_tokens=1950 elapsed=20.269s rate=55.5 tok/s
+2026-11-30 10:58:20,601 - INFO - Decode progress: request=700dc1f440 generated_tokens=1960 elapsed=20.369s rate=95.0 tok/s
+2026-11-30 10:58:20,707 - INFO - Decode progress: request=700dc1f440 generated_tokens=1970 elapsed=20.476s rate=96.3 tok/s
+2026-11-30 10:58:20,812 - INFO - Decode progress: request=700dc1f440 generated_tokens=1980 elapsed=20.580s rate=95.4 tok/s
+2026-11-30 10:58:20,917 - INFO - Decode progress: request=700dc1f440 generated_tokens=1990 elapsed=20.685s rate=93.9 tok/s
+2026-11-30 10:58:21,030 - INFO - Decode progress: request=700dc1f440 generated_tokens=2000 elapsed=20.798s rate=54.2 tok/s
+2026-11-30 10:58:21,131 - INFO - Decode progress: request=700dc1f440 generated_tokens=2010 elapsed=20.900s rate=94.9 tok/s
+2026-11-30 10:58:21,235 - INFO - Decode progress: request=700dc1f440 generated_tokens=2020 elapsed=21.004s rate=95.9 tok/s
+2026-11-30 10:58:21,340 - INFO - Decode progress: request=700dc1f440 generated_tokens=2030 elapsed=21.108s rate=96.4 tok/s
+2026-11-30 10:58:21,444 - INFO - Decode progress: request=700dc1f440 generated_tokens=2040 elapsed=21.212s rate=94.7 tok/s
+2026-11-30 10:58:21,534 - INFO - Decode completed: request=700dc1f440 generated_tokens=2048 elapsed=21.302s rate=96.1 tok/s finish_reason=length
+2026-11-30 10:58:21,577 - INFO - Request completed: endpoint=/chat/completions model=/Users/lukaka/models/mlx-community/Qwen3.5-2B-4bit stream=False backend=continuous_batching prompt_tokens=15445 generated_tokens=2048 elapsed=112.978s prefill=2517.0 tok/s decode=96.1 tok/s finish_reason=length in_flight=0
+INFO:     127.0.0.1:51750 - "POST /v1/chat/completions HTTP/1.1" 200 OK
+INFO:     Shutting down
+INFO:     Waiting for application shutdown.
+2026-11-30 10:58:21,780 - INFO - Unloading text_generation model: /Users/lukaka/models/mlx-community/Qwen3.5-2B-4bit (adapter=None)
+2026-11-30 10:58:21,780 - INFO - Stopping response generator.
+2026-11-30 10:58:21,847 - INFO - Model caches cleared.
+INFO:     Application shutdown complete.
+INFO:     Finished server process [8728]

@@ -1,0 +1,1301 @@
+{
+ "rescued": [
+  {
+   "event_id": "NC-WW1-005",
+   "rule": "L1 no type, 'points' with pairs points -> line",
+   "original": "```json\n{\n    \"points\": [\n        [\n            150,\n            250\n        ],\n        [\n            250,\n            250\n        ],\n        [\n            250,\n            450\n        ],\n        [\n            450,\n            450\n        ],\n        [\n            450,\n            650\n        ],\n        [\n            650,\n            650\n        ],\n        [\n            650,\n            850\n       ",
+   "read_as": {
+    "type": "line",
+    "points": [
+     [
+      150,
+      250
+     ],
+     [
+      250,
+      250
+     ],
+     [
+      250,
+      450
+     ],
+     [
+      450,
+      450
+     ],
+     [
+      450,
+      650
+     ],
+     [
+      650,
+      650
+     ],
+     [
+      650,
+      850
+     ],
+     [
+      850,
+      850
+     ],
+     [
+      850,
+      1000
+     ],
+     [
+      1000,
+      1000
+     ],
+     [
+      1000,
+      850
+     ],
+     [
+      850,
+      850
+     ],
+     [
+      850,
+      650
+     ],
+     [
+      650,
+      650
+     ],
+     [
+      650,
+      450
+     ],
+     [
+      450,
+      450
+     ],
+     [
+      450,
+      250
+     ],
+     [
+      250,
+      250
+     ],
+     [
+      150,
+      250
+     ]
+    ]
+   }
+  },
+  {
+   "event_id": "NC2-DS-034",
+   "rule": "L1 no type, 'bbox' with flat4 -> box",
+   "original": "```json\n[\n    {\"image_id\": \"Picture 1\", \"bbox\": [600, 450, 700, 550]}\n]\n```",
+   "read_as": {
+    "type": "box",
+    "bbox": [
+     600,
+     450,
+     700,
+     550
+    ]
+   }
+  },
+  {
+   "event_id": "NC2-SP-011",
+   "rule": "L3 cut-off reply, kept the 169 complete points before the cut",
+   "original": "```json\n{\n  \"type\": \"line\",\n  \"points\": [\n    [426, 666],\n    [426, 666],\n    [426, 666],\n    [426, 666],\n    [426, 666],\n    [426, 666],\n    [426, 666],\n    [426, 666],\n    [426, 666],\n    [426, 666],\n    [426, 666],\n    [426, 666],\n    [426, 666],\n    [426, 666],\n    [426, 666],\n    [426, 666],\n    [426, 666],\n    [426, 666],\n    [426, 666],\n    [426, 666],\n    [426, 666],\n    [426, 666],\n    [4",
+   "read_as": {
+    "type": "line",
+    "points": [
+     [
+      426.0,
+      666.0
+     ],
+     [
+      426.0,
+      666.0
+     ],
+     [
+      426.0,
+      666.0
+     ],
+     [
+      426.0,
+      666.0
+     ],
+     [
+      426.0,
+      666.0
+     ],
+     [
+      426.0,
+      666.0
+     ],
+     [
+      426.0,
+      666.0
+     ],
+     [
+      426.0,
+      666.0
+     ],
+     [
+      426.0,
+      666.0
+     ],
+     [
+      426.0,
+      666.0
+     ],
+     [
+      426.0,
+      666.0
+     ],
+     [
+      426.0,
+      666.0
+     ],
+     [
+      426.0,
+      666.0
+     ],
+     [
+      426.0,
+      666.0
+     ],
+     [
+      426.0,
+      666.0
+     ],
+     [
+      426.0,
+      666.0
+     ],
+     [
+      426.0,
+      666.0
+     ],
+     [
+      426.0,
+      666.0
+     ],
+     [
+      426.0,
+      666.0
+     ],
+     [
+      426.0,
+      666.0
+     ],
+     [
+      426.0,
+      666.0
+     ],
+     [
+      426.0,
+      666.0
+     ],
+     [
+      426.0,
+      666.0
+     ],
+     [
+      426.0,
+      666.0
+     ],
+     [
+      426.0,
+      666.0
+     ],
+     [
+      426.0,
+      666.0
+     ],
+     [
+      426.0,
+      666.0
+     ],
+     [
+      426.0,
+      666.0
+     ],
+     [
+      426.0,
+      666.0
+     ],
+     [
+      426.0,
+      666.0
+     ],
+     [
+      426.0,
+      666.0
+     ],
+     [
+      426.0,
+      666.0
+     ],
+     [
+      426.0,
+      666.0
+     ],
+     [
+      426.0,
+      666.0
+     ],
+     [
+      426.0,
+      666.0
+     ],
+     [
+      426.0,
+      666.0
+     ],
+     [
+      426.0,
+      666.0
+     ],
+     [
+      426.0,
+      666.0
+     ],
+     [
+      426.0,
+      666.0
+     ],
+     [
+      426.0,
+      666.0
+     ],
+     [
+      426.0,
+      666.0
+     ],
+     [
+      426.0,
+      666.0
+     ],
+     [
+      426.0,
+      666.0
+     ],
+     [
+      426.0,
+      666.0
+     ],
+     [
+      426.0,
+      666.0
+     ],
+     [
+      426.0,
+      666.0
+     ],
+     [
+      426.0,
+      666.0
+     ],
+     [
+      426.0,
+      666.0
+     ],
+     [
+      426.0,
+      666.0
+     ],
+     [
+      426.0,
+      666.0
+     ],
+     [
+      426.0,
+      666.0
+     ],
+     [
+      426.0,
+      666.0
+     ],
+     [
+      426.0,
+      666.0
+     ],
+     [
+      426.0,
+      666.0
+     ],
+     [
+      426.0,
+      666.0
+     ],
+     [
+      426.0,
+      666.0
+     ],
+     [
+      426.0,
+      666.0
+     ],
+     [
+      426.0,
+      666.0
+     ],
+     [
+      426.0,
+      666.0
+     ],
+     [
+      426.0,
+      666.0
+     ],
+     [
+      426.0,
+      666.0
+     ],
+     [
+      426.0,
+      666.0
+     ],
+     [
+      426.0,
+      666.0
+     ],
+     [
+      426.0,
+      666.0
+     ],
+     [
+      426.0,
+      666.0
+     ],
+     [
+      426.0,
+      666.0
+     ],
+     [
+      426.0,
+      666.0
+     ],
+     [
+      426.0,
+      666.0
+     ],
+     [
+      426.0,
+      666.0
+     ],
+     [
+      426.0,
+      666.0
+     ],
+     [
+      426.0,
+      666.0
+     ],
+     [
+      426.0,
+      666.0
+     ],
+     [
+      426.0,
+      666.0
+     ],
+     [
+      426.0,
+      666.0
+     ],
+     [
+      426.0,
+      666.0
+     ],
+     [
+      426.0,
+      666.0
+     ],
+     [
+      426.0,
+      666.0
+     ],
+     [
+      426.0,
+      666.0
+     ],
+     [
+      426.0,
+      666.0
+     ],
+     [
+      426.0,
+      666.0
+     ],
+     [
+      426.0,
+      666.0
+     ],
+     [
+      426.0,
+      666.0
+     ],
+     [
+      426.0,
+      666.0
+     ],
+     [
+      426.0,
+      666.0
+     ],
+     [
+      426.0,
+      666.0
+     ],
+     [
+      426.0,
+      666.0
+     ],
+     [
+      426.0,
+      666.0
+     ],
+     [
+      426.0,
+      666.0
+     ],
+     [
+      426.0,
+      666.0
+     ],
+     [
+      426.0,
+      666.0
+     ],
+     [
+      426.0,
+      666.0
+     ],
+     [
+      426.0,
+      666.0
+     ],
+     [
+      426.0,
+      666.0
+     ],
+     [
+      426.0,
+      666.0
+     ],
+     [
+      426.0,
+      666.0
+     ],
+     [
+      426.0,
+      666.0
+     ],
+     [
+      426.0,
+      666.0
+     ],
+     [
+      426.0,
+      666.0
+     ],
+     [
+      426.0,
+      666.0
+     ],
+     [
+      426.0,
+      666.0
+     ],
+     [
+      426.0,
+      666.0
+     ],
+     [
+      426.0,
+      666.0
+     ],
+     [
+      426.0,
+      666.0
+     ],
+     [
+      426.0,
+      666.0
+     ],
+     [
+      426.0,
+      666.0
+     ],
+     [
+      426.0,
+      666.0
+     ],
+     [
+      426.0,
+      666.0
+     ],
+     [
+      426.0,
+      666.0
+     ],
+     [
+      426.0,
+      666.0
+     ],
+     [
+      426.0,
+      666.0
+     ],
+     [
+      426.0,
+      666.0
+     ],
+     [
+      426.0,
+      666.0
+     ],
+     [
+      426.0,
+      666.0
+     ],
+     [
+      426.0,
+      666.0
+     ],
+     [
+      426.0,
+      666.0
+     ],
+     [
+      426.0,
+      666.0
+     ],
+     [
+      426.0,
+      666.0
+     ],
+     [
+      426.0,
+      666.0
+     ],
+     [
+      426.0,
+      666.0
+     ],
+     [
+      426.0,
+      666.0
+     ],
+     [
+      426.0,
+      666.0
+     ],
+     [
+      426.0,
+      666.0
+     ],
+     [
+      426.0,
+      666.0
+     ],
+     [
+      426.0,
+      666.0
+     ],
+     [
+      426.0,
+      666.0
+     ],
+     [
+      426.0,
+      666.0
+     ],
+     [
+      426.0,
+      666.0
+     ],
+     [
+      426.0,
+      666.0
+     ],
+     [
+      426.0,
+      666.0
+     ],
+     [
+      426.0,
+      666.0
+     ],
+     [
+      426.0,
+      666.0
+     ],
+     [
+      426.0,
+      666.0
+     ],
+     [
+      426.0,
+      666.0
+     ],
+     [
+      426.0,
+      666.0
+     ],
+     [
+      426.0,
+      666.0
+     ],
+     [
+      426.0,
+      666.0
+     ],
+     [
+      426.0,
+      666.0
+     ],
+     [
+      426.0,
+      666.0
+     ],
+     [
+      426.0,
+      666.0
+     ],
+     [
+      426.0,
+      666.0
+     ],
+     [
+      426.0,
+      666.0
+     ],
+     [
+      426.0,
+      666.0
+     ],
+     [
+      426.0,
+      666.0
+     ],
+     [
+      426.0,
+      666.0
+     ],
+     [
+      426.0,
+      666.0
+     ],
+     [
+      426.0,
+      666.0
+     ],
+     [
+      426.0,
+      666.0
+     ],
+     [
+      426.0,
+      666.0
+     ],
+     [
+      426.0,
+      666.0
+     ],
+     [
+      426.0,
+      666.0
+     ],
+     [
+      426.0,
+      666.0
+     ],
+     [
+      426.0,
+      666.0
+     ],
+     [
+      426.0,
+      666.0
+     ],
+     [
+      426.0,
+      666.0
+     ],
+     [
+      426.0,
+      666.0
+     ],
+     [
+      426.0,
+      666.0
+     ],
+     [
+      426.0,
+      666.0
+     ],
+     [
+      426.0,
+      666.0
+     ],
+     [
+      426.0,
+      666.0
+     ],
+     [
+      426.0,
+      666.0
+     ],
+     [
+      426.0,
+      666.0
+     ],
+     [
+      426.0,
+      666.0
+     ],
+     [
+      426.0,
+      666.0
+     ],
+     [
+      426.0,
+      666.0
+     ],
+     [
+      426.0,
+      666.0
+     ],
+     [
+      426.0,
+      666.0
+     ],
+     [
+      426.0,
+      666.0
+     ],
+     [
+      426.0,
+      666.0
+     ],
+     [
+      426.0,
+      666.0
+     ]
+    ]
+   }
+  },
+  {
+   "event_id": "NC2-SP-015",
+   "rule": "L1 no type, 'bbox' with flat4 -> box",
+   "original": "```json\n[\n    {\"image_id\": \"Picture 1555555555555555555555555555555555555555555555555555555555555555.jpg\", \"bbox\": [850, 280, 950, 380]}\n]\n```",
+   "read_as": {
+    "type": "box",
+    "bbox": [
+     850,
+     280,
+     950,
+     380
+    ]
+   }
+  }
+ ],
+ "noncompliant": [
+  {
+   "event_id": "MF0005",
+   "kind": "point_2d",
+   "original": "```json\n[\n    {\"point_2d\": [856, 580], \"label\": \"village lies about two miles north of Marengo\"}\n]\n```"
+  },
+  {
+   "event_id": "MF0013",
+   "kind": "point_2d",
+   "original": "```json\n[\n    {\"point_2d\": [415, 650], \"label\": \"post in advance of the town\"}\n]\n```"
+  },
+  {
+   "event_id": "MF0015",
+   "kind": "point_2d",
+   "original": "```json\n[\n\t{\"point_2d\": [255, 185], \"label\": \"island of Santa Clara\"}\n]\n```"
+  },
+  {
+   "event_id": "MF0016",
+   "kind": "bbox_2d",
+   "original": "```json\n[\n    {\"image_id\": \"Picture 2.jpg\", \"bbox_2d\": [736, 586, 856, 650]}\n]\n```"
+  },
+  {
+   "event_id": "MF0025",
+   "kind": "point_2d",
+   "original": "```json\n[\n    {\"point_2d\": [550, 550], \"label\": \"point_1\"}\n]\n```"
+  },
+  {
+   "event_id": "MF0032",
+   "kind": "bbox_2d",
+   "original": "```json\n[\n    {\"image_id\": \"Picture 1\", \"bbox_2d\": [450, 250, 650, 450]}\n]\n```"
+  },
+  {
+   "event_id": "MF0034",
+   "kind": "bbox_2d",
+   "original": "```json\n[\n    {\"image_id\": \"Picture 1.png\", \"bbox_2d\": [450, 650, 550, 750]}\n]\n```"
+  },
+  {
+   "event_id": "MF0037",
+   "kind": "bbox_2d",
+   "original": "```json\n[\n    {\"image_id\": \"Picture 1\", \"bbox_2d\": [650, 65, 850, 180]}\n]\n```"
+  },
+  {
+   "event_id": "MF0040",
+   "kind": "bbox_2d",
+   "original": "```json\n[\n    {\"image_id\": \"Picture 1.jpg\", \"bbox_2d\": [150, 550, 350, 650]}\n]\n```"
+  },
+  {
+   "event_id": "MF0042",
+   "kind": "point_2d",
+   "original": "```json\n[\n    {\"point_2d\": [400, 450], \"label\": \"Vierzehnheiligen\"}\n]\n```"
+  },
+  {
+   "event_id": "MF0046",
+   "kind": "point_other",
+   "original": "```json\n{\n  \"type\": \"point\",\n  \"point\": [\n    365,\n    445\n  ]\n}\n```"
+  },
+  {
+   "event_id": "MF0078",
+   "kind": "other_json",
+   "original": "```json\n{\n  \"points\": [\n    {\"x_2d\": 682, \"y_2d\": 400},\n    {\"x_2d\": 682, \"y_2d\": 450}\n  ]\n}\n```"
+  },
+  {
+   "event_id": "MF0081",
+   "kind": "point_2d",
+   "original": "```json\n[\n    {\"point_2d\": [850, 450], \"label\": \"point_1\"}\n]\n```"
+  },
+  {
+   "event_id": "MF0082",
+   "kind": "point_2d",
+   "original": "```json\n[\n    {\"point_2d\": [850, 380], \"label\": \"point_1\"}\n]\n```"
+  },
+  {
+   "event_id": "MF0103",
+   "kind": "point_other",
+   "original": "{\"type\": \"point\", \"points\": [[666, 865]]}"
+  },
+  {
+   "event_id": "MF0118",
+   "kind": "point_2d",
+   "original": "```json\n[\n\t{\"point_2d\": [350, 160], \"label\": \"Where was the brigade of Perponcher's Netherlands division deployed in front line? Mark the location.\"}\n]\n```"
+  },
+  {
+   "event_id": "NC-EPI-001",
+   "kind": "bbox_2d",
+   "original": "```json\n[\n    {\"image_id\": \"Picture 1.jpg\", \"bbox_2d\": [442, 308, 542, 405]}\n]\n```"
+  },
+  {
+   "event_id": "NC-EPI-004",
+   "kind": "bbox_2d",
+   "original": "```json\n[\n    {\"image_id\": \"Picture 1\", \"bbox_2d\": [645, 696, 765, 780]}\n]\n```"
+  },
+  {
+   "event_id": "NC-EPI-005",
+   "kind": "bbox_2d",
+   "original": "```json\n[\n    {\"image_id\": \"Picture 1\", \"bbox_2d\": [545, 445, 600, 475]}\n]\n```"
+  },
+  {
+   "event_id": "NC-EPI-006",
+   "kind": "bbox_2d",
+   "original": "```json\n[\n    {\"image_id\": \"Picture 1\", \"bbox_2d\": [356, 386, 436, 456], \"label\": \"Marshall Street\"}\n]\n```"
+  },
+  {
+   "event_id": "NC-EPI-007",
+   "kind": "bbox_2d",
+   "original": "```json\n[\n    {\"image_id\": \"Picture 1\", \"bbox_2d\": [302, 385, 350, 450]}\n]\n```"
+  },
+  {
+   "event_id": "NC-EPI-009",
+   "kind": "bbox_2d",
+   "original": "```json\n[\n    {\"image_id\": \"Picture 1\", \"bbox_2d\": [546, 455, 596, 516], \"label\": \"child who drank pump-water at school\"}\n]\n```"
+  },
+  {
+   "event_id": "NC-EPI-016",
+   "kind": "bbox_2d",
+   "original": "```json\n[\n    {\"image_id\": \"Picture 1\", \"bbox_2d\": [506, 80, 586, 290], \"label\": \"Christchurch parish\"}\n]\n```"
+  },
+  {
+   "event_id": "NC-SF-005",
+   "kind": "bbox_2d",
+   "original": "```json\n[\n    {\"image_id\": \"Picture 10.jpg\", \"bbox_2d\": [250, 100, 450, 250]}\n]\n```"
+  },
+  {
+   "event_id": "NC-SF-010",
+   "kind": "bbox_2d",
+   "original": "```json\n[\n    {\"image_id\": \"Picture 10.jpg\", \"bbox_2d\": [556, 355, 600, 550]}\n]\n```"
+  },
+  {
+   "event_id": "NC-SF-011",
+   "kind": "bbox_2d",
+   "original": "```json\n[\n    {\"image_id\": \"Picture 1\", \"bbox_2d\": [10, 10, 989, 989], \"bbox_2d\": [10, 10, 989, 989]}\n]\n```"
+  },
+  {
+   "event_id": "NC-SF-012",
+   "kind": "bbox_2d",
+   "original": "```json\n[\n    {\"image_id\": \"Picture 1\", \"bbox_2d\": [45, 100, 100, 200]}\n]\n```"
+  },
+  {
+   "event_id": "NC-WW1-011",
+   "kind": "bbox_2d",
+   "original": "```json\n[\n    {\"image_id\": \"Picture 4 (map).jpg\", \"bbox_2d\": [10, 10, 1000, 1000]}\n]\n```"
+  },
+  {
+   "event_id": "NC-WW1-017",
+   "kind": "bbox_2d",
+   "original": "```json\n[\n    {\"image_id\": \"Picture 1 (Map of Meuse River Crossing, Nov 9-11, 1918).jpg\", \"bbox_2d\": [355, 355, 450, 450]}\n]\n```"
+  },
+  {
+   "event_id": "NC-WW1-054",
+   "kind": "bbox_2d",
+   "original": "```json\n[\n    {\"image_id\": \"Picture 4.jpg\", \"bbox_2d\": [650, 450, 850, 550]}\n]\n```"
+  },
+  {
+   "event_id": "NC2-DS-006",
+   "kind": "bbox_2d",
+   "original": "```json\n[\n    {\"image_id\": \"Picture 1.jpg\", \"bbox_2d\": [826, 455, 866, 500]}\n]\n```"
+  },
+  {
+   "event_id": "NC2-DS-007",
+   "kind": "bbox_2d",
+   "original": "```json\n[\n    {\"image_id\": \"Picture 1.png\", \"bbox_2d\": [836, 645, 865, 715]}\n]\n```"
+  },
+  {
+   "event_id": "NC2-DS-008",
+   "kind": "bbox_2d",
+   "original": "```json\n[\n\t{\"bbox_2d\": [885, 500, 985, 610], \"label\": \"Whose scattering oaks were burned to dismal pollards by the flames?\"}\n]\n```"
+  },
+  {
+   "event_id": "NC2-DS-016",
+   "kind": "point_2d",
+   "original": "```json\n[\n    {\"point_2d\": [576, 431], \"label\": \"Which building did not surrender to the fire until near three o'clock, when its great bell went down?\"}\n]\n```"
+  },
+  {
+   "event_id": "NC2-DS-017",
+   "kind": "bbox_2d",
+   "original": "```json\n[\n\t{\"bbox_2d\": [555, 280, 605, 340], \"label\": \"seven-story marble edifice\"}\n]\n```"
+  },
+  {
+   "event_id": "NC2-DS-019",
+   "kind": "bbox_2d",
+   "original": "```json\n[\n    {\"image_id\": \"Picture 1.jpg\", \"bbox_2d\": [432, 472, 541, 525], \"label\": \"Field & Leiter's building\"}\n]\n```"
+  },
+  {
+   "event_id": "NC2-DS-023",
+   "kind": "bbox_2d",
+   "original": "```json\n[\n    {\"image_id\": \"Picture 1.jpg\", \"bbox_2d\": [595, 325, 715, 400]}\n]\n```"
+  },
+  {
+   "event_id": "NC2-DS-026",
+   "kind": "bbox_2d",
+   "original": "```json\n[\n\t{\"bbox_2d\": [365, 45, 492, 100], \"label\": \"Court House\"}\n]\n```"
+  },
+  {
+   "event_id": "NC2-DS-028",
+   "kind": "point_2d",
+   "original": "```json\n[\n\t{\"point_2d\": [350, 455], \"label\": \"southern barrier\"}\n]\n```"
+  },
+  {
+   "event_id": "NC2-DS-030",
+   "kind": "bbox_2d",
+   "original": "```json\n[\n    {\"image_id\": \"Picture 1\", \"bbox_2d\": [369, 275, 506, 352]}\n]\n```"
+  },
+  {
+   "event_id": "NC2-DS-032",
+   "kind": "bbox_2d",
+   "original": "```json\n[\n    {\"image_id\": \"Picture 4 (1).jpg\", \"bbox_2d\": [266, 248, 352, 265]}\n]\n```"
+  },
+  {
+   "event_id": "NC2-DS-035",
+   "kind": "bbox_2d",
+   "original": "```json\n[\n    {\"image_id\": \"Picture 1\", \"bbox_2d\": [615, 455, 850, 515], \"label\": \"Calhoun street from King street to the Cooper River\"}\n]\n```"
+  },
+  {
+   "event_id": "NC2-DS-036",
+   "kind": "bbox_2d_cutoff",
+   "original": "```json\n[\n    {\"image_id\": \"Picture 1\", \"bbox_2d\": [655, 555, 715, 605], \"bbox_2d\": [655, 555, 715, 605], \"bbox_2d\": [655, 555, 715, 605], \"bbox_2d\": [655, 555, 715, 605], \"bbox_2d\": [655, 555, 715, 605], \"bbox_2d\": [655, 555, 715, 605], \"bbox_2d\": [655, 555, 715, 605], \"bbox_2d\": [655, 555, 715, 605], \"bbox_2d\": [655, 555, 715, 605], \"bbox_2d\": [655, 555, 715, 605], \"bbox_2d\": [655, 555, 715, 605"
+  },
+  {
+   "event_id": "NC2-DS-037",
+   "kind": "bbox_2d",
+   "original": "```json\n[\n    {\"image_id\": \"Picture 1\", \"bbox_2d\": [605, 465, 800, 695], \"label\": \"King Street\"}\n]\n```"
+  },
+  {
+   "event_id": "NC2-DS-038",
+   "kind": "point_other",
+   "original": "```json\n[\n    {\"type\": \"point\", \"point\": [610, 600]}\n]\n```"
+  },
+  {
+   "event_id": "NC2-DS-040",
+   "kind": "point_2d",
+   "original": "```json\n[\n    {\"point_2d\": [786, 326], \"label\": \"Off which port were the Government steamer Berouw and three schooners swept on to the land?\"}\n]\n```"
+  },
+  {
+   "event_id": "NC2-DS-042",
+   "kind": "point_other",
+   "original": "```json\n[\n    {\n        \"type\": \"point\",\n        \"point\": [\n            450,\n            566\n        ]\n    }\n]\n```"
+  },
+  {
+   "event_id": "NC2-DS-043",
+   "kind": "point_2d",
+   "original": "```json\n[\n    {\"point_2d\": [880, 496], \"label\": \"Where was the low-lying Chinese Camp swept away at about 19 hrs. on 26 August?\"}\n]\n```"
+  },
+  {
+   "event_id": "NC2-DS-046",
+   "kind": "bbox_2d",
+   "original": "```json\n[\n    {\"image_id\": \"Picture 1.jpg\", \"bbox_2d\": [136, 529, 266, 632], \"point_1d\": [[201, 581]]}\n]\n```"
+  },
+  {
+   "event_id": "NC2-DS-049",
+   "kind": "bbox_2d",
+   "original": "```json\n[\n    {\"image_id\": \"Picture 1\", \"bbox_2d\": [655, 455, 685, 475], \"caption\": \"King Street, located between Broad Street and Marion Square.\"}\n]\n```"
+  },
+  {
+   "event_id": "NC2-PH-001",
+   "kind": "bbox_2d",
+   "original": "```json\n[\n    {\"image_id\": \"Picture 1.jpg\", \"bbox_2d\": [265, 396, 315, 425]}\n]\n```"
+  },
+  {
+   "event_id": "NC2-PH-002",
+   "kind": "bbox_2d",
+   "original": "```json\n[\n    {\"image_id\": \"Picture 1.png\", \"bbox_2d\": [550, 695, 645, 715]}\n]\n```"
+  },
+  {
+   "event_id": "NC2-PH-005",
+   "kind": "bbox_2d",
+   "original": "```json\n[\n    {\"image_id\": \"Picture 1.png\", \"bbox_2d\": [580, 115, 650, 165]}\n]\n```"
+  },
+  {
+   "event_id": "NC2-PH-007",
+   "kind": "bbox_2d",
+   "original": "```json\n[\n    {\"image_id\": \"Picture 1.jpg\", \"bbox_2d\": [300, 248, 380, 310]}\n]\n```"
+  },
+  {
+   "event_id": "NC2-PH-009",
+   "kind": "bbox_2d",
+   "original": "```json\n[\n    {\"image_id\": \"Picture 1.jpg\", \"bbox_2d\": [330, 615, 440, 805], \"label\": \"main street running north and south through the whole length of the town\"}\n]\n```"
+  },
+  {
+   "event_id": "NC2-PH-010",
+   "kind": "bbox_2d",
+   "original": "```json\n[\n    {\"image_id\": \"Picture 1.jpg\", \"bbox_2d\": [420, 688, 590, 755], \"label\": \"highest point of ground in the City\"}\n]\n```"
+  },
+  {
+   "event_id": "NC2-PH-011",
+   "kind": "bbox_2d",
+   "original": "```json\n[\n    {\"image_id\": \"Picture 1.jpg\", \"bbox_2d\": [259, 655, 295, 675], \"label\": \"twenty-third case\"}\n]\n```"
+  },
+  {
+   "event_id": "NC2-PH-015",
+   "kind": "bbox_2d",
+   "original": "```json\n[\n    {\"image_id\": \"Picture 1.jpg\", \"bbox_2d\": [416, 750, 481, 800]}\n]\n```"
+  },
+  {
+   "event_id": "NC2-PH-018",
+   "kind": "point_other",
+   "original": "{\"type\": \"point\", \"point\": [415, 445]}"
+  },
+  {
+   "event_id": "NC2-PH-019",
+   "kind": "point_other",
+   "original": "{\"type\": \"point\", \"point\": [645, 579]}"
+  },
+  {
+   "event_id": "NC2-PH-020",
+   "kind": "bbox_2d",
+   "original": "```json\n[\n    {\"image_id\": \"Picture 1.jpg\", \"bbox_2d\": [400, 500, 450, 550]}\n]\n```"
+  },
+  {
+   "event_id": "NC2-PH-021",
+   "kind": "bbox_2d",
+   "original": "```json\n[\n    {\"image_id\": \"Picture 1.jpg\", \"bbox_2d\": [405, 495, 455, 515], \"label\": \"north side of Kirkgate\"}\n]\n```"
+  },
+  {
+   "event_id": "NC2-PH-023",
+   "kind": "bbox_2d",
+   "original": "```json\n[\n    {\"image_id\": \"Picture 1.jpg\", \"bbox_2d\": [525, 720, 558, 750]}\n]\n```"
+  },
+  {
+   "event_id": "NC2-PH-025",
+   "kind": "bbox_2d",
+   "original": "```json\n[\n    {\"image_id\": \"Picture 1.png\", \"bbox_2d\": [425, 505, 550, 525]}\n]\n```"
+  },
+  {
+   "event_id": "NC2-PH-026",
+   "kind": "bbox_2d",
+   "original": "```json\n[\n    {\"image_id\": \"Picture 1.png\", \"bbox_2d\": [466, 575, 575, 638]}\n]\n```"
+  },
+  {
+   "event_id": "NC2-PH-027",
+   "kind": "bbox_2d",
+   "original": "```json\n[\n    {\"image_id\": \"Picture 1\", \"bbox_2d\": [405, 525, 545, 625]}\n]\n```"
+  },
+  {
+   "event_id": "NC2-PH-028",
+   "kind": "point_other",
+   "original": "```json\n[\n    {\"point\": [155, 950], \"label\": \"Baily Glas Well\"}\n]\n```"
+  },
+  {
+   "event_id": "NC2-PH-033",
+   "kind": "bbox_2d",
+   "original": "```json\n[\n    {\"image_id\": \"Picture 10.jpg\", \"bbox_2d\": [166, 385, 245, 465]}\n]\n```"
+  },
+  {
+   "event_id": "NC2-PH-039",
+   "kind": "point_2d",
+   "original": "```json\n[\n    {\"image_id\": \"Picture 1\", \"point_2d\": [432, 515], \"bbox_2d\": [415, 495, 450, 535]}\n]\n```"
+  },
+  {
+   "event_id": "NC2-PH-040",
+   "kind": "bbox_2d",
+   "original": "```json\n[\n    {\"image_id\": \"Picture 1.jpg\", \"bbox_2d\": [400, 640, 460, 660]}\n]\n```"
+  },
+  {
+   "event_id": "NC2-PH-041",
+   "kind": "point_other",
+   "original": "{\"type\": \"point\", \"point\": [585, 305]}"
+  },
+  {
+   "event_id": "NC2-PH-042",
+   "kind": "point_other",
+   "original": "{\"type\": \"point\", \"point\": [285, 385]}"
+  },
+  {
+   "event_id": "NC2-PH-043",
+   "kind": "bbox_2d",
+   "original": "```json\n[\n    {\"image_id\": \"Picture 1\", \"bbox_2d\": [55, 295, 130, 425]}\n]\n```"
+  },
+  {
+   "event_id": "NC2-SP-004",
+   "kind": "bbox_2d",
+   "original": "```json\n[\n\t{\"bbox_2d\": [84, 595, 195, 725], \"label\": \"The St. Cloud gate\"}\n]\n```"
+  },
+  {
+   "event_id": "NC2-SP-005",
+   "kind": "bbox_2d",
+   "original": "```json\n[\n    {\"image_id\": \"Picture 1.jpg\", \"bbox_2d\": [756, 388, 851, 550]}\n]\n```"
+  },
+  {
+   "event_id": "NC2-SP-007",
+   "kind": "bbox_2d",
+   "original": "```json\n[\n    {\"image_id\": \"Picture 10.jpg\", \"bbox_2d\": [250, 450, 550, 650]}\n]\n```"
+  },
+  {
+   "event_id": "NC2-SP-008",
+   "kind": "bbox_2d",
+   "original": "```json\n[\n    {\"image_id\": \"Picture 10 (map).jpg\", \"bbox_2d\": [255, 475, 385, 510]}\n]\n```"
+  },
+  {
+   "event_id": "NC2-SP-010",
+   "kind": "bbox_2d",
+   "original": "```json\n[\n    {\"image_id\": \"Picture 10.jpg\", \"bbox_2d\": [385, 435, 450, 465]}\n]\n```"
+  },
+  {
+   "event_id": "NC2-SP-012",
+   "kind": "point_2d",
+   "original": "```json\n[\n    {\"point_2d\": [350, 490], \"label\": \"Near which building did the Middleton people retreat to the timber and defend themselves with stones while a furious battle raged?\"}\n]\n```"
+  },
+  {
+   "event_id": "NC2-SP-014",
+   "kind": "bbox_2d",
+   "original": "```json\n[\n    {\"image_id\": \"Picture 10.png\", \"bbox_2d\": [200, 550, 350, 650]}\n]\n```"
+  },
+  {
+   "event_id": "NC2-SP-016",
+   "kind": "bbox_2d",
+   "original": "```json\n[\n    {\"image_id\": \"Picture 1000.jpg\", \"bbox_2d\": [550, 280, 650, 320]}\n]\n```"
+  },
+  {
+   "event_id": "NC2-SP-017",
+   "kind": "bbox_2d",
+   "original": "```json\n[\n    {\"image_id\": \"Picture 10.png\", \"bbox_2d\": [855, 142, 999, 355]}\n]\n```"
+  },
+  {
+   "event_id": "NC2-SP-019",
+   "kind": "bbox_2d",
+   "original": "```json\n[\n    {\"image_id\": \"Picture 10.png\", \"bbox_2d\": [156, 335, 225, 365]}\n]\n```"
+  },
+  {
+   "event_id": "NC2-SP-020",
+   "kind": "bbox_2d",
+   "original": "```json\n[\n    {\"image_id\": \"Picture 11.jpg\", \"bbox_2d\": [315, 395, 425, 450]}\n]\n```"
+  },
+  {
+   "event_id": "NC2-SP-021",
+   "kind": "bbox_2d",
+   "original": "```json\n[\n    {\"image_id\": \"Picture 10.png\", \"bbox_2d\": [850, 590, 900, 650]}\n]\n```"
+  },
+  {
+   "event_id": "NC2-SP-022",
+   "kind": "bbox_2d",
+   "original": "```json\n[\n    {\"image_id\": \"Picture 1 (map).jpg\", \"bbox_2d\": [485, 745, 600, 800]}\n]\n```"
+  },
+  {
+   "event_id": "NC2-SP-028",
+   "kind": "point_2d",
+   "original": "```json\n[\n    {\"point_2d\": [712, 350], \"label\": \"point_1\"}\n]\n```"
+  },
+  {
+   "event_id": "NC2-SP-031",
+   "kind": "point_2d",
+   "original": "```json\n[\n    {\"point_2d\": [812, 416], \"label\": \"an area or a place\"}\n]\n```"
+  },
+  {
+   "event_id": "NC2-SP-034",
+   "kind": "bbox_2d",
+   "original": "```json\n[\n    {\"image_id\": \"Picture 1\", \"bbox_2d\": [580, 615, 660, 700], \"label\": \"Mines Building\"}\n]\n```"
+  },
+  {
+   "event_id": "NC2-SP-035",
+   "kind": "bbox_2d",
+   "original": "```json\n[\n    {\"image_id\": \"Picture 1.png\", \"bbox_2d\": [626, 335, 668, 395], \"label\": \"Administration Building\"}\n]\n```"
+  },
+  {
+   "event_id": "NC2-SP-039",
+   "kind": "bbox_2d",
+   "original": "```json\n[\n    {\"image_id\": \"Picture 1.jpg\", \"bbox_2d\": [305, 655, 355, 685], \"label\": \"President Loubet's carriage\"}\n]\n```"
+  },
+  {
+   "event_id": "NC2-SP-040",
+   "kind": "bbox_2d",
+   "original": "```json\n[\n    {\"image_id\": \"Picture 1.jpg\", \"bbox_2d\": [220, 39, 979, 975], \"label\": \"President Loubet walking down Avenue Nicholas Second\"}\n]\n```"
+  },
+  {
+   "event_id": "NC2-SP-048",
+   "kind": "bbox_2d",
+   "original": "```json\n[\n    {\"image_id\": \"Picture 1.png\", \"bbox_2d\": [700, 150, 950, 650]}\n]\n```"
+  },
+  {
+   "event_id": "NC2-SP-049",
+   "kind": "bbox_2d",
+   "original": "```json\n[\n    {\"image_id\": \"Picture 1.png\", \"bbox_2d\": [390, 620, 500, 650]}\n]\n```"
+  },
+  {
+   "event_id": "NC2-SP-050",
+   "kind": "point_2d",
+   "original": "```json\n[\n  {\"point_2d\": [650, 660], \"label\": \"boundary\"}\n]\n```"
+  },
+  {
+   "event_id": "NC2-SP-051",
+   "kind": "bbox_2d",
+   "original": "```json\n[\n    {\"image_id\": \"Picture 1.jpg\", \"bbox_2d\": [550, 650, 700, 750]}\n]\n```"
+  },
+  {
+   "event_id": "NC2-SP-053",
+   "kind": "point_2d",
+   "original": "```json\n[\n    {\"point_2d\": [416, 666], \"label\": \"Where does the line run that limits the additional territory Roumania receives south of the Dobroutcha?\"},\n    {\"point_2d\": [550, 765], \"label\": \"Where does the line run that limits the additional territory Roumania receives south of the Dobroutcha?\"}\n]\n```"
+  },
+  {
+   "event_id": "NC2-SP-055",
+   "kind": "bbox_2d",
+   "original": "```json\n[\n    {\"image_id\": \"Picture 1\", \"bbox_2d\": [175, 540, 365, 685], \"label\": \"town and its sea-board\"}\n]\n```"
+  },
+  {
+   "event_id": "NC2-SP-057",
+   "kind": "bbox_2d",
+   "original": "```json\n[\n    {\"image_id\": \"Picture 1\", \"bbox_2d\": [225, 695, 315, 750]}\n]\n```"
+  }
+ ]
+}

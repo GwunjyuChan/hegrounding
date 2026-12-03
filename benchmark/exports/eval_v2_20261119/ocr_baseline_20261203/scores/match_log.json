@@ -1,0 +1,8301 @@
+[
+ {
+  "event_id": "MF0005",
+  "level": 1,
+  "matched_from": "question",
+  "candidate": "marengo",
+  "ocr_text": "BATAILLE DE MARENGO",
+  "similarity": 0.9,
+  "ocr_conf": 1,
+  "bbox_px": [
+   63.2,
+   83.1,
+   501.5,
+   122.3
+  ],
+  "question_candidates": [
+   "marengo"
+  ],
+  "passage_candidates": [
+   "marengo",
+   "scrivia",
+   "bormida",
+   "apennines",
+   "alessandria",
+   "mantua",
+   "castel ceriolo",
+   "austrians",
+   "san giuliano"
+  ]
+ },
+ {
+  "event_id": "MF0006",
+  "level": 1,
+  "matched_from": "question",
+  "candidate": "marengo",
+  "ocr_text": "BATAILLE DE MARENGO",
+  "similarity": 0.9,
+  "ocr_conf": 1,
+  "bbox_px": [
+   63.2,
+   83.1,
+   501.5,
+   122.3
+  ],
+  "question_candidates": [
+   "marengo"
+  ],
+  "passage_candidates": [
+   "marengo",
+   "scrivia",
+   "bormida",
+   "apennines",
+   "alessandria",
+   "mantua",
+   "castel ceriolo",
+   "austrians",
+   "san giuliano"
+  ]
+ },
+ {
+  "event_id": "MF0008",
+  "level": 2,
+  "matched_from": "passage",
+  "candidate": "marengo",
+  "ocr_text": "BATAILLE DE MARENGO",
+  "similarity": 0.9,
+  "ocr_conf": 1,
+  "bbox_px": [
+   63.2,
+   83.1,
+   501.5,
+   122.3
+  ],
+  "question_candidates": [
+   "bonaparte",
+   "bormida"
+  ],
+  "passage_candidates": [
+   "meanwhile general ott",
+   "marengo",
+   "bormida",
+   "austrian",
+   "bonaparte",
+   "austrians",
+   "french",
+   "alessandria",
+   "melas",
+   "mantua",
+   "italy",
+   "mincio",
+   "coni",
+   "genoa",
+   "tortona",
+   "milan",
+   "turin",
+   "pizzighettone",
+   "placentia",
+   "ceva",
+   "savona",
+   "arona"
+  ]
+ },
+ {
+  "event_id": "MF0009",
+  "level": 3,
+  "matched_from": "question",
+  "candidate": "french",
+  "ocr_text": "French",
+  "similarity": 1.0,
+  "ocr_conf": 1,
+  "bbox_px": [
+   905.2,
+   1132.0,
+   983.1,
+   1152.0
+  ],
+  "question_candidates": [
+   "french"
+  ],
+  "passage_candidates": [
+   "loison",
+   "marchand",
+   "simon s",
+   "ferey s",
+   "sula",
+   "pack",
+   "cacadores",
+   "craufurd",
+   "division",
+   "serra",
+   "cole",
+   "paradas",
+   "rifles",
+   "french",
+   "ross s",
+   "cleeves german",
+   "ferey",
+   "british",
+   "portuguese",
+   "line",
+   "craufurd s",
+   "light division",
+   "coa"
+  ]
+ },
+ {
+  "event_id": "MF0011",
+  "level": 3,
+  "matched_from": "question",
+  "candidate": "portuguese",
+  "ocr_text": "Portuguese",
+  "similarity": 1.0,
+  "ocr_conf": 1,
+  "bbox_px": [
+   862.7,
+   1098.6,
+   987.4,
+   1124.1
+  ],
+  "question_candidates": [
+   "portuguese",
+   "marchand s"
+  ],
+  "passage_candidates": [
+   "battle of bussaco",
+   "ney",
+   "loison",
+   "marchand s",
+   "moura",
+   "leger",
+   "line",
+   "wellington",
+   "cleeves",
+   "parros",
+   "lawson",
+   "pack s portuguese",
+   "cacadores",
+   "french",
+   "pack s",
+   "line battalions",
+   "maucune",
+   "portuguese",
+   "lawson s",
+   "marchand",
+   "marcognet",
+   "parros s",
+   "ross s",
+   "loison s",
+   "seeing",
+   "reynier s",
+   "maucune s",
+   "marcognet s",
+   "wellington s",
+   "spencer s"
+  ]
+ },
+ {
+  "event_id": "MF0012",
+  "level": 3,
+  "matched_from": "question",
+  "candidate": "portuguese",
+  "ocr_text": "Portuguese",
+  "similarity": 1.0,
+  "ocr_conf": 1,
+  "bbox_px": [
+   862.7,
+   1098.6,
+   987.4,
+   1124.1
+  ],
+  "question_candidates": [
+   "portuguese"
+  ],
+  "passage_candidates": [
+   "serra",
+   "brigadier general craufurd",
+   "portuguese",
+   "brigadier general pack",
+   "portuguese cacadores",
+   "brigadier general coleman s",
+   "brigadier general craufurd s",
+   "lieut",
+   "mac bean"
+  ]
+ },
+ {
+  "event_id": "MF0013",
+  "level": 2,
+  "matched_from": "passage",
+  "candidate": "urumea",
+  "ocr_text": "umea",
+  "similarity": 0.8,
+  "ocr_conf": 1,
+  "bbox_px": [
+   596.7,
+   700.9,
+   658.0,
+   749.3
+  ],
+  "question_candidates": [],
+  "passage_candidates": [
+   "charles f",
+   "smith",
+   "marquis of wellington",
+   "chofre",
+   "urumea",
+   "st bartolomeo"
+  ]
+ },
+ {
+  "event_id": "MF0015",
+  "level": 1,
+  "matched_from": "passage",
+  "candidate": "santa clara",
+  "ocr_text": "Isle of Santa Clara",
+  "similarity": 0.9,
+  "ocr_conf": 1,
+  "bbox_px": [
+   272.0,
+   121.8,
+   406.0,
+   137.8
+  ],
+  "question_candidates": [],
+  "passage_candidates": [
+   "hon",
+   "james arbuthnot",
+   "surveillante",
+   "cameron",
+   "regiment",
+   "henderson of the royal engineers",
+   "santa clara",
+   "chadwick"
+  ]
+ },
+ {
+  "event_id": "MF0016",
+  "level": 2,
+  "matched_from": null,
+  "question_candidates": [],
+  "passage_candidates": [
+   "st teresa"
+  ]
+ },
+ {
+  "event_id": "MF0017",
+  "level": 2,
+  "matched_from": "passage",
+  "candidate": "zurich",
+  "ocr_text": "ZURICH",
+  "similarity": 1.0,
+  "ocr_conf": 1,
+  "bbox_px": [
+   508.0,
+   886.0,
+   564.0,
+   902.0
+  ],
+  "question_candidates": [
+   "bey"
+  ],
+  "passage_candidates": [
+   "jellachich",
+   "colonne",
+   "flugels",
+   "bataillons",
+   "escadrons",
+   "seestrasse",
+   "feind",
+   "verschanzungen",
+   "zurich",
+   "vorstadte",
+   "franzosen",
+   "reserven",
+   "osterreicher",
+   "mauern von zurich",
+   "posten",
+   "hohen von riesbach",
+   "nacht",
+   "erfolg",
+   "bey",
+   "wittikon",
+   "hirslanden",
+   "ortes",
+   "vortheil",
+   "abdachung der hohen",
+   "hottingen",
+   "flunteren",
+   "abfalle",
+   "schluchten",
+   "mittag",
+   "hohe"
+  ]
+ },
+ {
+  "event_id": "MF0018",
+  "level": 1,
+  "matched_from": "passage",
+  "candidate": "zurich",
+  "ocr_text": "ZURICH",
+  "similarity": 1.0,
+  "ocr_conf": 1,
+  "bbox_px": [
+   508.0,
+   886.0,
+   564.0,
+   902.0
+  ],
+  "question_candidates": [
+   "prince of lothringen"
+  ],
+  "passage_candidates": [
+   "jellachich",
+   "colonne",
+   "flugels",
+   "bataillons",
+   "escadrons",
+   "seestrasse",
+   "feind",
+   "verschanzungen",
+   "zurich",
+   "vorstadte",
+   "franzosen",
+   "reserven",
+   "osterreicher",
+   "mauern von zurich",
+   "posten",
+   "hohen von riesbach",
+   "nacht",
+   "erfolg",
+   "bey",
+   "wittikon",
+   "hirslanden",
+   "ortes",
+   "vortheil",
+   "abdachung der hohen",
+   "hottingen",
+   "flunteren",
+   "abfalle",
+   "schluchten",
+   "mittag",
+   "hohe"
+  ]
+ },
+ {
+  "event_id": "MF0019",
+  "level": 1,
+  "matched_from": "question",
+  "candidate": "hotze",
+  "ocr_text": "Ay.colonge.(Hotze:",
+  "similarity": 0.9,
+  "ocr_conf": 1,
+  "bbox_px": [
+   887.0,
+   557.9,
+   1006.4,
+   601.0
+  ],
+  "question_candidates": [
+   "dubendorf",
+   "hotze"
+  ],
+  "passage_candidates": [
+   "jellachich",
+   "colonne",
+   "flugels",
+   "bataillons",
+   "escadrons",
+   "seestrasse",
+   "feind",
+   "verschanzungen",
+   "zurich",
+   "vorstadte",
+   "franzosen",
+   "reserven",
+   "osterreicher",
+   "mauern von zurich",
+   "posten",
+   "hohen von riesbach",
+   "nacht",
+   "erfolg",
+   "bey",
+   "wittikon",
+   "hirslanden",
+   "ortes",
+   "vortheil",
+   "abdachung der hohen",
+   "hottingen",
+   "flunteren",
+   "abfalle",
+   "schluchten",
+   "mittag",
+   "hohe"
+  ]
+ },
+ {
+  "event_id": "MF0021",
+  "level": 2,
+  "matched_from": "question",
+  "candidate": "bormida",
+  "ocr_text": "Karvee Autrichienne qyant débouché devor ponte de la Bormida,",
+  "similarity": 0.9,
+  "ocr_conf": 1,
+  "bbox_px": [
+   32.7,
+   144.5,
+   463.4,
+   174.5
+  ],
+  "question_candidates": [
+   "austrians",
+   "bormida"
+  ],
+  "passage_candidates": [
+   "marengo",
+   "scrivia",
+   "bormida",
+   "apennines",
+   "alessandria",
+   "mantua",
+   "castel ceriolo",
+   "austrians",
+   "san giuliano",
+   "o reilly",
+   "french",
+   "haddick",
+   "kaim",
+   "being",
+   "meanwhile",
+   "bonaparte",
+   "austrian",
+   "victor",
+   "fontanone",
+   "melas",
+   "ott s",
+   "lannes",
+   "champeaux",
+   "kellerman s",
+   "meanwhile general ott",
+   "facing",
+   "ott",
+   "elsnitz",
+   "suchet",
+   "acqui"
+  ]
+ },
+ {
+  "event_id": "MF0022",
+  "level": 1,
+  "matched_from": "question",
+  "candidate": "lannes",
+  "ocr_text": "ordrar du Lieutenant General Lannes.",
+  "similarity": 0.9,
+  "ocr_conf": 1,
+  "bbox_px": [
+   17.7,
+   546.5,
+   318.8,
+   566.8
+  ],
+  "question_candidates": [
+   "lannes"
+  ],
+  "passage_candidates": [
+   "marengo",
+   "scrivia",
+   "bormida",
+   "apennines",
+   "alessandria",
+   "mantua",
+   "castel ceriolo",
+   "austrians",
+   "san giuliano",
+   "o reilly",
+   "french",
+   "haddick",
+   "kaim",
+   "being",
+   "meanwhile",
+   "bonaparte",
+   "austrian",
+   "victor",
+   "fontanone",
+   "melas",
+   "ott s",
+   "lannes",
+   "champeaux",
+   "kellerman s",
+   "meanwhile general ott",
+   "facing",
+   "ott",
+   "elsnitz",
+   "suchet",
+   "acqui"
+  ]
+ },
+ {
+  "event_id": "MF0023",
+  "level": 1,
+  "matched_from": "question",
+  "candidate": "victor",
+  "ocr_text": "le commandement du Général Victor, cont en porition aur la",
+  "similarity": 0.9,
+  "ocr_conf": 1,
+  "bbox_px": [
+   17.7,
+   419.7,
+   458.0,
+   442.8
+  ],
+  "question_candidates": [
+   "victor",
+   "austrians"
+  ],
+  "passage_candidates": [
+   "austrians",
+   "bormida",
+   "o reilly",
+   "french",
+   "marengo",
+   "haddick",
+   "kaim",
+   "being",
+   "meanwhile",
+   "bonaparte",
+   "austrian",
+   "victor",
+   "fontanone",
+   "melas",
+   "ott s",
+   "castel ceriolo"
+  ]
+ },
+ {
+  "event_id": "MF0025",
+  "level": 3,
+  "matched_from": "passage",
+  "candidate": "merle s",
+  "ocr_text": "MERLE'S",
+  "similarity": 1.0,
+  "ocr_conf": 1,
+  "bbox_px": [
+   224.0,
+   637.8,
+   364.0,
+   666.2
+  ],
+  "question_candidates": [
+   "reynier"
+  ],
+  "passage_candidates": [
+   "reynier",
+   "san antonio de cantaro",
+   "serra",
+   "heudelet s",
+   "leger",
+   "foy s",
+   "merle s",
+   "line",
+   "all",
+   "british",
+   "massena",
+   "leith s",
+   "hill s",
+   "otherwise reynier",
+   "leith"
+  ]
+ },
+ {
+  "event_id": "MF0026",
+  "level": 3,
+  "matched_from": "question",
+  "candidate": "merle s",
+  "ocr_text": "MERLE'S",
+  "similarity": 1.0,
+  "ocr_conf": 1,
+  "bbox_px": [
+   224.0,
+   637.8,
+   364.0,
+   666.2
+  ],
+  "question_candidates": [
+   "towards",
+   "merle s"
+  ],
+  "passage_candidates": [
+   "merle s",
+   "reynier s",
+   "san antonio palheiros",
+   "french",
+   "san antonio",
+   "hearing",
+   "picton",
+   "gwynne",
+   "portuguese",
+   "heudelet s",
+   "leger",
+   "champlemond s portuguese",
+   "just",
+   "arentschildt s",
+   "british",
+   "anglo portuguese",
+   "nevertheless"
+  ]
+ },
+ {
+  "event_id": "MF0028",
+  "level": 3,
+  "matched_from": "passage",
+  "candidate": "leith",
+  "ocr_text": "Leith",
+  "similarity": 1.0,
+  "ocr_conf": 1,
+  "bbox_px": [
+   983.8,
+   1045.4,
+   1074.2,
+   1072.6
+  ],
+  "question_candidates": [
+   "along",
+   "division"
+  ],
+  "passage_candidates": [
+   "leith",
+   "wellington",
+   "picton s",
+   "reynier",
+   "division",
+   "serra",
+   "hill",
+   "french",
+   "foy s",
+   "pass of san antonio",
+   "spry s portuguese",
+   "lusitanian",
+   "barnes s british",
+   "dickson s portuguese",
+   "arentschildt s",
+   "spry",
+   "legionary",
+   "barnes s",
+   "picton",
+   "pass",
+   "portuguese",
+   "british",
+   "thomar"
+  ]
+ },
+ {
+  "event_id": "MF0029",
+  "level": 1,
+  "matched_from": "passage",
+  "candidate": "albuera",
+  "ocr_text": "Albuera",
+  "similarity": 1.0,
+  "ocr_conf": 1,
+  "bbox_px": [
+   259.7,
+   309.9,
+   321.6,
+   328.1
+  ],
+  "question_candidates": [
+   "stewart s"
+  ],
+  "passage_candidates": [
+   "albuera",
+   "badajoz",
+   "valverde",
+   "lordship",
+   "blake s",
+   "hon william stewart s",
+   "hamilton s",
+   "cole s",
+   "british",
+   "portuguese"
+  ]
+ },
+ {
+  "event_id": "MF0030",
+  "level": 1,
+  "matched_from": "passage",
+  "candidate": "albuera",
+  "ocr_text": "Albuera",
+  "similarity": 1.0,
+  "ocr_conf": 1,
+  "bbox_px": [
+   259.7,
+   309.9,
+   321.6,
+   328.1
+  ],
+  "question_candidates": [
+   "hamilton s"
+  ],
+  "passage_candidates": [
+   "albuera",
+   "badajoz",
+   "valverde",
+   "lordship",
+   "blake s",
+   "hon william stewart s",
+   "hamilton s",
+   "cole s",
+   "british",
+   "portuguese"
+  ]
+ },
+ {
+  "event_id": "MF0032",
+  "level": 2,
+  "matched_from": "passage",
+  "candidate": "spanish",
+  "ocr_text": "Spanish",
+  "similarity": 1.0,
+  "ocr_conf": 1,
+  "bbox_px": [
+   497.4,
+   236.0,
+   541.3,
+   248.0
+  ],
+  "question_candidates": [
+   "alten",
+   "german"
+  ],
+  "passage_candidates": [
+   "stewart s",
+   "lieutenant colonel colborne",
+   "polish",
+   "spanish",
+   "l estrange",
+   "houghton",
+   "lieut",
+   "hon",
+   "abercrombie",
+   "though",
+   "baron alten",
+   "german",
+   "hamilton s"
+  ]
+ },
+ {
+  "event_id": "MF0033",
+  "level": 1,
+  "matched_from": "passage",
+  "candidate": "orthez",
+  "ocr_text": "Orthez",
+  "similarity": 1.0,
+  "ocr_conf": 1,
+  "bbox_px": [
+   491.5,
+   559.0,
+   557.5,
+   579.2
+  ],
+  "question_candidates": [
+   "beresford"
+  ],
+  "passage_candidates": [
+   "light",
+   "orthez",
+   "dax",
+   "st boes",
+   "rowland hill",
+   "marshal sir william beresford",
+   "lieut",
+   "lowry cole",
+   "walker",
+   "vivian s",
+   "thomas picton",
+   "peyrehorade",
+   "henry clinton",
+   "stapleton cotton",
+   "lord edward somerset s",
+   "baron charles alten",
+   "gave",
+   "ross",
+   "brigadier general vasconcellos portuguese",
+   "barnard s",
+   "colborne",
+   "brisbane s",
+   "keane s",
+   "anson s",
+   "william stewart",
+   "fane s",
+   "st sever"
+  ]
+ },
+ {
+  "event_id": "MF0034",
+  "level": 3,
+  "matched_from": "passage",
+  "candidate": "orthez",
+  "ocr_text": "Orthez",
+  "similarity": 1.0,
+  "ocr_conf": 1,
+  "bbox_px": [
+   491.5,
+   559.0,
+   557.5,
+   579.2
+  ],
+  "question_candidates": [
+   "hill",
+   "gave"
+  ],
+  "passage_candidates": [
+   "light",
+   "orthez",
+   "dax",
+   "st boes",
+   "rowland hill",
+   "marshal sir william beresford",
+   "lieut",
+   "lowry cole",
+   "walker",
+   "vivian s",
+   "thomas picton",
+   "peyrehorade",
+   "henry clinton",
+   "stapleton cotton",
+   "lord edward somerset s",
+   "baron charles alten",
+   "gave",
+   "ross",
+   "brigadier general vasconcellos portuguese",
+   "barnard s",
+   "colborne",
+   "brisbane s",
+   "keane s",
+   "anson s",
+   "william stewart",
+   "fane s",
+   "st sever"
+  ]
+ },
+ {
+  "event_id": "MF0035",
+  "level": 3,
+  "matched_from": "passage",
+  "candidate": "orthez",
+  "ocr_text": "Orthez",
+  "similarity": 1.0,
+  "ocr_conf": 1,
+  "bbox_px": [
+   491.5,
+   559.0,
+   557.5,
+   579.2
+  ],
+  "question_candidates": [
+   "light"
+  ],
+  "passage_candidates": [
+   "light",
+   "orthez",
+   "dax",
+   "st boes",
+   "rowland hill",
+   "marshal sir william beresford",
+   "lieut",
+   "lowry cole",
+   "walker",
+   "vivian s",
+   "thomas picton",
+   "peyrehorade",
+   "henry clinton",
+   "stapleton cotton",
+   "lord edward somerset s",
+   "baron charles alten",
+   "gave",
+   "ross",
+   "brigadier general vasconcellos portuguese",
+   "barnard s",
+   "colborne",
+   "brisbane s",
+   "keane s",
+   "anson s",
+   "william stewart",
+   "fane s",
+   "st sever"
+  ]
+ },
+ {
+  "event_id": "MF0037",
+  "level": 2,
+  "matched_from": "passage",
+  "candidate": "croix",
+  "ocr_text": "Croix",
+  "similarity": 1.0,
+  "ocr_conf": 1,
+  "bbox_px": [
+   469.4,
+   164.0,
+   513.3,
+   180.0
+  ],
+  "question_candidates": [
+   "through"
+  ],
+  "passage_candidates": [
+   "vivian",
+   "croix",
+   "orade",
+   "ers"
+  ]
+ },
+ {
+  "event_id": "MF0039",
+  "level": 3,
+  "matched_from": "passage",
+  "candidate": "garonne",
+  "ocr_text": "Garonne",
+  "similarity": 1.0,
+  "ocr_conf": 1,
+  "bbox_px": [
+   61.6,
+   678.9,
+   118.6,
+   707.7
+  ],
+  "question_candidates": [
+   "within",
+   "picton s"
+  ],
+  "passage_candidates": [
+   "while",
+   "lieut",
+   "rowland hill",
+   "garonne",
+   "thomas picton",
+   "brisbane",
+   "forbes"
+  ]
+ },
+ {
+  "event_id": "MF0040",
+  "level": 3,
+  "matched_from": "passage",
+  "candidate": "garonne",
+  "ocr_text": "Garonne",
+  "similarity": 1.0,
+  "ocr_conf": 1,
+  "bbox_px": [
+   61.6,
+   678.9,
+   118.6,
+   707.7
+  ],
+  "question_candidates": [
+   "rowland hill"
+  ],
+  "passage_candidates": [
+   "while",
+   "lieut",
+   "rowland hill",
+   "garonne",
+   "thomas picton",
+   "brisbane",
+   "forbes"
+  ]
+ },
+ {
+  "event_id": "MF0041",
+  "level": 3,
+  "matched_from": "passage",
+  "candidate": "hohlstadt",
+  "ocr_text": "Holsadt",
+  "similarity": 0.875,
+  "ocr_conf": 1,
+  "bbox_px": [
+   276.1,
+   578.6,
+   330.6,
+   590.7
+  ],
+  "question_candidates": [
+   "prussians of hohenlohe s"
+  ],
+  "passage_candidates": [
+   "hohenlohe s",
+   "weimar",
+   "schnecke",
+   "capellendorf",
+   "saxon",
+   "kotschau",
+   "isserstadt",
+   "prussians",
+   "klein romstadt",
+   "hohlstadt",
+   "tauenzien s",
+   "suchet",
+   "landgrafenberg",
+   "closewitz",
+   "dornberg",
+   "lutzeroda",
+   "napoleon",
+   "windknolle"
+  ]
+ },
+ {
+  "event_id": "MF0042",
+  "level": 2,
+  "matched_from": null,
+  "question_candidates": [
+   "suchet s",
+   "ney s"
+  ],
+  "passage_candidates": [
+   "once",
+   "french",
+   "vierzehnheiligen",
+   "suchet s",
+   "ney s",
+   "prussians",
+   "isserstadt",
+   "krippendorf",
+   "wedel",
+   "desjardins",
+   "marchand s",
+   "hautpoult s",
+   "klein s",
+   "guard",
+   "lutzeroda",
+   "napoleon"
+  ]
+ },
+ {
+  "event_id": "MF0046",
+  "level": 1,
+  "matched_from": "passage",
+  "candidate": "auerstadt",
+  "ocr_text": "AUERSIÂDT",
+  "similarity": 0.889,
+  "ocr_conf": 1,
+  "bbox_px": [
+   559.3,
+   1246.8,
+   935.3,
+   1301.1
+  ],
+  "question_candidates": [
+   "schmettau s"
+  ],
+  "passage_candidates": [
+   "prussian",
+   "weimar",
+   "lower unstrut",
+   "duke eugene of wurtemberg",
+   "halle",
+   "auerstadt",
+   "koesen",
+   "french",
+   "naumburg",
+   "saale",
+   "davout",
+   "schmettau s",
+   "gernstadt",
+   "schmettau",
+   "wartensleben",
+   "prince of orange",
+   "ilm",
+   "sulza",
+   "kalkreuth s",
+   "orange",
+   "blucher s"
+  ]
+ },
+ {
+  "event_id": "MF0047",
+  "level": 1,
+  "matched_from": "passage",
+  "candidate": "lisdorf",
+  "ocr_text": "Visdorf",
+  "similarity": 0.857,
+  "ocr_conf": 1,
+  "bbox_px": [
+   498.2,
+   452.6,
+   561.6,
+   468.4
+  ],
+  "question_candidates": [
+   "prussian",
+   "morand s"
+  ],
+  "passage_candidates": [
+   "rehausen",
+   "prussians",
+   "simultaneously",
+   "yet",
+   "morand s",
+   "prussian",
+   "sonnendorf",
+   "royal guards",
+   "sonnenberg",
+   "ilm",
+   "morand",
+   "hassenhausen",
+   "friant",
+   "spielberg",
+   "thence",
+   "poppel",
+   "prince henry s",
+   "orange s",
+   "schmettau s",
+   "lutzow s",
+   "again",
+   "french",
+   "friant s",
+   "lisdorf",
+   "gudin",
+   "schmettau",
+   "orange",
+   "wartensleben",
+   "taugwitz",
+   "jena"
+  ]
+ },
+ {
+  "event_id": "MF0048",
+  "level": 1,
+  "matched_from": "passage",
+  "candidate": "lisdorf",
+  "ocr_text": "Visdorf",
+  "similarity": 0.857,
+  "ocr_conf": 1,
+  "bbox_px": [
+   498.2,
+   452.6,
+   561.6,
+   468.4
+  ],
+  "question_candidates": [
+   "kalkreuth s",
+   "eckardsberga"
+  ],
+  "passage_candidates": [
+   "rehausen",
+   "prussians",
+   "simultaneously",
+   "yet",
+   "morand s",
+   "prussian",
+   "sonnendorf",
+   "royal guards",
+   "sonnenberg",
+   "ilm",
+   "morand",
+   "hassenhausen",
+   "friant",
+   "spielberg",
+   "thence",
+   "poppel",
+   "prince henry s",
+   "orange s",
+   "schmettau s",
+   "lutzow s",
+   "again",
+   "french",
+   "friant s",
+   "lisdorf",
+   "gudin",
+   "schmettau",
+   "orange",
+   "wartensleben",
+   "taugwitz",
+   "jena"
+  ]
+ },
+ {
+  "event_id": "MF0049",
+  "level": 3,
+  "matched_from": "passage",
+  "candidate": "klein munchen",
+  "ocr_text": "Klein-München.",
+  "similarity": 1.0,
+  "ocr_conf": 1,
+  "bbox_px": [
+   493.4,
+   967.8,
+   678.4,
+   1004.3
+  ],
+  "question_candidates": [
+   "massena s"
+  ],
+  "passage_candidates": [
+   "marulaz",
+   "traun",
+   "massena",
+   "claparede",
+   "bientot",
+   "klein munchen",
+   "lintz",
+   "wels",
+   "hiller",
+   "ebersberg",
+   "arrives",
+   "scharliatz",
+   "tout",
+   "au dela",
+   "vers",
+   "delta",
+   "danube",
+   "gotschalin",
+   "krems munster",
+   "francais"
+  ]
+ },
+ {
+  "event_id": "MF0050",
+  "level": 3,
+  "matched_from": "passage",
+  "candidate": "klein munchen",
+  "ocr_text": "Klein-München.",
+  "similarity": 1.0,
+  "ocr_conf": 1,
+  "bbox_px": [
+   493.4,
+   967.8,
+   678.4,
+   1004.3
+  ],
+  "question_candidates": [
+   "traun"
+  ],
+  "passage_candidates": [
+   "marulaz",
+   "traun",
+   "massena",
+   "claparede",
+   "bientot",
+   "klein munchen",
+   "lintz",
+   "wels",
+   "hiller",
+   "ebersberg",
+   "arrives",
+   "scharliatz",
+   "tout",
+   "au dela",
+   "vers",
+   "delta",
+   "danube",
+   "gotschalin",
+   "krems munster",
+   "francais"
+  ]
+ },
+ {
+  "event_id": "MF0052",
+  "level": 3,
+  "matched_from": "passage",
+  "candidate": "ebersberg",
+  "ocr_text": "CHAMP DE BATAILLE D'EBERSBERG",
+  "similarity": 0.9,
+  "ocr_conf": 1,
+  "bbox_px": [
+   490.6,
+   19.6,
+   1104.5,
+   53.3
+  ],
+  "question_candidates": [
+   "durosnel s",
+   "wels"
+  ],
+  "passage_candidates": [
+   "napoleon",
+   "ebersberg",
+   "wels",
+   "durosnel",
+   "empereur",
+   "traun",
+   "vivement",
+   "bessieres",
+   "celle",
+   "piree",
+   "hiller",
+   "enns",
+   "amstetten",
+   "quatre"
+  ]
+ },
+ {
+  "event_id": "MF0053",
+  "level": 3,
+  "matched_from": "passage",
+  "candidate": "breitenlee",
+  "ocr_text": "Breitenlee",
+  "similarity": 1.0,
+  "ocr_conf": 1,
+  "bbox_px": [
+   1057.1,
+   1180.6,
+   1160.9,
+   1204.1
+  ],
+  "question_candidates": [
+   "emperor s",
+   "guard"
+  ],
+  "passage_candidates": [
+   "massena",
+   "leopoldau",
+   "breitenlee",
+   "hirschstadten",
+   "boudet",
+   "danube",
+   "lasalle",
+   "ils",
+   "jedlersdorf",
+   "brunn",
+   "empereur",
+   "aderklaa",
+   "raschdorf",
+   "groshofen",
+   "florisdorf",
+   "spitz",
+   "bockfluss",
+   "mark schonkirchen"
+  ]
+ },
+ {
+  "event_id": "MF0054",
+  "level": 1,
+  "matched_from": "passage",
+  "candidate": "breitenlee",
+  "ocr_text": "Breitenlee",
+  "similarity": 1.0,
+  "ocr_conf": 1,
+  "bbox_px": [
+   1057.1,
+   1180.6,
+   1160.9,
+   1204.1
+  ],
+  "question_candidates": [
+   "hohenzollern",
+   "enzersfeld"
+  ],
+  "passage_candidates": [
+   "l archiduc",
+   "chacun",
+   "napoleon",
+   "sussenbrunn",
+   "stamersdorf",
+   "wolkersdorf",
+   "charles",
+   "bellegarde",
+   "macdonald",
+   "davout",
+   "russbach",
+   "oudinot",
+   "aderklaa",
+   "empereur",
+   "rosemberg",
+   "bockfluss sur hohenleiten",
+   "radetzki",
+   "schwenwarth",
+   "brunn",
+   "hohenzollern",
+   "sauring sur enzersfeld",
+   "korneubourg",
+   "gerasdorf",
+   "hagenbrunn",
+   "kollowrath",
+   "breitenlee",
+   "strebersdorf",
+   "kreuzenstein",
+   "enfin klenau",
+   "jedlersdorf"
+  ]
+ },
+ {
+  "event_id": "MF0056",
+  "level": 2,
+  "matched_from": "passage",
+  "candidate": "breitenlee",
+  "ocr_text": "Breitenlee",
+  "similarity": 1.0,
+  "ocr_conf": 1,
+  "bbox_px": [
+   1057.1,
+   1180.6,
+   1160.9,
+   1204.1
+  ],
+  "question_candidates": [
+   "klenau",
+   "bellegarde"
+  ],
+  "passage_candidates": [
+   "l archiduc",
+   "chacun",
+   "napoleon",
+   "sussenbrunn",
+   "stamersdorf",
+   "wolkersdorf",
+   "charles",
+   "bellegarde",
+   "macdonald",
+   "davout",
+   "russbach",
+   "oudinot",
+   "aderklaa",
+   "empereur",
+   "rosemberg",
+   "bockfluss sur hohenleiten",
+   "radetzki",
+   "schwenwarth",
+   "brunn",
+   "hohenzollern",
+   "sauring sur enzersfeld",
+   "korneubourg",
+   "gerasdorf",
+   "hagenbrunn",
+   "kollowrath",
+   "breitenlee",
+   "strebersdorf",
+   "kreuzenstein",
+   "enfin klenau",
+   "jedlersdorf"
+  ]
+ },
+ {
+  "event_id": "MF0059",
+  "level": 1,
+  "matched_from": "passage",
+  "candidate": "papelotte",
+  "ocr_text": "Papelotte",
+  "similarity": 1.0,
+  "ocr_conf": 1,
+  "bbox_px": [
+   848.7,
+   224.9,
+   920.5,
+   244.6
+  ],
+  "question_candidates": [
+   "along",
+   "erlon s"
+  ],
+  "passage_candidates": [
+   "lieut",
+   "count",
+   "erlon",
+   "donzelot",
+   "belle alliance",
+   "schmitz",
+   "aulard",
+   "alix",
+   "bourgeois",
+   "quiot",
+   "marcognet",
+   "noguez",
+   "grenier",
+   "papelotte",
+   "haye",
+   "durutte",
+   "pegot",
+   "brune",
+   "jaquinot",
+   "smohain",
+   "frischermont",
+   "ohain",
+   "bruno",
+   "gobrecht"
+  ]
+ },
+ {
+  "event_id": "MF0063",
+  "level": 1,
+  "matched_from": null,
+  "question_candidates": [
+   "bachelu",
+   "foy",
+   "pire s"
+  ],
+  "passage_candidates": [
+   "prince of orange",
+   "french",
+   "quatre bras",
+   "brussels",
+   "nivelles",
+   "frasne",
+   "perponcher s",
+   "namur",
+   "detachments",
+   "delhutte",
+   "ney",
+   "erlon s",
+   "pire s",
+   "bachelu",
+   "foy",
+   "jerome"
+  ]
+ },
+ {
+  "event_id": "MF0064",
+  "level": 1,
+  "matched_from": null,
+  "question_candidates": [
+   "towards",
+   "bachelu s"
+  ],
+  "passage_candidates": [
+   "dutch belgian",
+   "french",
+   "prince",
+   "quatre bras",
+   "gemioncourt",
+   "charleroi",
+   "bossu",
+   "piermont",
+   "dutch",
+   "ney",
+   "prince of orange",
+   "pire s",
+   "bachelu s"
+  ]
+ },
+ {
+  "event_id": "MF0067",
+  "level": 3,
+  "matched_from": "passage",
+  "candidate": "flushing",
+  "ocr_text": "ELUSHING",
+  "similarity": 0.875,
+  "ocr_conf": 1,
+  "bbox_px": [
+   44.0,
+   440.0,
+   239.8,
+   476.0
+  ],
+  "question_candidates": [],
+  "passage_candidates": [
+   "early",
+   "grahams division",
+   "brigade",
+   "companies",
+   "regiment",
+   "flushing",
+   "middleburg",
+   "middelburg",
+   "evacuated",
+   "enemy",
+   "walled town",
+   "embrasures",
+   "town",
+   "guard",
+   "regiments of the brigade",
+   "walls of the town",
+   "heavy batteries",
+   "mortars",
+   "guns of the town",
+   "continual fire",
+   "shot",
+   "shell",
+   "field pieces",
+   "day",
+   "br general houston s",
+   "rottenburg s brigades",
+   "graham",
+   "br genl brown s",
+   "browne",
+   "division"
+  ]
+ },
+ {
+  "event_id": "MF0069",
+  "level": 1,
+  "matched_from": "passage",
+  "candidate": "zoom",
+  "ocr_text": "BERGEN-OP-ZOOM",
+  "similarity": 0.9,
+  "ocr_conf": 1,
+  "bbox_px": [
+   13.7,
+   36.6,
+   268.0,
+   65.2
+  ],
+  "question_candidates": [
+   "skerret",
+   "gore"
+  ],
+  "passage_candidates": [
+   "major general cooke",
+   "major general skerret",
+   "brigadier general gore",
+   "tholen dyke",
+   "zoom",
+   "officer",
+   "sperling",
+   "lieutenant colonel morrice",
+   "steenbergen",
+   "michell",
+   "royal artillery",
+   "guards",
+   "lord proby",
+   "officers",
+   "hoste",
+   "abbey",
+   "lieutenant colonel henry"
+  ]
+ },
+ {
+  "event_id": "MF0070",
+  "level": 3,
+  "matched_from": "passage",
+  "candidate": "zoom",
+  "ocr_text": "BERGEN-OP-ZOOM",
+  "similarity": 0.9,
+  "ocr_conf": 1,
+  "bbox_px": [
+   13.7,
+   36.6,
+   268.0,
+   65.2
+  ],
+  "question_candidates": [
+   "round",
+   "guards",
+   "lord proby"
+  ],
+  "passage_candidates": [
+   "major general cooke",
+   "major general skerret",
+   "brigadier general gore",
+   "tholen dyke",
+   "zoom",
+   "officer",
+   "sperling",
+   "lieutenant colonel morrice",
+   "steenbergen",
+   "michell",
+   "royal artillery",
+   "guards",
+   "lord proby",
+   "officers",
+   "hoste",
+   "abbey",
+   "lieutenant colonel henry"
+  ]
+ },
+ {
+  "event_id": "MF0072",
+  "level": 1,
+  "matched_from": "passage",
+  "candidate": "zoom",
+  "ocr_text": "BERGEN-OP-ZOOM",
+  "similarity": 0.9,
+  "ocr_conf": 1,
+  "bbox_px": [
+   13.7,
+   36.6,
+   268.0,
+   65.2
+  ],
+  "question_candidates": [
+   "lieutenant colonel henry"
+  ],
+  "passage_candidates": [
+   "major general cooke",
+   "major general skerret",
+   "brigadier general gore",
+   "tholen dyke",
+   "zoom",
+   "officer",
+   "sperling",
+   "lieutenant colonel morrice",
+   "steenbergen",
+   "michell",
+   "royal artillery",
+   "guards",
+   "lord proby",
+   "officers",
+   "hoste",
+   "abbey",
+   "lieutenant colonel henry"
+  ]
+ },
+ {
+  "event_id": "MF0074",
+  "level": 1,
+  "matched_from": "passage",
+  "candidate": "massena",
+  "ocr_text": "Massen:",
+  "similarity": 0.923,
+  "ocr_conf": 1,
+  "bbox_px": [
+   943.4,
+   1786.3,
+   1000.0,
+   1872.6
+  ],
+  "question_candidates": [],
+  "passage_candidates": [
+   "massena",
+   "mais",
+   "cette",
+   "taja",
+   "quelques",
+   "tesswitz",
+   "zuckerhandl",
+   "legrand",
+   "alt schallersdorf",
+   "klosterbruck",
+   "ces",
+   "nos",
+   "znaim",
+   "marmont",
+   "l archiduc",
+   "charles"
+  ]
+ },
+ {
+  "event_id": "MF0075",
+  "level": 1,
+  "matched_from": "question",
+  "candidate": "marmont",
+  "ocr_text": "Marmoht",
+  "similarity": 0.857,
+  "ocr_conf": 1,
+  "bbox_px": [
+   1073.1,
+   876.7,
+   1159.6,
+   902.6
+  ],
+  "question_candidates": [
+   "emperor",
+   "marmont"
+  ],
+  "passage_candidates": [
+   "massena",
+   "lheritier",
+   "znaim",
+   "huit",
+   "saint cyr",
+   "taja",
+   "legrand",
+   "edelspitz",
+   "reuss",
+   "c est",
+   "autrichiens",
+   "napoleon",
+   "gukrowitz",
+   "l empereur",
+   "marmont",
+   "tesswitz",
+   "celui ci",
+   "lischen",
+   "bavarois",
+   "mais",
+   "archiduc"
+  ]
+ },
+ {
+  "event_id": "MF0077",
+  "level": 1,
+  "matched_from": "passage",
+  "candidate": "kulm",
+  "ocr_text": "Kulm",
+  "similarity": 1.0,
+  "ocr_conf": 1,
+  "bbox_px": [
+   641.2,
+   623.5,
+   735.2,
+   654.0
+  ],
+  "question_candidates": [
+   "vandamme",
+   "teplitz"
+  ],
+  "passage_candidates": [
+   "vandamme",
+   "eggmuhl",
+   "teplitz",
+   "kulm",
+   "striesowitz berg",
+   "allowing",
+   "vandamme s",
+   "priesten",
+   "bohmisch neudorfel",
+   "sobochleben",
+   "kleist",
+   "nollendorf",
+   "russian",
+   "arbesau",
+   "quiot s",
+   "dunesne s",
+   "ziethen",
+   "peterswalde",
+   "tellnitz"
+  ]
+ },
+ {
+  "event_id": "MF0078",
+  "level": 1,
+  "matched_from": "passage",
+  "candidate": "kulm",
+  "ocr_text": "Kulm",
+  "similarity": 1.0,
+  "ocr_conf": 1,
+  "bbox_px": [
+   641.2,
+   623.5,
+   735.2,
+   654.0
+  ],
+  "question_candidates": [
+   "striesowitz berg"
+  ],
+  "passage_candidates": [
+   "vandamme",
+   "eggmuhl",
+   "teplitz",
+   "kulm",
+   "striesowitz berg",
+   "allowing",
+   "vandamme s",
+   "priesten",
+   "bohmisch neudorfel",
+   "sobochleben",
+   "kleist",
+   "nollendorf",
+   "russian",
+   "arbesau",
+   "quiot s",
+   "dunesne s",
+   "ziethen",
+   "peterswalde",
+   "tellnitz"
+  ]
+ },
+ {
+  "event_id": "MF0080",
+  "level": 1,
+  "matched_from": "passage",
+  "candidate": "kulm",
+  "ocr_text": "Kulm",
+  "similarity": 1.0,
+  "ocr_conf": 1,
+  "bbox_px": [
+   641.2,
+   623.5,
+   735.2,
+   654.0
+  ],
+  "question_candidates": [],
+  "passage_candidates": [
+   "vandamme",
+   "eggmuhl",
+   "teplitz",
+   "kulm",
+   "striesowitz berg",
+   "allowing",
+   "vandamme s",
+   "priesten",
+   "bohmisch neudorfel",
+   "sobochleben",
+   "kleist",
+   "nollendorf",
+   "russian",
+   "arbesau",
+   "quiot s",
+   "dunesne s",
+   "ziethen",
+   "peterswalde",
+   "tellnitz"
+  ]
+ },
+ {
+  "event_id": "MF0081",
+  "level": 3,
+  "matched_from": "passage",
+  "candidate": "pultusk",
+  "ocr_text": "PELTUSK",
+  "similarity": 0.857,
+  "ocr_conf": 1,
+  "bbox_px": [
+   1436.3,
+   1464.6,
+   1594.8,
+   1491.3
+  ],
+  "question_candidates": [
+   "russian",
+   "polish"
+  ],
+  "passage_candidates": [
+   "bennigsen",
+   "golymin",
+   "pultusk",
+   "mosin",
+   "barclay de tolly",
+   "polish",
+   "nasielsk",
+   "russian",
+   "narew",
+   "bagavout",
+   "warsaw",
+   "barclay",
+   "owing",
+   "barclay s",
+   "lastly",
+   "anrepp s",
+   "anrepp",
+   "kamenskoi s",
+   "popowo",
+   "bug",
+   "rozan",
+   "ostrolenka"
+  ]
+ },
+ {
+  "event_id": "MF0082",
+  "level": 2,
+  "matched_from": "passage",
+  "candidate": "pultusk",
+  "ocr_text": "PELTUSK",
+  "similarity": 0.857,
+  "ocr_conf": 1,
+  "bbox_px": [
+   1436.3,
+   1464.6,
+   1594.8,
+   1491.3
+  ],
+  "question_candidates": [
+   "russian",
+   "barclay de tolly"
+  ],
+  "passage_candidates": [
+   "bennigsen",
+   "golymin",
+   "pultusk",
+   "mosin",
+   "barclay de tolly",
+   "polish",
+   "nasielsk",
+   "russian",
+   "narew",
+   "bagavout",
+   "warsaw",
+   "barclay",
+   "owing",
+   "barclay s",
+   "lastly",
+   "anrepp s",
+   "anrepp",
+   "kamenskoi s",
+   "popowo",
+   "bug",
+   "rozan",
+   "ostrolenka"
+  ]
+ },
+ {
+  "event_id": "MF0083",
+  "level": 2,
+  "matched_from": "passage",
+  "candidate": "pultusk",
+  "ocr_text": "PELTUSK",
+  "similarity": 0.857,
+  "ocr_conf": 1,
+  "bbox_px": [
+   1436.3,
+   1464.6,
+   1594.8,
+   1491.3
+  ],
+  "question_candidates": [
+   "bennigsen",
+   "french"
+  ],
+  "passage_candidates": [
+   "bennigsen",
+   "golymin",
+   "davout s",
+   "aultanne",
+   "kowalavice",
+   "strzegoczin",
+   "russian",
+   "pultusk",
+   "lannes",
+   "finding",
+   "french",
+   "mosin",
+   "barclay s",
+   "narew",
+   "polish",
+   "meanwhile",
+   "aultanne s",
+   "barclay"
+  ]
+ },
+ {
+  "event_id": "MF0101",
+  "level": 1,
+  "matched_from": "question",
+  "candidate": "berezina",
+  "ocr_text": "Berezina",
+  "similarity": 1.0,
+  "ocr_conf": 1,
+  "bbox_px": [
+   498.2,
+   1388.6,
+   600.0,
+   1436.1
+  ],
+  "question_candidates": [
+   "oudinot",
+   "berezina"
+  ],
+  "passage_candidates": [
+   "oudinot",
+   "borisow",
+   "berezina",
+   "ukoloda",
+   "stakowa",
+   "studianka",
+   "weselowo",
+   "corbineau",
+   "wrede",
+   "polotzk",
+   "victor",
+   "danilowiczi",
+   "dokszytzi",
+   "pleszeniczy",
+   "zembin",
+   "kosaques",
+   "tchitchagof",
+   "losnitza",
+   "aubry"
+  ]
+ },
+ {
+  "event_id": "MF0103",
+  "level": 2,
+  "matched_from": "passage",
+  "candidate": "berezina",
+  "ocr_text": "Berezina",
+  "similarity": 1.0,
+  "ocr_conf": 1,
+  "bbox_px": [
+   498.2,
+   1388.6,
+   600.0,
+   1436.1
+  ],
+  "question_candidates": [
+   "napoleon"
+  ],
+  "passage_candidates": [
+   "napoleon",
+   "borisow",
+   "berezina",
+   "orsza",
+   "oudinot",
+   "ukoloda",
+   "stakowa",
+   "studianka",
+   "eble",
+   "chasseloup",
+   "borisow sur studianka",
+   "murat",
+   "ney",
+   "losnitza",
+   "niemanitza",
+   "eugene",
+   "nacza",
+   "davout",
+   "kupki",
+   "victor",
+   "ratuliczi",
+   "tchitchagof",
+   "weselowo",
+   "wittgenstein",
+   "baran",
+   "kutusof",
+   "kopys",
+   "dnieper",
+   "miloradowitz",
+   "starozelie"
+  ]
+ },
+ {
+  "event_id": "MF0104",
+  "level": 1,
+  "matched_from": "passage",
+  "candidate": "berezina",
+  "ocr_text": "Berezina",
+  "similarity": 1.0,
+  "ocr_conf": 1,
+  "bbox_px": [
+   498.2,
+   1388.6,
+   600.0,
+   1436.1
+  ],
+  "question_candidates": [
+   "corps"
+  ],
+  "passage_candidates": [
+   "studianka",
+   "berezina",
+   "borisow",
+   "kosaques",
+   "napoleon"
+  ]
+ },
+ {
+  "event_id": "MF0114",
+  "level": 2,
+  "matched_from": "passage",
+  "candidate": "pultusk",
+  "ocr_text": "PELTUSK",
+  "similarity": 0.857,
+  "ocr_conf": 1,
+  "bbox_px": [
+   1436.3,
+   1464.6,
+   1594.8,
+   1491.3
+  ],
+  "question_candidates": [],
+  "passage_candidates": [
+   "bennigsen",
+   "golymin",
+   "pultusk",
+   "mosin",
+   "barclay de tolly",
+   "polish",
+   "nasielsk",
+   "russian",
+   "narew",
+   "bagavout",
+   "warsaw",
+   "barclay",
+   "owing",
+   "barclay s",
+   "lastly",
+   "anrepp s",
+   "anrepp",
+   "kamenskoi s",
+   "popowo",
+   "bug",
+   "rozan",
+   "ostrolenka"
+  ]
+ },
+ {
+  "event_id": "MF0117",
+  "level": 2,
+  "matched_from": "passage",
+  "candidate": "haye sainte",
+  "ocr_text": "La Haye Sainte",
+  "similarity": 0.9,
+  "ocr_conf": 1,
+  "bbox_px": [
+   627.6,
+   269.0,
+   741.3,
+   288.4
+  ],
+  "question_candidates": [],
+  "passage_candidates": [
+   "genappe",
+   "bylandt s",
+   "perponcher s",
+   "netherlands",
+   "dutch",
+   "belgian",
+   "byleveld s",
+   "wavre",
+   "charleroi",
+   "british",
+   "denis pack",
+   "highlanders",
+   "best s hanoverian",
+   "pack s",
+   "james kempt",
+   "haye sainte",
+   "allied"
+  ]
+ },
+ {
+  "event_id": "MF0118",
+  "level": 1,
+  "matched_from": "passage",
+  "candidate": "haye sainte",
+  "ocr_text": "La Haye Sainte",
+  "similarity": 0.9,
+  "ocr_conf": 1,
+  "bbox_px": [
+   627.6,
+   269.0,
+   741.3,
+   288.4
+  ],
+  "question_candidates": [
+   "perponcher s netherlands"
+  ],
+  "passage_candidates": [
+   "genappe",
+   "bylandt s",
+   "perponcher s",
+   "netherlands",
+   "dutch",
+   "belgian",
+   "byleveld s",
+   "wavre",
+   "charleroi",
+   "british",
+   "denis pack",
+   "highlanders",
+   "best s hanoverian",
+   "pack s",
+   "james kempt",
+   "haye sainte",
+   "allied"
+  ]
+ },
+ {
+  "event_id": "MF0120",
+  "level": 1,
+  "matched_from": null,
+  "question_candidates": [
+   "dutch"
+  ],
+  "passage_candidates": [
+   "dutch belgian",
+   "french",
+   "prince",
+   "quatre bras",
+   "gemioncourt",
+   "charleroi",
+   "bossu",
+   "piermont",
+   "dutch",
+   "ney",
+   "prince of orange",
+   "pire s",
+   "bachelu s"
+  ]
+ },
+ {
+  "event_id": "MF0121",
+  "level": 1,
+  "matched_from": null,
+  "question_candidates": [
+   "around",
+   "gravert",
+   "tauenzien"
+  ],
+  "passage_candidates": [
+   "hohenlohe",
+   "closewitz",
+   "gravert",
+   "romstadt",
+   "tauenzien",
+   "prince",
+   "klein romstadt",
+   "gravert s",
+   "saxon",
+   "boguslawski",
+   "weimar",
+   "schnecke",
+   "dyherrn s",
+   "isserstadt"
+  ]
+ },
+ {
+  "event_id": "MF0126",
+  "level": 1,
+  "matched_from": "passage",
+  "candidate": "zurich",
+  "ocr_text": "ZURICH",
+  "similarity": 1.0,
+  "ocr_conf": 1,
+  "bbox_px": [
+   508.0,
+   886.0,
+   564.0,
+   902.0
+  ],
+  "question_candidates": [
+   "austrian"
+  ],
+  "passage_candidates": [
+   "jellachich",
+   "colonne",
+   "flugels",
+   "bataillons",
+   "escadrons",
+   "seestrasse",
+   "feind",
+   "verschanzungen",
+   "zurich",
+   "vorstadte",
+   "franzosen",
+   "reserven",
+   "osterreicher",
+   "mauern von zurich",
+   "posten",
+   "hohen von riesbach",
+   "nacht",
+   "erfolg",
+   "bey",
+   "wittikon",
+   "hirslanden",
+   "ortes",
+   "vortheil",
+   "abdachung der hohen",
+   "hottingen",
+   "flunteren",
+   "abfalle",
+   "schluchten",
+   "mittag",
+   "hohe"
+  ]
+ },
+ {
+  "event_id": "MF0127",
+  "level": 3,
+  "matched_from": "passage",
+  "candidate": "klein munchen",
+  "ocr_text": "Klein-München.",
+  "similarity": 1.0,
+  "ocr_conf": 1,
+  "bbox_px": [
+   493.4,
+   967.8,
+   678.4,
+   1004.3
+  ],
+  "question_candidates": [],
+  "passage_candidates": [
+   "marulaz",
+   "traun",
+   "massena",
+   "claparede",
+   "bientot",
+   "klein munchen",
+   "lintz",
+   "wels",
+   "hiller",
+   "ebersberg",
+   "arrives",
+   "scharliatz",
+   "tout",
+   "au dela",
+   "vers",
+   "delta",
+   "danube",
+   "gotschalin",
+   "krems munster",
+   "francais"
+  ]
+ },
+ {
+  "event_id": "MF0131",
+  "level": 1,
+  "matched_from": "question",
+  "candidate": "aderklaa",
+  "ocr_text": "Adecklaa",
+  "similarity": 0.875,
+  "ocr_conf": 1,
+  "bbox_px": [
+   1097.6,
+   814.3,
+   1171.0,
+   834.5
+  ],
+  "question_candidates": [
+   "bellegarde",
+   "aderklaa"
+  ],
+  "passage_candidates": [
+   "l archiduc",
+   "chacun",
+   "napoleon",
+   "sussenbrunn",
+   "stamersdorf",
+   "wolkersdorf",
+   "charles",
+   "bellegarde",
+   "macdonald",
+   "davout",
+   "russbach",
+   "oudinot",
+   "aderklaa",
+   "empereur",
+   "rosemberg",
+   "bockfluss sur hohenleiten",
+   "radetzki",
+   "schwenwarth",
+   "brunn",
+   "hohenzollern",
+   "sauring sur enzersfeld",
+   "korneubourg",
+   "gerasdorf",
+   "hagenbrunn",
+   "kollowrath",
+   "breitenlee",
+   "strebersdorf",
+   "kreuzenstein",
+   "enfin klenau",
+   "jedlersdorf"
+  ]
+ },
+ {
+  "event_id": "MF0135",
+  "level": 3,
+  "matched_from": "question",
+  "candidate": "znaim",
+  "ocr_text": "ZNAIMI",
+  "similarity": 0.909,
+  "ocr_conf": 1,
+  "bbox_px": [
+   513.2,
+   1221.7,
+   672.3,
+   1258.3
+  ],
+  "question_candidates": [
+   "down",
+   "znaim"
+  ],
+  "passage_candidates": [
+   "marmont",
+   "massena",
+   "znaim",
+   "jetzeldorf",
+   "pulka",
+   "l ennemi",
+   "taja",
+   "legrand",
+   "lischen",
+   "schallersdorf",
+   "tesswitz",
+   "zuckerhandl",
+   "brenditz",
+   "empereur",
+   "charles",
+   "budwitz",
+   "brunn",
+   "klosterbruck"
+  ]
+ },
+ {
+  "event_id": "MF0136",
+  "level": 1,
+  "matched_from": "passage",
+  "candidate": "napoleon",
+  "ocr_text": "Napoléon",
+  "similarity": 1.0,
+  "ocr_conf": 1,
+  "bbox_px": [
+   1419.2,
+   1312.1,
+   1508.6,
+   1332.3
+  ],
+  "question_candidates": [
+   "beyond"
+  ],
+  "passage_candidates": [
+   "massena",
+   "lheritier",
+   "znaim",
+   "huit",
+   "saint cyr",
+   "taja",
+   "legrand",
+   "edelspitz",
+   "reuss",
+   "c est",
+   "autrichiens",
+   "napoleon",
+   "gukrowitz",
+   "l empereur",
+   "marmont",
+   "tesswitz",
+   "celui ci",
+   "lischen",
+   "bavarois",
+   "mais",
+   "archiduc"
+  ]
+ },
+ {
+  "event_id": "MF0138",
+  "level": 3,
+  "matched_from": null,
+  "question_candidates": [],
+  "passage_candidates": [
+   "regiment",
+   "royal scotch",
+   "portuguese",
+   "french"
+  ]
+ },
+ {
+  "event_id": "NC-EPI-001",
+  "level": 1,
+  "matched_from": null,
+  "question_candidates": [],
+  "passage_candidates": [
+   "workhouse",
+   "poland street",
+   "grand junction water works",
+   "broad street"
+  ]
+ },
+ {
+  "event_id": "NC-EPI-002",
+  "level": 1,
+  "matched_from": "question",
+  "candidate": "angel court",
+  "ocr_text": "ANGEL. COURT",
+  "similarity": 1.0,
+  "ocr_conf": 1,
+  "bbox_px": [
+   2584.8,
+   2714.2,
+   2688.8,
+   2745.0
+  ],
+  "question_candidates": [
+   "ham yard",
+   "angel court"
+  ],
+  "passage_candidates": [
+   "philip s court",
+   "noel street",
+   "middlesex hospital",
+   "broad street",
+   "national",
+   "heddon court",
+   "regent street",
+   "marshall street",
+   "ham yard",
+   "angel court",
+   "great windmill street",
+   "dufour s place",
+   "naylor s yard",
+   "great chapel street",
+   "oxford street"
+  ]
+ },
+ {
+  "event_id": "NC-EPI-004",
+  "level": 1,
+  "matched_from": "passage",
+  "candidate": "angel court",
+  "ocr_text": "ANGEL. COURT",
+  "similarity": 1.0,
+  "ocr_conf": 1,
+  "bbox_px": [
+   2584.8,
+   2714.2,
+   2688.8,
+   2745.0
+  ],
+  "question_candidates": [
+   "great windmill street",
+   "dufour s place"
+  ],
+  "passage_candidates": [
+   "philip s court",
+   "noel street",
+   "middlesex hospital",
+   "broad street",
+   "national",
+   "heddon court",
+   "regent street",
+   "marshall street",
+   "ham yard",
+   "angel court",
+   "great windmill street",
+   "dufour s place",
+   "naylor s yard",
+   "great chapel street",
+   "oxford street"
+  ]
+ },
+ {
+  "event_id": "NC-EPI-005",
+  "level": 1,
+  "matched_from": "passage",
+  "candidate": "angel court",
+  "ocr_text": "ANGEL. COURT",
+  "similarity": 1.0,
+  "ocr_conf": 1,
+  "bbox_px": [
+   2584.8,
+   2714.2,
+   2688.8,
+   2745.0
+  ],
+  "question_candidates": [
+   "national",
+   "broad street"
+  ],
+  "passage_candidates": [
+   "philip s court",
+   "noel street",
+   "middlesex hospital",
+   "broad street",
+   "national",
+   "heddon court",
+   "regent street",
+   "marshall street",
+   "ham yard",
+   "angel court",
+   "great windmill street",
+   "dufour s place",
+   "naylor s yard",
+   "great chapel street",
+   "oxford street"
+  ]
+ },
+ {
+  "event_id": "NC-EPI-006",
+  "level": 1,
+  "matched_from": "passage",
+  "candidate": "angel court",
+  "ocr_text": "ANGEL. COURT",
+  "similarity": 1.0,
+  "ocr_conf": 1,
+  "bbox_px": [
+   2584.8,
+   2714.2,
+   2688.8,
+   2745.0
+  ],
+  "question_candidates": [
+   "heddon court"
+  ],
+  "passage_candidates": [
+   "philip s court",
+   "noel street",
+   "middlesex hospital",
+   "broad street",
+   "national",
+   "heddon court",
+   "regent street",
+   "marshall street",
+   "ham yard",
+   "angel court",
+   "great windmill street",
+   "dufour s place",
+   "naylor s yard",
+   "great chapel street",
+   "oxford street"
+  ]
+ },
+ {
+  "event_id": "NC-EPI-007",
+  "level": 1,
+  "matched_from": "passage",
+  "candidate": "angel court",
+  "ocr_text": "ANGEL. COURT",
+  "similarity": 1.0,
+  "ocr_conf": 1,
+  "bbox_px": [
+   2584.8,
+   2714.2,
+   2688.8,
+   2745.0
+  ],
+  "question_candidates": [
+   "broad street"
+  ],
+  "passage_candidates": [
+   "philip s court",
+   "noel street",
+   "middlesex hospital",
+   "broad street",
+   "national",
+   "heddon court",
+   "regent street",
+   "marshall street",
+   "ham yard",
+   "angel court",
+   "great windmill street",
+   "dufour s place",
+   "naylor s yard",
+   "great chapel street",
+   "oxford street"
+  ]
+ },
+ {
+  "event_id": "NC-EPI-009",
+  "level": 1,
+  "matched_from": "question",
+  "candidate": "angel court",
+  "ocr_text": "ANGEL. COURT",
+  "similarity": 1.0,
+  "ocr_conf": 1,
+  "bbox_px": [
+   2584.8,
+   2714.2,
+   2688.8,
+   2745.0
+  ],
+  "question_candidates": [
+   "ham yard",
+   "angel court"
+  ],
+  "passage_candidates": [
+   "philip s court",
+   "noel street",
+   "middlesex hospital",
+   "broad street",
+   "national",
+   "heddon court",
+   "regent street",
+   "marshall street",
+   "ham yard",
+   "angel court",
+   "great windmill street",
+   "dufour s place",
+   "naylor s yard",
+   "great chapel street",
+   "oxford street"
+  ]
+ },
+ {
+  "event_id": "NC-EPI-010",
+  "level": 1,
+  "matched_from": "passage",
+  "candidate": "regent street",
+  "ocr_text": "QUEEN STREET",
+  "similarity": 0.8,
+  "ocr_conf": 1,
+  "bbox_px": [
+   1003.0,
+   687.9,
+   1038.4,
+   812.3
+  ],
+  "question_candidates": [
+   "along",
+   "husband street",
+   "irish"
+  ],
+  "passage_candidates": [
+   "poland street",
+   "great pulteney street",
+   "husband street",
+   "peter street",
+   "irish",
+   "masters",
+   "middlesex",
+   "university college",
+   "st james s",
+   "bond street",
+   "regent street"
+  ]
+ },
+ {
+  "event_id": "NC-EPI-011",
+  "level": 1,
+  "matched_from": "passage",
+  "candidate": "regent street",
+  "ocr_text": "QUEEN STREET",
+  "similarity": 0.8,
+  "ocr_conf": 1,
+  "bbox_px": [
+   1003.0,
+   687.9,
+   1038.4,
+   812.3
+  ],
+  "question_candidates": [
+   "along",
+   "poland street"
+  ],
+  "passage_candidates": [
+   "poland street",
+   "great pulteney street",
+   "husband street",
+   "peter street",
+   "irish",
+   "masters",
+   "middlesex",
+   "university college",
+   "st james s",
+   "bond street",
+   "regent street"
+  ]
+ },
+ {
+  "event_id": "NC-EPI-012",
+  "level": 3,
+  "matched_from": null,
+  "question_candidates": [],
+  "passage_candidates": [
+   "broad street",
+   "marlborough street",
+   "carnaby street",
+   "rupert street",
+   "poland street"
+  ]
+ },
+ {
+  "event_id": "NC-EPI-013",
+  "level": 3,
+  "matched_from": null,
+  "question_candidates": [],
+  "passage_candidates": [
+   "broad street",
+   "golden square",
+   "within",
+   "cambridge street",
+   "persons",
+   "many"
+  ]
+ },
+ {
+  "event_id": "NC-EPI-016",
+  "level": 1,
+  "matched_from": "question",
+  "candidate": "lambeth company",
+  "ocr_text": "Lambeth Company:",
+  "similarity": 1.0,
+  "ocr_conf": 1,
+  "bbox_px": [
+   330.4,
+   326.0,
+   669.8,
+   366.1
+  ],
+  "question_candidates": [
+   "lambeth company"
+  ],
+  "passage_candidates": [
+   "besides",
+   "lambeth company",
+   "southwark",
+   "vauxhall company",
+   "christchurch",
+   "st saviour",
+   "st saviour s",
+   "now st saviour s",
+   "waterloo road",
+   "kent road",
+   "borough road",
+   "wandsworth",
+   "peckham",
+   "water company",
+   "battersea fields"
+  ]
+ },
+ {
+  "event_id": "NC-SF-005",
+  "level": 2,
+  "matched_from": "passage",
+  "candidate": "city hall",
+  "ocr_text": "City hall and hall of records, City Hall avenue.",
+  "similarity": 0.9,
+  "ocr_conf": 1,
+  "bbox_px": [
+   111.6,
+   243.0,
+   444.3,
+   259.0
+  ],
+  "question_candidates": [],
+  "passage_candidates": [
+   "xxxi",
+   "city hall",
+   "larkin",
+   "mcallister",
+   "grouped"
+  ]
+ },
+ {
+  "event_id": "NC-SF-006",
+  "level": 2,
+  "matched_from": "passage",
+  "candidate": "mission",
+  "ocr_text": "Aronson Building, NW. corner Third and Mission streets.",
+  "similarity": 0.9,
+  "ocr_conf": 1,
+  "bbox_px": [
+   111.6,
+   134.0,
+   520.2,
+   152.0
+  ],
+  "question_candidates": [],
+  "passage_candidates": [
+   "mission",
+   "sixth",
+   "seventh",
+   "roberts",
+   "supervising architect s office",
+   "all",
+   "portland cement",
+   "xliii",
+   "pls",
+   "xliv"
+  ]
+ },
+ {
+  "event_id": "NC-SF-007",
+  "level": 3,
+  "matched_from": "passage",
+  "candidate": "mission",
+  "ocr_text": "Aronson Building, NW. corner Third and Mission streets.",
+  "similarity": 0.9,
+  "ocr_conf": 1,
+  "bbox_px": [
+   111.6,
+   134.0,
+   520.2,
+   152.0
+  ],
+  "question_candidates": [],
+  "passage_candidates": [
+   "mission",
+   "sixth",
+   "seventh",
+   "roberts",
+   "supervising architect s office",
+   "all",
+   "portland cement",
+   "xliii",
+   "pls",
+   "xliv"
+  ]
+ },
+ {
+  "event_id": "NC-SF-008",
+  "level": 2,
+  "matched_from": "passage",
+  "candidate": "kearney",
+  "ocr_text": "Chronicle Building, Market and Kearney streets.",
+  "similarity": 0.9,
+  "ocr_conf": 1,
+  "bbox_px": [
+   111.6,
+   223.0,
+   459.9,
+   241.1
+  ],
+  "question_candidates": [
+   "hall of justice"
+  ],
+  "passage_candidates": [
+   "hall of justice",
+   "kearney",
+   "washington",
+   "xxxix",
+   "tna building",
+   "xxxv"
+  ]
+ },
+ {
+  "event_id": "NC-SF-009",
+  "level": 2,
+  "matched_from": "passage",
+  "candidate": "union ferry building",
+  "ocr_text": "Union Ferry building, foot of Market street.",
+  "similarity": 0.9,
+  "ocr_conf": 1,
+  "bbox_px": [
+   109.4,
+   877.0,
+   426.4,
+   895.3
+  ],
+  "question_candidates": [],
+  "passage_candidates": [
+   "most",
+   "union ferry building",
+   "xlvi",
+   "xlvii"
+  ]
+ },
+ {
+  "event_id": "NC-SF-010",
+  "level": 2,
+  "matched_from": "passage",
+  "candidate": "palace hotel",
+  "ocr_text": "Monadnock Building, SW. side Market street, between Palace Hotel and Call Building",
+  "similarity": 0.9,
+  "ocr_conf": 1,
+  "bbox_px": [
+   109.4,
+   625.0,
+   730.0,
+   641.0
+  ],
+  "question_candidates": [],
+  "passage_candidates": [
+   "xxii",
+   "palace hotel",
+   "sailors home",
+   "st mary s hospital",
+   "synagogue emanuel",
+   "xxi",
+   "pls",
+   "xxx",
+   "lii"
+  ]
+ },
+ {
+  "event_id": "NC-SF-011",
+  "level": 2,
+  "matched_from": null,
+  "question_candidates": [],
+  "passage_candidates": []
+ },
+ {
+  "event_id": "NC-SF-012",
+  "level": 2,
+  "matched_from": "question",
+  "candidate": "call building",
+  "ocr_text": "Call Building, SW.corner Third and Market streets.",
+  "similarity": 0.9,
+  "ocr_conf": 1,
+  "bbox_px": [
+   111.6,
+   205.0,
+   484.5,
+   223.3
+  ],
+  "question_candidates": [
+   "call building"
+  ],
+  "passage_candidates": [
+   "call building",
+   "market",
+   "san francisco",
+   "although"
+  ]
+ },
+ {
+  "event_id": "NC-WW1-001",
+  "level": 1,
+  "matched_from": "passage",
+  "candidate": "bouresches",
+  "ocr_text": "Bouresches",
+  "similarity": 1.0,
+  "ocr_conf": 1,
+  "bbox_px": [
+   1049.9,
+   669.3,
+   1254.7,
+   708.1
+  ],
+  "question_candidates": [
+   "german"
+  ],
+  "passage_candidates": [
+   "division",
+   "french",
+   "belleau wood",
+   "while",
+   "bouresches",
+   "germans"
+  ]
+ },
+ {
+  "event_id": "NC-WW1-005",
+  "level": 1,
+  "matched_from": "passage",
+  "candidate": "triangle",
+  "ocr_text": "Triangle",
+  "similarity": 1.0,
+  "ocr_conf": 1,
+  "bbox_px": [
+   862.8,
+   828.7,
+   982.9,
+   867.6
+  ],
+  "question_candidates": [
+   "division s",
+   "german"
+  ],
+  "passage_candidates": [
+   "triangle",
+   "paris",
+   "small",
+   "american",
+   "division",
+   "german"
+  ]
+ },
+ {
+  "event_id": "NC-WW1-007",
+  "level": 1,
+  "matched_from": "question",
+  "candidate": "division",
+  "ocr_text": "-xx- Division Boundary",
+  "similarity": 0.9,
+  "ocr_conf": 1,
+  "bbox_px": [
+   276.9,
+   1498.6,
+   705.9,
+   1544.0
+  ],
+  "question_candidates": [
+   "division"
+  ],
+  "passage_candidates": [
+   "vieville en haye",
+   "corps",
+   "st mihiel",
+   "bois de st claude",
+   "division",
+   "bois gerard",
+   "due",
+   "german"
+  ]
+ },
+ {
+  "event_id": "NC-WW1-010",
+  "level": 1,
+  "matched_from": "question",
+  "candidate": "americans",
+  "ocr_text": "American",
+  "similarity": 0.941,
+  "ocr_conf": 1,
+  "bbox_px": [
+   119.7,
+   1054.6,
+   224.5,
+   1079.9
+  ],
+  "question_candidates": [
+   "americans"
+  ],
+  "passage_candidates": [
+   "division",
+   "thiaucourt",
+   "army",
+   "later",
+   "german",
+   "american"
+  ]
+ },
+ {
+  "event_id": "NC-WW1-011",
+  "level": 1,
+  "matched_from": "question",
+  "candidate": "division",
+  "ocr_text": "Division",
+  "similarity": 1.0,
+  "ocr_conf": 1,
+  "bbox_px": [
+   60.7,
+   1110.6,
+   184.7,
+   1147.6
+  ],
+  "question_candidates": [
+   "division"
+  ],
+  "passage_candidates": [
+   "straight",
+   "jaulgonne",
+   "division",
+   "beyond",
+   "charmel",
+   "threatened"
+  ]
+ },
+ {
+  "event_id": "NC-WW1-014",
+  "level": 3,
+  "matched_from": "passage",
+  "candidate": "moulins",
+  "ocr_text": "Moulins",
+  "similarity": 1.0,
+  "ocr_conf": 1,
+  "bbox_px": [
+   527.5,
+   1474.3,
+   645.6,
+   1505.0
+  ],
+  "question_candidates": [],
+  "passage_candidates": [
+   "mouzon",
+   "bois des flaviers",
+   "armistice",
+   "division",
+   "moulins",
+   "other",
+   "farm st remy"
+  ]
+ },
+ {
+  "event_id": "NC-WW1-017",
+  "level": 1,
+  "matched_from": "question",
+  "candidate": "division",
+  "ocr_text": "—xx- Division Boundary",
+  "similarity": 0.9,
+  "ocr_conf": 1,
+  "bbox_px": [
+   982.9,
+   1702.9,
+   1513.2,
+   1754.0
+  ],
+  "question_candidates": [
+   "division"
+  ],
+  "passage_candidates": [
+   "division",
+   "pouilly",
+   "continuing",
+   "moulins"
+  ]
+ },
+ {
+  "event_id": "NC-WW1-020",
+  "level": 1,
+  "matched_from": "passage",
+  "candidate": "brieulles",
+  "ocr_text": "Brieulles-",
+  "similarity": 1.0,
+  "ocr_conf": 1,
+  "bbox_px": [
+   105.8,
+   385.2,
+   264.5,
+   423.6
+  ],
+  "question_candidates": [],
+  "passage_candidates": [
+   "cote de jumont",
+   "edward c",
+   "allworth",
+   "division",
+   "brieulles",
+   "congressional medal of honor",
+   "dun",
+   "germans"
+  ]
+ },
+ {
+  "event_id": "NC-WW1-021",
+  "level": 3,
+  "matched_from": "passage",
+  "candidate": "brieulles",
+  "ocr_text": "Brieulles-",
+  "similarity": 1.0,
+  "ocr_conf": 1,
+  "bbox_px": [
+   105.8,
+   385.2,
+   264.5,
+   423.6
+  ],
+  "question_candidates": [],
+  "passage_candidates": [
+   "cote de jumont",
+   "edward c",
+   "allworth",
+   "division",
+   "brieulles",
+   "congressional medal of honor",
+   "dun",
+   "germans"
+  ]
+ },
+ {
+  "event_id": "NC-WW1-024",
+  "level": 1,
+  "matched_from": "question",
+  "candidate": "division",
+  "ocr_text": "32d Division Near Juvigny, August 28-September 2, 1918",
+  "similarity": 0.9,
+  "ocr_conf": 1,
+  "bbox_px": [
+   107.3,
+   7.0,
+   1501.5,
+   78.4
+  ],
+  "question_candidates": [
+   "division"
+  ],
+  "passage_candidates": [
+   "juvigny",
+   "tenth army",
+   "division",
+   "german",
+   "american"
+  ]
+ },
+ {
+  "event_id": "NC-WW1-025",
+  "level": 2,
+  "matched_from": "question",
+  "candidate": "division",
+  "ocr_text": "32d Division Near Juvigny, August 28-September 2, 1918",
+  "similarity": 0.9,
+  "ocr_conf": 1,
+  "bbox_px": [
+   107.3,
+   7.0,
+   1501.5,
+   78.4
+  ],
+  "question_candidates": [
+   "division"
+  ],
+  "passage_candidates": [
+   "juvigny",
+   "tenth army",
+   "division",
+   "german",
+   "american"
+  ]
+ },
+ {
+  "event_id": "NC-WW1-027",
+  "level": 1,
+  "matched_from": "question",
+  "candidate": "australian",
+  "ocr_text": "Australian",
+  "similarity": 1.0,
+  "ocr_conf": 1,
+  "bbox_px": [
+   71.5,
+   647.1,
+   182.3,
+   854.1
+  ],
+  "question_candidates": [
+   "australian",
+   "division"
+  ],
+  "passage_candidates": [
+   "australian",
+   "division",
+   "hamel",
+   "somme river",
+   "amiens",
+   "infantry",
+   "americans",
+   "australians",
+   "american",
+   "german",
+   "although",
+   "british"
+  ]
+ },
+ {
+  "event_id": "NC-WW1-028",
+  "level": 1,
+  "matched_from": "passage",
+  "candidate": "warfusee abancourt",
+  "ocr_text": "Warfusée-Abancourt",
+  "similarity": 1.0,
+  "ocr_conf": 1,
+  "bbox_px": [
+   680.4,
+   1435.6,
+   999.0,
+   1473.4
+  ],
+  "question_candidates": [
+   "engineers"
+  ],
+  "passage_candidates": [
+   "american",
+   "amiens defense line",
+   "marcelcave",
+   "bois des tailloux",
+   "warfusee abancourt",
+   "amiens",
+   "british",
+   "germans",
+   "engineers",
+   "heavy"
+  ]
+ },
+ {
+  "event_id": "NC-WW1-031",
+  "level": 3,
+  "matched_from": "passage",
+  "candidate": "french",
+  "ocr_text": "2d Division with French Fourth Army, Oct. 2-10, 1918",
+  "similarity": 0.9,
+  "ocr_conf": 1,
+  "bbox_px": [
+   4.1,
+   23.5,
+   1364.3,
+   101.4
+  ],
+  "question_candidates": [
+   "infantry brigade s"
+  ],
+  "passage_candidates": [
+   "infantry brigade",
+   "french",
+   "germans",
+   "hill",
+   "medeah farm"
+  ]
+ },
+ {
+  "event_id": "NC-WW1-032",
+  "level": 1,
+  "matched_from": "passage",
+  "candidate": "notre dame des champs",
+  "ocr_text": "Notre Dame des Champs Ridge",
+  "similarity": 0.9,
+  "ocr_conf": 1,
+  "bbox_px": [
+   -6.9,
+   1654.1,
+   382.2,
+   1819.3
+  ],
+  "question_candidates": [],
+  "passage_candidates": [
+   "st hilaire",
+   "notre dame des champs",
+   "french",
+   "german",
+   "essen hook",
+   "germans"
+  ]
+ },
+ {
+  "event_id": "NC-WW1-034",
+  "level": 3,
+  "matched_from": null,
+  "question_candidates": [
+   "private bart"
+  ],
+  "passage_candidates": [
+   "private bart of the infantry brigade",
+   "medeah farm",
+   "german"
+  ]
+ },
+ {
+  "event_id": "NC-WW1-036",
+  "level": 1,
+  "matched_from": "passage",
+  "candidate": "st juvin",
+  "ocr_text": "Ground Gained Vicinity St. Juvin, October 10-31, 1918",
+  "similarity": 0.9,
+  "ocr_conf": 1,
+  "bbox_px": [
+   39.7,
+   21.0,
+   1560.7,
+   89.0
+  ],
+  "question_candidates": [
+   "division"
+  ],
+  "passage_candidates": [
+   "french fourth army",
+   "army",
+   "corps",
+   "divisions",
+   "st juvin",
+   "division",
+   "hindenburg line",
+   "some",
+   "lairesse"
+  ]
+ },
+ {
+  "event_id": "NC-WW1-040",
+  "level": 1,
+  "matched_from": "passage",
+  "candidate": "champigneulle",
+  "ocr_text": ") Champigneulle",
+  "similarity": 1.0,
+  "ocr_conf": 1,
+  "bbox_px": [
+   650.8,
+   417.6,
+   898.2,
+   462.6
+  ],
+  "question_candidates": [
+   "hindenburg line"
+  ],
+  "passage_candidates": [
+   "division",
+   "cote de chatillon",
+   "divisions",
+   "champigneulle",
+   "st juvin",
+   "german",
+   "bois de bourgogne",
+   "bois des loges",
+   "hindenburg line",
+   "bellejoyeuse farm"
+  ]
+ },
+ {
+  "event_id": "NC-WW1-041",
+  "level": 1,
+  "matched_from": "question",
+  "candidate": "american",
+  "ocr_text": "American division during the war.",
+  "similarity": 0.9,
+  "ocr_conf": 1,
+  "bbox_px": [
+   23.6,
+   1192.8,
+   613.9,
+   1236.0
+  ],
+  "question_candidates": [
+   "american"
+  ],
+  "passage_candidates": [
+   "american",
+   "german",
+   "cantigny",
+   "americans",
+   "germans",
+   "infantry",
+   "allies",
+   "france",
+   "french",
+   "chemin des dames"
+  ]
+ },
+ {
+  "event_id": "NC-WW1-042",
+  "level": 2,
+  "matched_from": "question",
+  "candidate": "cantigny",
+  "ocr_text": "Cantigny<",
+  "similarity": 1.0,
+  "ocr_conf": 1,
+  "bbox_px": [
+   435.7,
+   523.5,
+   613.9,
+   570.7
+  ],
+  "question_candidates": [
+   "american",
+   "cantigny"
+  ],
+  "passage_candidates": [
+   "american",
+   "german",
+   "cantigny",
+   "americans",
+   "germans",
+   "infantry",
+   "allies",
+   "france",
+   "french",
+   "chemin des dames"
+  ]
+ },
+ {
+  "event_id": "NC-WW1-043",
+  "level": 3,
+  "matched_from": "question",
+  "candidate": "german",
+  "ocr_text": "German 10thInfantryDivision",
+  "similarity": 0.9,
+  "ocr_conf": 1,
+  "bbox_px": [
+   8.8,
+   246.2,
+   532.9,
+   676.7
+  ],
+  "question_candidates": [
+   "german"
+  ],
+  "passage_candidates": [
+   "german",
+   "division",
+   "american",
+   "mezy",
+   "another",
+   "americans",
+   "mont st pere"
+  ]
+ },
+ {
+  "event_id": "NC-WW1-046",
+  "level": 1,
+  "matched_from": "passage",
+  "candidate": "crezancy",
+  "ocr_text": "Crézancy,",
+  "similarity": 1.0,
+  "ocr_conf": 1,
+  "bbox_px": [
+   587.0,
+   1002.5,
+   788.5,
+   1040.6
+  ],
+  "question_candidates": [
+   "germans"
+  ],
+  "passage_candidates": [
+   "soon",
+   "crezancy",
+   "mezy",
+   "germans",
+   "surmelin creek"
+  ]
+ },
+ {
+  "event_id": "NC-WW1-048",
+  "level": 1,
+  "matched_from": "passage",
+  "candidate": "chevieres",
+  "ocr_text": "•Chevières",
+  "similarity": 1.0,
+  "ocr_conf": 1,
+  "bbox_px": [
+   1182.3,
+   969.2,
+   1333.1,
+   1008.3
+  ],
+  "question_candidates": [
+   "division"
+  ],
+  "passage_candidates": [
+   "continue",
+   "chevieres",
+   "division",
+   "beyond",
+   "grandpre",
+   "divisions",
+   "most",
+   "hindenburg line"
+  ]
+ },
+ {
+  "event_id": "NC-WW1-049",
+  "level": 2,
+  "matched_from": "passage",
+  "candidate": "chevieres",
+  "ocr_text": "•Chevières",
+  "similarity": 1.0,
+  "ocr_conf": 1,
+  "bbox_px": [
+   1182.3,
+   969.2,
+   1333.1,
+   1008.3
+  ],
+  "question_candidates": [
+   "division"
+  ],
+  "passage_candidates": [
+   "continue",
+   "chevieres",
+   "division",
+   "beyond",
+   "grandpre",
+   "divisions",
+   "most",
+   "hindenburg line"
+  ]
+ },
+ {
+  "event_id": "NC-WW1-052",
+  "level": 1,
+  "matched_from": "question",
+  "candidate": "dricourt",
+  "ocr_text": "Dricourt",
+  "similarity": 1.0,
+  "ocr_conf": 1,
+  "bbox_px": [
+   287.9,
+   1372.6,
+   428.7,
+   1406.9
+  ],
+  "question_candidates": [
+   "along",
+   "dricourt"
+  ],
+  "passage_candidates": [
+   "germans",
+   "division",
+   "considerable",
+   "machault",
+   "dricourt",
+   "vaux champagne",
+   "aisne river"
+  ]
+ },
+ {
+  "event_id": "NC-WW1-054",
+  "level": 1,
+  "matched_from": "question",
+  "candidate": "division",
+  "ocr_text": "42d Division in Champagne-Marne Defensive, July 15-18, 1918",
+  "similarity": 0.9,
+  "ocr_conf": 1,
+  "bbox_px": [
+   98.9,
+   29.7,
+   1542.8,
+   94.0
+  ],
+  "question_candidates": [
+   "division"
+  ],
+  "passage_candidates": [
+   "division",
+   "st hilaire le grand",
+   "souain"
+  ]
+ },
+ {
+  "event_id": "NC-WW1-059",
+  "level": 1,
+  "matched_from": "question",
+  "candidate": "division",
+  "ocr_text": "1st Division",
+  "similarity": 0.9,
+  "ocr_conf": 1,
+  "bbox_px": [
+   548.2,
+   1124.7,
+   846.5,
+   1181.8
+  ],
+  "question_candidates": [
+   "division"
+  ],
+  "passage_candidates": [
+   "beauregard farm",
+   "montrefagne",
+   "montrebeau",
+   "division",
+   "exermont",
+   "german",
+   "argonne forest"
+  ]
+ },
+ {
+  "event_id": "NC-WW1-061",
+  "level": 1,
+  "matched_from": "question",
+  "candidate": "division",
+  "ocr_text": "1st Division",
+  "similarity": 0.9,
+  "ocr_conf": 1,
+  "bbox_px": [
+   548.2,
+   1124.7,
+   846.5,
+   1181.8
+  ],
+  "question_candidates": [
+   "division"
+  ],
+  "passage_candidates": [
+   "army",
+   "division",
+   "montrebeau",
+   "supported",
+   "farm des granges",
+   "exermont",
+   "beauregard farm",
+   "montrefagne"
+  ]
+ },
+ {
+  "event_id": "NC2-DS-001",
+  "level": 1,
+  "matched_from": "passage",
+  "candidate": "tower",
+  "ocr_text": "Towèr",
+  "similarity": 1.0,
+  "ocr_conf": 1,
+  "bbox_px": [
+   3401.7,
+   1675.2,
+   3475.3,
+   1704.2
+  ],
+  "question_candidates": [],
+  "passage_candidates": [
+   "lord s",
+   "jane",
+   "city",
+   "marke lane",
+   "fish street",
+   "london bridge",
+   "tower",
+   "robinson s",
+   "michell",
+   "sarah",
+   "king s",
+   "pudding lane",
+   "st magnus s church",
+   "michell s",
+   "old swan",
+   "steeleyard",
+   "everybody",
+   "steele yard",
+   "elborough",
+   "white hall",
+   "kings",
+   "chappell",
+   "king",
+   "duke of yorke",
+   "majesty",
+   "lord mayor",
+   "duke of york",
+   "lord arlington"
+  ]
+ },
+ {
+  "event_id": "NC2-DS-002",
+  "level": 2,
+  "matched_from": "question",
+  "candidate": "tower",
+  "ocr_text": "Towèr",
+  "similarity": 1.0,
+  "ocr_conf": 1,
+  "bbox_px": [
+   3401.7,
+   1675.2,
+   3475.3,
+   1704.2
+  ],
+  "question_candidates": [
+   "pepys",
+   "tower"
+  ],
+  "passage_candidates": [
+   "lord s",
+   "jane",
+   "city",
+   "marke lane",
+   "fish street",
+   "london bridge",
+   "tower",
+   "robinson s",
+   "michell",
+   "sarah",
+   "king s",
+   "pudding lane",
+   "st magnus s church",
+   "michell s",
+   "old swan",
+   "steeleyard",
+   "everybody",
+   "steele yard",
+   "elborough",
+   "white hall",
+   "kings",
+   "chappell",
+   "king",
+   "duke of yorke",
+   "majesty",
+   "lord mayor",
+   "duke of york",
+   "lord arlington"
+  ]
+ },
+ {
+  "event_id": "NC2-DS-004",
+  "level": 2,
+  "matched_from": "passage",
+  "candidate": "lord",
+  "ocr_text": "Iurudiction of the Lord Má,",
+  "similarity": 0.9,
+  "ocr_conf": 1,
+  "bbox_px": [
+   3386.0,
+   477.8,
+   3962.0,
+   516.0
+  ],
+  "question_candidates": [
+   "pepys s"
+  ],
+  "passage_candidates": [
+   "hewer s",
+   "barkeing church",
+   "l2350",
+   "newer",
+   "jane",
+   "proundy s",
+   "woolwich",
+   "lord",
+   "city",
+   "french",
+   "shelden s",
+   "deptford",
+   "office",
+   "king s",
+   "pen",
+   "marke lane",
+   "barking church",
+   "barking",
+   "pen s",
+   "sunday s",
+   "young",
+   "whistler",
+   "fanchurch streete",
+   "gracious streete",
+   "lumbard streete",
+   "exchange",
+   "thomas gresham s",
+   "moorefields",
+   "thence",
+   "cheapside"
+  ]
+ },
+ {
+  "event_id": "NC2-DS-005",
+  "level": 2,
+  "matched_from": "passage",
+  "candidate": "tower",
+  "ocr_text": "Towèr",
+  "similarity": 1.0,
+  "ocr_conf": 1,
+  "bbox_px": [
+   3401.7,
+   1675.2,
+   3475.3,
+   1704.2
+  ],
+  "question_candidates": [
+   "evelyn",
+   "exchange"
+  ],
+  "passage_candidates": [
+   "whitehall",
+   "london bridge",
+   "fleet",
+   "ludgate",
+   "st paul s",
+   "cheapside",
+   "exchange",
+   "bishops gate",
+   "aldersgate",
+   "moorfields",
+   "cornhill",
+   "majesty",
+   "tower",
+   "white tower"
+  ]
+ },
+ {
+  "event_id": "NC2-DS-006",
+  "level": 1,
+  "matched_from": null,
+  "question_candidates": [],
+  "passage_candidates": [
+   "mahlon d",
+   "ogden",
+   "ogden s",
+   "several",
+   "yet",
+   "next"
+  ]
+ },
+ {
+  "event_id": "NC2-DS-007",
+  "level": 1,
+  "matched_from": "passage",
+  "candidate": "mahlon ogden",
+  "ocr_text": "MALINOGDEN",
+  "similarity": 0.818,
+  "ocr_conf": 1,
+  "bbox_px": [
+   2910.4,
+   1596.4,
+   3015.5,
+   1617.2
+  ],
+  "question_candidates": [],
+  "passage_candidates": [
+   "besides",
+   "water works",
+   "north division",
+   "within",
+   "historical hall",
+   "robert collyer",
+   "rev",
+   "chamberlain",
+   "lincoln park",
+   "mahlon ogden"
+  ]
+ },
+ {
+  "event_id": "NC2-DS-008",
+  "level": 1,
+  "matched_from": "passage",
+  "candidate": "mahlon ogden",
+  "ocr_text": "MALINOGDEN",
+  "similarity": 0.818,
+  "ocr_conf": 1,
+  "bbox_px": [
+   2910.4,
+   1596.4,
+   3015.5,
+   1617.2
+  ],
+  "question_candidates": [],
+  "passage_candidates": [
+   "besides",
+   "water works",
+   "north division",
+   "within",
+   "historical hall",
+   "robert collyer",
+   "rev",
+   "chamberlain",
+   "lincoln park",
+   "mahlon ogden"
+  ]
+ },
+ {
+  "event_id": "NC2-DS-009",
+  "level": 1,
+  "matched_from": null,
+  "question_candidates": [],
+  "passage_candidates": [
+   "west",
+   "south divisions",
+   "north division",
+   "water works",
+   "court house"
+  ]
+ },
+ {
+  "event_id": "NC2-DS-010",
+  "level": 1,
+  "matched_from": "passage",
+  "candidate": "wabash",
+  "ocr_text": "WABASH",
+  "similarity": 1.0,
+  "ocr_conf": 1,
+  "bbox_px": [
+   723.3,
+   1777.1,
+   828.3,
+   1797.9
+  ],
+  "question_candidates": [
+   "along"
+  ],
+  "passage_candidates": [
+   "post office",
+   "bigelow house",
+   "honore block",
+   "mcvicker s",
+   "tribune",
+   "book sellers row",
+   "potter palmer s",
+   "massachusetts",
+   "field",
+   "leiter",
+   "wabash",
+   "michigan avenues",
+   "presbyterian churches",
+   "trinity",
+   "episcopal",
+   "church",
+   "terrace row",
+   "governor bross",
+   "jonathan y",
+   "scammon",
+   "griggs",
+   "finally",
+   "congress street",
+   "harrison street"
+  ]
+ },
+ {
+  "event_id": "NC2-DS-011",
+  "level": 3,
+  "matched_from": "passage",
+  "candidate": "koven",
+  "ocr_text": "KOVEN",
+  "similarity": 1.0,
+  "ocr_conf": 1,
+  "bbox_px": [
+   2063.6,
+   995.7,
+   2106.0,
+   1196.7
+  ],
+  "question_candidates": [],
+  "passage_candidates": [
+   "yet",
+   "chicago s",
+   "koven",
+   "jefferson streets"
+  ]
+ },
+ {
+  "event_id": "NC2-DS-012",
+  "level": 3,
+  "matched_from": null,
+  "question_candidates": [
+   "west division"
+  ],
+  "passage_candidates": [
+   "fire department",
+   "kamtschatka",
+   "west division",
+   "marshal",
+   "jefferson street"
+  ]
+ },
+ {
+  "event_id": "NC2-DS-013",
+  "level": 3,
+  "matched_from": null,
+  "question_candidates": [],
+  "passage_candidates": [
+   "van buren street",
+   "fire department",
+   "michigan southern depot",
+   "pacific hotel",
+   "lakeside publishing company",
+   "dearborn street",
+   "post office",
+   "would"
+  ]
+ },
+ {
+  "event_id": "NC2-DS-014",
+  "level": 3,
+  "matched_from": "passage",
+  "candidate": "adams",
+  "ocr_text": "ADAMS",
+  "similarity": 1.0,
+  "ocr_conf": 1,
+  "bbox_px": [
+   3464.2,
+   299.2,
+   3542.3,
+   549.2
+  ],
+  "question_candidates": [],
+  "passage_candidates": [
+   "south clinton",
+   "van buren",
+   "adams",
+   "clinton",
+   "canal",
+   "murray nelson s",
+   "chapin",
+   "foss"
+  ]
+ },
+ {
+  "event_id": "NC2-DS-015",
+  "level": 3,
+  "matched_from": "passage",
+  "candidate": "adams",
+  "ocr_text": "ADAMS",
+  "similarity": 1.0,
+  "ocr_conf": 1,
+  "bbox_px": [
+   3464.2,
+   299.2,
+   3542.3,
+   549.2
+  ],
+  "question_candidates": [],
+  "passage_candidates": [
+   "south clinton",
+   "van buren",
+   "adams",
+   "clinton",
+   "canal",
+   "murray nelson s",
+   "chapin",
+   "foss"
+  ]
+ },
+ {
+  "event_id": "NC2-DS-016",
+  "level": 1,
+  "matched_from": null,
+  "question_candidates": [],
+  "passage_candidates": [
+   "alas",
+   "chamber of commerce",
+   "soon the court house"
+  ]
+ },
+ {
+  "event_id": "NC2-DS-017",
+  "level": 1,
+  "matched_from": "passage",
+  "candidate": "union depot",
+  "ocr_text": "UNION DEPOT.",
+  "similarity": 1.0,
+  "ocr_conf": 1,
+  "bbox_px": [
+   1279.3,
+   289.4,
+   1716.6,
+   360.4
+  ],
+  "question_candidates": [],
+  "passage_candidates": [
+   "court house",
+   "hooley s opera house",
+   "times",
+   "crosby s",
+   "opera house",
+   "pursuing",
+   "randolph street",
+   "union depot",
+   "sherman house",
+   "tremont house",
+   "randolph",
+   "lake streets"
+  ]
+ },
+ {
+  "event_id": "NC2-DS-018",
+  "level": 1,
+  "matched_from": "passage",
+  "candidate": "michigan avenues",
+  "ocr_text": "MICHIGAN AVE.",
+  "similarity": 0.857,
+  "ocr_conf": 1,
+  "bbox_px": [
+   406.8,
+   2195.4,
+   481.3,
+   2527.4
+  ],
+  "question_candidates": [],
+  "passage_candidates": [
+   "post office",
+   "bigelow house",
+   "honore block",
+   "mcvicker s",
+   "tribune",
+   "book sellers row",
+   "potter palmer s",
+   "massachusetts",
+   "field",
+   "leiter",
+   "wabash",
+   "michigan avenues",
+   "presbyterian churches",
+   "trinity",
+   "episcopal",
+   "church",
+   "terrace row",
+   "governor bross",
+   "jonathan y",
+   "scammon",
+   "griggs",
+   "finally",
+   "congress street",
+   "harrison street"
+  ]
+ },
+ {
+  "event_id": "NC2-DS-019",
+  "level": 3,
+  "matched_from": "passage",
+  "candidate": "washington",
+  "ocr_text": "WASHINGTON",
+  "similarity": 1.0,
+  "ocr_conf": 1,
+  "bbox_px": [
+   1777.0,
+   1008.1,
+   1900.7,
+   1500.1
+  ],
+  "question_candidates": [
+   "field",
+   "leiter s"
+  ],
+  "passage_candidates": [
+   "field",
+   "leiter s",
+   "state",
+   "washington",
+   "harrison",
+   "north division",
+   "fourth",
+   "wabash",
+   "sheridan s",
+   "methodist church",
+   "michigan",
+   "terrace",
+   "hon",
+   "scammon",
+   "congress"
+  ]
+ },
+ {
+  "event_id": "NC2-DS-021",
+  "level": 1,
+  "matched_from": null,
+  "question_candidates": [],
+  "passage_candidates": [
+   "pearl street",
+   "high street",
+   "oliver street",
+   "fort hill"
+  ]
+ },
+ {
+  "event_id": "NC2-DS-022",
+  "level": 3,
+  "matched_from": null,
+  "question_candidates": [
+   "along"
+  ],
+  "passage_candidates": [
+   "northward",
+   "milk street",
+   "old south church",
+   "washington street",
+   "oliver street",
+   "united states",
+   "devonshire street",
+   "yet"
+  ]
+ },
+ {
+  "event_id": "NC2-DS-023",
+  "level": 1,
+  "matched_from": "passage",
+  "candidate": "kingston",
+  "ocr_text": "KINGSTON I ST.",
+  "similarity": 0.9,
+  "ocr_conf": 1,
+  "bbox_px": [
+   237.4,
+   1761.5,
+   458.4,
+   1828.2
+  ],
+  "question_candidates": [],
+  "passage_candidates": [
+   "little",
+   "north end",
+   "milk street",
+   "benjamin franklin",
+   "edward everett",
+   "daniel webster s",
+   "gov",
+   "winthrop s",
+   "widow tuthill s",
+   "plymouth rock",
+   "old south",
+   "chauncey",
+   "kingston",
+   "bedford streets",
+   "washington street",
+   "broad street",
+   "state street",
+   "faneuil hall"
+  ]
+ },
+ {
+  "event_id": "NC2-DS-024",
+  "level": 3,
+  "matched_from": "passage",
+  "candidate": "german",
+  "ocr_text": "GERMAN",
+  "similarity": 1.0,
+  "ocr_conf": 1,
+  "bbox_px": [
+   736.7,
+   497.9,
+   839.4,
+   515.7
+  ],
+  "question_candidates": [],
+  "passage_candidates": [
+   "john e",
+   "hurst",
+   "hopkins place",
+   "german",
+   "washington",
+   "wilmington",
+   "philadelphia",
+   "new york",
+   "baltimore",
+   "calvert",
+   "custom house",
+   "baltimore sun",
+   "baltimore american",
+   "charles",
+   "lexington",
+   "lombard",
+   "light",
+   "st paul",
+   "howard",
+   "jones falls",
+   "basin"
+  ]
+ },
+ {
+  "event_id": "NC2-DS-026",
+  "level": 1,
+  "matched_from": "question",
+  "candidate": "fayette",
+  "ocr_text": "FAYETTE-STR",
+  "similarity": 0.9,
+  "ocr_conf": 1,
+  "bbox_px": [
+   598.3,
+   214.3,
+   790.3,
+   234.4
+  ],
+  "question_candidates": [
+   "calvert",
+   "fayette"
+  ],
+  "passage_candidates": [
+   "court house",
+   "calvert",
+   "fayette",
+   "western union",
+   "baltimore",
+   "ohio r",
+   "carrollton hotel",
+   "baltimore herald",
+   "custom house",
+   "providence",
+   "iroquois theatre",
+   "chicago"
+  ]
+ },
+ {
+  "event_id": "NC2-DS-027",
+  "level": 3,
+  "matched_from": "passage",
+  "candidate": "jones falls",
+  "ocr_text": "JOÑES FALLS.",
+  "similarity": 1.0,
+  "ocr_conf": 1,
+  "bbox_px": [
+   2124.6,
+   972.9,
+   2199.8,
+   1199.3
+  ],
+  "question_candidates": [],
+  "passage_candidates": [
+   "jones falls",
+   "harbor basin",
+   "hopkins place",
+   "west lexington",
+   "sunday s",
+   "basin",
+   "jones creek"
+  ]
+ },
+ {
+  "event_id": "NC2-DS-028",
+  "level": 1,
+  "matched_from": "passage",
+  "candidate": "jones falls",
+  "ocr_text": "JOÑES FALLS.",
+  "similarity": 1.0,
+  "ocr_conf": 1,
+  "bbox_px": [
+   2124.6,
+   972.9,
+   2199.8,
+   1199.3
+  ],
+  "question_candidates": [],
+  "passage_candidates": [
+   "pratt st",
+   "fayette st",
+   "harbor basin",
+   "jones falls"
+  ]
+ },
+ {
+  "event_id": "NC2-DS-029",
+  "level": 1,
+  "matched_from": "passage",
+  "candidate": "jones falls",
+  "ocr_text": "JOÑES FALLS.",
+  "similarity": 1.0,
+  "ocr_conf": 1,
+  "bbox_px": [
+   2124.6,
+   972.9,
+   2199.8,
+   1199.3
+  ],
+  "question_candidates": [],
+  "passage_candidates": [
+   "pratt st",
+   "fayette st",
+   "harbor basin",
+   "jones falls"
+  ]
+ },
+ {
+  "event_id": "NC2-DS-030",
+  "level": 1,
+  "matched_from": "passage",
+  "candidate": "woodstock",
+  "ocr_text": "•Woodstock",
+  "similarity": 1.0,
+  "ocr_conf": 1,
+  "bbox_px": [
+   866.2,
+   1048.9,
+   1013.7,
+   1078.7
+  ],
+  "question_candidates": [],
+  "passage_candidates": [
+   "woodstock",
+   "south carolina railway",
+   "charleston",
+   "broad",
+   "meeting",
+   "savannah railway",
+   "rantowle s creek"
+  ]
+ },
+ {
+  "event_id": "NC2-DS-031",
+  "level": 3,
+  "matched_from": "passage",
+  "candidate": "woodstock",
+  "ocr_text": "•Woodstock",
+  "similarity": 1.0,
+  "ocr_conf": 1,
+  "bbox_px": [
+   866.2,
+   1048.9,
+   1013.7,
+   1078.7
+  ],
+  "question_candidates": [],
+  "passage_candidates": [
+   "woodstock",
+   "south carolina railway",
+   "charleston",
+   "broad",
+   "meeting",
+   "savannah railway",
+   "rantowle s creek"
+  ]
+ },
+ {
+  "event_id": "NC2-DS-032",
+  "level": 1,
+  "matched_from": "passage",
+  "candidate": "summerville",
+  "ocr_text": "→Summepville",
+  "similarity": 0.909,
+  "ocr_conf": 1,
+  "bbox_px": [
+   584.7,
+   822.9,
+   745.9,
+   867.1
+  ],
+  "question_candidates": [],
+  "passage_candidates": [
+   "summerville",
+   "charleston",
+   "south carolina railway",
+   "others"
+  ]
+ },
+ {
+  "event_id": "NC2-DS-033",
+  "level": 1,
+  "matched_from": null,
+  "question_candidates": [
+   "otranto"
+  ],
+  "passage_candidates": [
+   "similar",
+   "otranto",
+   "charleston",
+   "fig",
+   "st james s",
+   "though",
+   "both"
+  ]
+ },
+ {
+  "event_id": "NC2-DS-034",
+  "level": 1,
+  "matched_from": "passage",
+  "candidate": "washington",
+  "ocr_text": "WASHINOTON",
+  "similarity": 0.9,
+  "ocr_conf": 1,
+  "bbox_px": [
+   2534.6,
+   1865.2,
+   2568.2,
+   1969.1
+  ],
+  "question_candidates": [
+   "hampstead mall"
+  ],
+  "passage_candidates": [
+   "tents",
+   "washington",
+   "marion square",
+   "hampstead mall",
+   "washington square",
+   "vii"
+  ]
+ },
+ {
+  "event_id": "NC2-DS-035",
+  "level": 3,
+  "matched_from": "passage",
+  "candidate": "cooper",
+  "ocr_text": "COOPER",
+  "similarity": 1.0,
+  "ocr_conf": 1,
+  "bbox_px": [
+   1747.1,
+   1123.9,
+   1817.2,
+   1170.3
+  ],
+  "question_candidates": [
+   "along"
+  ],
+  "passage_candidates": [
+   "cooper",
+   "ashley rivers",
+   "charleston",
+   "earle sloan",
+   "calhoun",
+   "king",
+   "cooper river",
+   "fig",
+   "market",
+   "meeting"
+  ]
+ },
+ {
+  "event_id": "NC2-DS-036",
+  "level": 3,
+  "matched_from": "passage",
+  "candidate": "queen",
+  "ocr_text": "QUEEN",
+  "similarity": 1.0,
+  "ocr_conf": 1,
+  "bbox_px": [
+   2179.8,
+   2659.1,
+   2244.6,
+   2690.6
+  ],
+  "question_candidates": [],
+  "passage_candidates": [
+   "charleston",
+   "market",
+   "queen",
+   "mazyck",
+   "franklin",
+   "magazine",
+   "south carolina medical college",
+   "much",
+   "all",
+   "roper hospital",
+   "beaufain",
+   "xii"
+  ]
+ },
+ {
+  "event_id": "NC2-DS-037",
+  "level": 3,
+  "matched_from": "passage",
+  "candidate": "king",
+  "ocr_text": "KING",
+  "similarity": 1.0,
+  "ocr_conf": 1,
+  "bbox_px": [
+   2269.4,
+   2870.5,
+   2294.5,
+   2919.4
+  ],
+  "question_candidates": [],
+  "passage_candidates": [
+   "doubtless",
+   "king",
+   "broad",
+   "marion square",
+   "quaker cemetery",
+   "queen",
+   "market",
+   "victoria hotel",
+   "academy of music"
+  ]
+ },
+ {
+  "event_id": "NC2-DS-038",
+  "level": 1,
+  "matched_from": "question",
+  "candidate": "charleston",
+  "ocr_text": "CHARLESTON FARTHQUAKE",
+  "similarity": 0.9,
+  "ocr_conf": 1,
+  "bbox_px": [
+   214.3,
+   2749.0,
+   797.0,
+   2791.4
+  ],
+  "question_candidates": [
+   "south",
+   "charleston"
+  ],
+  "passage_candidates": [
+   "augusta",
+   "georgia",
+   "many",
+   "charleston",
+   "every",
+   "south"
+  ]
+ },
+ {
+  "event_id": "NC2-DS-039",
+  "level": 1,
+  "matched_from": null,
+  "question_candidates": [
+   "united states"
+  ],
+  "passage_candidates": [
+   "boston",
+   "atlantic",
+   "maine",
+   "new hampshire",
+   "state",
+   "vermont",
+   "st johnsbury",
+   "burlington",
+   "quebec",
+   "new york state",
+   "lake george",
+   "lake placid",
+   "blue mountain lake",
+   "adirondacks",
+   "ontario",
+   "london",
+   "sarnia",
+   "michigan",
+   "manistee",
+   "lake michigan",
+   "crossing",
+   "green bay",
+   "wisconsin",
+   "milwaukee",
+   "crosse",
+   "mississippi",
+   "united states",
+   "prairie du chien",
+   "iowa",
+   "dubuque"
+  ]
+ },
+ {
+  "event_id": "NC2-DS-040",
+  "level": 1,
+  "matched_from": "passage",
+  "candidate": "telok betong",
+  "ocr_text": "Telok Betong",
+  "similarity": 1.0,
+  "ocr_conf": 1,
+  "bbox_px": [
+   1978.6,
+   936.6,
+   2066.4,
+   1183.0
+  ],
+  "question_candidates": [
+   "off",
+   "government",
+   "berouw"
+  ],
+  "passage_candidates": [
+   "dutch",
+   "marie",
+   "telok betong",
+   "government",
+   "berouw"
+  ]
+ },
+ {
+  "event_id": "NC2-DS-041",
+  "level": 3,
+  "matched_from": "question",
+  "candidate": "loudon",
+  "ocr_text": "bourse of 9.9.Loudon..",
+  "similarity": 0.9,
+  "ocr_conf": 1,
+  "bbox_px": [
+   649.7,
+   2333.8,
+   712.2,
+   2735.6
+  ],
+  "question_candidates": [
+   "loudon"
+  ],
+  "passage_candidates": [
+   "loudon",
+   "bay of lampong",
+   "strait of lagoendie",
+   "krakatoa",
+   "anjer",
+   "sebesi"
+  ]
+ },
+ {
+  "event_id": "NC2-DS-042",
+  "level": 1,
+  "matched_from": "question",
+  "candidate": "java",
+  "ocr_text": "JAVA",
+  "similarity": 1.0,
+  "ocr_conf": 1,
+  "bbox_px": [
+   2151.0,
+   2213.2,
+   2213.6,
+   2481.1
+  ],
+  "question_candidates": [
+   "java"
+  ],
+  "passage_candidates": [
+   "batavia",
+   "java",
+   "tyringin",
+   "krakatoa",
+   "telok betong",
+   "lampong bay",
+   "sumatra",
+   "english"
+  ]
+ },
+ {
+  "event_id": "NC2-DS-043",
+  "level": 1,
+  "matched_from": "passage",
+  "candidate": "anjer",
+  "ocr_text": "Anjer",
+  "similarity": 1.0,
+  "ocr_conf": 1,
+  "bbox_px": [
+   2744.6,
+   1715.3,
+   2813.8,
+   1744.4
+  ],
+  "question_candidates": [
+   "chinese camp"
+  ],
+  "passage_candidates": [
+   "chinese camp",
+   "merak",
+   "anjer",
+   "strait of sunda"
+  ]
+ },
+ {
+  "event_id": "NC2-DS-044",
+  "level": 1,
+  "matched_from": "passage",
+  "candidate": "sirik",
+  "ocr_text": "Sirik",
+  "similarity": 1.0,
+  "ocr_conf": 1,
+  "bbox_px": [
+   2560.0,
+   1737.7,
+   2613.5,
+   1762.2
+  ],
+  "question_candidates": [],
+  "passage_candidates": [
+   "sirik",
+   "anjer",
+   "telok betong",
+   "sumatra",
+   "batavia"
+  ]
+ },
+ {
+  "event_id": "NC2-DS-045",
+  "level": 1,
+  "matched_from": "passage",
+  "candidate": "sirik",
+  "ocr_text": "Sirik",
+  "similarity": 1.0,
+  "ocr_conf": 1,
+  "bbox_px": [
+   2560.0,
+   1737.7,
+   2613.5,
+   1762.2
+  ],
+  "question_candidates": [],
+  "passage_candidates": [
+   "sirik",
+   "anjer",
+   "telok betong",
+   "sumatra",
+   "batavia"
+  ]
+ },
+ {
+  "event_id": "NC2-DS-046",
+  "level": 3,
+  "matched_from": "passage",
+  "candidate": "krakatoa",
+  "ocr_text": "KRAKATOA",
+  "similarity": 1.0,
+  "ocr_conf": 1,
+  "bbox_px": [
+   476.4,
+   1877.5,
+   675.2,
+   1966.3
+  ],
+  "question_candidates": [
+   "loudon"
+  ],
+  "passage_candidates": [
+   "loudon",
+   "bay of lampong",
+   "strait of lagoendie",
+   "krakatoa",
+   "anjer",
+   "sebesi"
+  ]
+ },
+ {
+  "event_id": "NC2-DS-047",
+  "level": 3,
+  "matched_from": "passage",
+  "candidate": "thames street",
+  "ocr_text": "Thames Street",
+  "similarity": 1.0,
+  "ocr_conf": 1,
+  "bbox_px": [
+   3017.6,
+   1880.3,
+   3162.8,
+   1907.6
+  ],
+  "question_candidates": [
+   "pepys"
+  ],
+  "passage_candidates": [
+   "cocke",
+   "creed",
+   "paul s",
+   "watlingstreet",
+   "lord mayor",
+   "canningstreet",
+   "king s",
+   "lord",
+   "thames street",
+   "isaake houblon",
+   "dowgate",
+   "wood",
+   "barbary sheldon",
+   "moons",
+   "moone s",
+   "while",
+   "batelier",
+   "woolfe",
+   "stanes",
+   "fish street",
+   "moone",
+   "city",
+   "canning streets",
+   "lumbard streets",
+   "stokes",
+   "paul s wharf",
+   "carcasse",
+   "king",
+   "duke of york",
+   "queenhith"
+  ]
+ },
+ {
+  "event_id": "NC2-DS-048",
+  "level": 3,
+  "matched_from": null,
+  "question_candidates": [],
+  "passage_candidates": [
+   "pearl street",
+   "high street",
+   "oliver street",
+   "fort hill"
+  ]
+ },
+ {
+  "event_id": "NC2-DS-049",
+  "level": 3,
+  "matched_from": "passage",
+  "candidate": "king",
+  "ocr_text": "KING",
+  "similarity": 1.0,
+  "ocr_conf": 1,
+  "bbox_px": [
+   2269.4,
+   2870.5,
+   2294.5,
+   2919.4
+  ],
+  "question_candidates": [],
+  "passage_candidates": [
+   "doubtless",
+   "king",
+   "broad",
+   "marion square",
+   "quaker cemetery",
+   "queen",
+   "market",
+   "victoria hotel",
+   "academy of music"
+  ]
+ },
+ {
+  "event_id": "NC2-DS-050",
+  "level": 3,
+  "matched_from": "passage",
+  "candidate": "cooper",
+  "ocr_text": "COOPER",
+  "similarity": 1.0,
+  "ocr_conf": 1,
+  "bbox_px": [
+   1747.1,
+   1123.9,
+   1817.2,
+   1170.3
+  ],
+  "question_candidates": [
+   "along"
+  ],
+  "passage_candidates": [
+   "cooper",
+   "ashley rivers",
+   "charleston",
+   "earle sloan",
+   "calhoun",
+   "king",
+   "cooper river",
+   "fig",
+   "market",
+   "meeting",
+   "queen",
+   "mazyck",
+   "franklin",
+   "magazine",
+   "south carolina medical college",
+   "roper hospital",
+   "beaufain",
+   "xii"
+  ]
+ },
+ {
+  "event_id": "NC2-DS-051",
+  "level": 3,
+  "matched_from": "passage",
+  "candidate": "adams",
+  "ocr_text": "ADAMS",
+  "similarity": 1.0,
+  "ocr_conf": 1,
+  "bbox_px": [
+   3464.2,
+   299.2,
+   3542.3,
+   549.2
+  ],
+  "question_candidates": [],
+  "passage_candidates": [
+   "south clinton",
+   "van buren",
+   "adams",
+   "clinton",
+   "canal",
+   "murray nelson s",
+   "chapin",
+   "foss"
+  ]
+ },
+ {
+  "event_id": "NC2-DS-052",
+  "level": 2,
+  "matched_from": "passage",
+  "candidate": "bales",
+  "ocr_text": "pales",
+  "similarity": 0.8,
+  "ocr_conf": 1,
+  "bbox_px": [
+   988.9,
+   1472.3,
+   1031.8,
+   1508.3
+  ],
+  "question_candidates": [
+   "otis street"
+  ],
+  "passage_candidates": [
+   "still",
+   "bales",
+   "laughing",
+   "otis street",
+   "beebe s block",
+   "summer street",
+   "winthrop square",
+   "escurial"
+  ]
+ },
+ {
+  "event_id": "NC2-PH-001",
+  "level": 1,
+  "matched_from": "passage",
+  "candidate": "city",
+  "ocr_text": "City",
+  "similarity": 1.0,
+  "ocr_conf": 1,
+  "bbox_px": [
+   1185.8,
+   1354.3,
+   1259.2,
+   1401.9
+  ],
+  "question_candidates": [
+   "plymouth"
+  ],
+  "passage_candidates": [
+   "cholera",
+   "city",
+   "ruse",
+   "north street",
+   "miller",
+   "plymouth"
+  ]
+ },
+ {
+  "event_id": "NC2-PH-002",
+  "level": 1,
+  "matched_from": "passage",
+  "candidate": "city",
+  "ocr_text": "City",
+  "similarity": 1.0,
+  "ocr_conf": 1,
+  "bbox_px": [
+   1185.8,
+   1354.3,
+   1259.2,
+   1401.9
+  ],
+  "question_candidates": [
+   "london"
+  ],
+  "passage_candidates": [
+   "board of health",
+   "ranger of exeter",
+   "woofe",
+   "london",
+   "cholera",
+   "yours",
+   "henry l",
+   "grove",
+   "william kennaway",
+   "esq",
+   "ranger",
+   "exmouth",
+   "city",
+   "order",
+   "council"
+  ]
+ },
+ {
+  "event_id": "NC2-PH-003",
+  "level": 1,
+  "matched_from": "question",
+  "candidate": "city",
+  "ocr_text": "City",
+  "similarity": 1.0,
+  "ocr_conf": 1,
+  "bbox_px": [
+   1185.8,
+   1354.3,
+   1259.2,
+   1401.9
+  ],
+  "question_candidates": [
+   "ward committee",
+   "city"
+  ],
+  "passage_candidates": [
+   "ward committee",
+   "mary arches street",
+   "city"
+  ]
+ },
+ {
+  "event_id": "NC2-PH-004",
+  "level": 1,
+  "matched_from": "passage",
+  "candidate": "shilhay",
+  "ocr_text": "SHILHAY.",
+  "similarity": 1.0,
+  "ocr_conf": 1,
+  "bbox_px": [
+   948.6,
+   2718.0,
+   1192.5,
+   2747.3
+  ],
+  "question_candidates": [],
+  "passage_candidates": [
+   "shilhay",
+   "entirely",
+   "city",
+   "aug",
+   "lion s holt",
+   "st sidwell s",
+   "board of health",
+   "committee",
+   "st sidwell"
+  ]
+ },
+ {
+  "event_id": "NC2-PH-005",
+  "level": 3,
+  "matched_from": "passage",
+  "candidate": "shilhay",
+  "ocr_text": "SHILHAY.",
+  "similarity": 1.0,
+  "ocr_conf": 1,
+  "bbox_px": [
+   948.6,
+   2718.0,
+   1192.5,
+   2747.3
+  ],
+  "question_candidates": [
+   "tucker"
+  ],
+  "passage_candidates": [
+   "board of health",
+   "committees",
+   "tanner",
+   "tucker",
+   "shilhay",
+   "st sidwell s",
+   "pester lane",
+   "st david s",
+   "corporation of the poor",
+   "hilly field",
+   "bartholomew yard",
+   "court",
+   "cholera",
+   "mayor",
+   "patch",
+   "st sidwell"
+  ]
+ },
+ {
+  "event_id": "NC2-PH-007",
+  "level": 1,
+  "matched_from": "passage",
+  "candidate": "plate",
+  "ocr_text": "Plate",
+  "similarity": 1.0,
+  "ocr_conf": 1,
+  "bbox_px": [
+   2679.4,
+   420.5,
+   2798.5,
+   456.9
+  ],
+  "question_candidates": [],
+  "passage_candidates": [
+   "plate",
+   "sketch map of oxford",
+   "table",
+   "jericho",
+   "walton road",
+   "st ebbe s",
+   "gas street",
+   "st aldate s",
+   "st clement s",
+   "church street",
+   "city",
+   "st thomas s",
+   "paradise square"
+  ]
+ },
+ {
+  "event_id": "NC2-PH-008",
+  "level": 1,
+  "matched_from": "passage",
+  "candidate": "plate",
+  "ocr_text": "Plate",
+  "similarity": 1.0,
+  "ocr_conf": 1,
+  "bbox_px": [
+   2679.4,
+   420.5,
+   2798.5,
+   456.9
+  ],
+  "question_candidates": [],
+  "passage_candidates": [
+   "plate",
+   "sketch map of oxford",
+   "table",
+   "jericho",
+   "walton road",
+   "st ebbe s",
+   "gas street",
+   "st aldate s",
+   "st clement s",
+   "church street",
+   "city",
+   "st thomas s",
+   "paradise square"
+  ]
+ },
+ {
+  "event_id": "NC2-PH-009",
+  "level": 1,
+  "matched_from": "passage",
+  "candidate": "plate",
+  "ocr_text": "Plate",
+  "similarity": 1.0,
+  "ocr_conf": 1,
+  "bbox_px": [
+   2679.4,
+   420.5,
+   2798.5,
+   456.9
+  ],
+  "question_candidates": [
+   "out"
+  ],
+  "passage_candidates": [
+   "plate",
+   "sketch map of oxford",
+   "table",
+   "jericho",
+   "walton road",
+   "st ebbe s",
+   "gas street",
+   "st aldate s",
+   "st clement s",
+   "church street",
+   "city",
+   "st thomas s",
+   "paradise square"
+  ]
+ },
+ {
+  "event_id": "NC2-PH-010",
+  "level": 3,
+  "matched_from": "passage",
+  "candidate": "oxford",
+  "ocr_text": "OXFORD.",
+  "similarity": 1.0,
+  "ocr_conf": 1,
+  "bbox_px": [
+   2085.7,
+   693.1,
+   2499.2,
+   767.0
+  ],
+  "question_candidates": [
+   "city"
+  ],
+  "passage_candidates": [
+   "oxford",
+   "cherwell",
+   "isis",
+   "christ church meadow",
+   "oxford canal",
+   "city",
+   "town",
+   "unhappily",
+   "st thomas s",
+   "st ebbe s",
+   "st clement s",
+   "st giles",
+   "cornmarket",
+   "st aldate s",
+   "high street",
+   "queen street",
+   "hoggar",
+   "folly bridge",
+   "carfax"
+  ]
+ },
+ {
+  "event_id": "NC2-PH-011",
+  "level": 3,
+  "matched_from": "passage",
+  "candidate": "plate",
+  "ocr_text": "Plate",
+  "similarity": 1.0,
+  "ocr_conf": 1,
+  "bbox_px": [
+   2679.4,
+   420.5,
+   2798.5,
+   456.9
+  ],
+  "question_candidates": [],
+  "passage_candidates": [
+   "plate",
+   "sketch map of oxford",
+   "table",
+   "jericho",
+   "walton road",
+   "st ebbe s",
+   "gas street",
+   "st aldate s",
+   "st clement s",
+   "church street",
+   "city",
+   "st thomas s",
+   "paradise square"
+  ]
+ },
+ {
+  "event_id": "NC2-PH-013",
+  "level": 1,
+  "matched_from": "passage",
+  "candidate": "cases of cholera",
+  "ocr_text": "Cases of Cholera",
+  "similarity": 1.0,
+  "ocr_conf": 1,
+  "bbox_px": [
+   3256.6,
+   1590.0,
+   3408.4,
+   1608.2
+  ],
+  "question_candidates": [],
+  "passage_candidates": [
+   "cases of cholera",
+   "deaths",
+   "population",
+   "cases",
+   "college",
+   "hall",
+   "infirmary",
+   "city gaol",
+   "county gaol",
+   "cases of choleraic diarrhoea",
+   "st thomas s",
+   "st aldate s",
+   "st ebbe s",
+   "central ward",
+   "gaol",
+   "new hincksey",
+   "city",
+   "all saints"
+  ]
+ },
+ {
+  "event_id": "NC2-PH-014",
+  "level": 1,
+  "matched_from": "passage",
+  "candidate": "st ebbe s",
+  "ocr_text": "ST EBBE'S",
+  "similarity": 1.0,
+  "ocr_conf": 1,
+  "bbox_px": [
+   701.0,
+   899.7,
+   806.0,
+   913.1
+  ],
+  "question_candidates": [],
+  "passage_candidates": [
+   "plate",
+   "sketch map of oxford",
+   "table",
+   "jericho",
+   "walton road",
+   "st ebbe s",
+   "gas street",
+   "st aldate s",
+   "st clement s",
+   "church street",
+   "city",
+   "st thomas s",
+   "paradise square"
+  ]
+ },
+ {
+  "event_id": "NC2-PH-015",
+  "level": 1,
+  "matched_from": "question",
+  "candidate": "st ebbe s",
+  "ocr_text": "ST EBBE'S",
+  "similarity": 1.0,
+  "ocr_conf": 1,
+  "bbox_px": [
+   701.0,
+   899.7,
+   806.0,
+   913.1
+  ],
+  "question_candidates": [
+   "st ebbe s"
+  ],
+  "passage_candidates": [
+   "plate",
+   "sketch map of oxford",
+   "table",
+   "jericho",
+   "walton road",
+   "st ebbe s",
+   "gas street",
+   "st aldate s",
+   "st clement s",
+   "church street",
+   "city",
+   "st thomas s",
+   "paradise square"
+  ]
+ },
+ {
+  "event_id": "NC2-PH-016",
+  "level": 1,
+  "matched_from": "question",
+  "candidate": "oxford",
+  "ocr_text": "POXFORD",
+  "similarity": 0.923,
+  "ocr_conf": 1,
+  "bbox_px": [
+   1938.6,
+   1775.6,
+   2128.4,
+   1829.2
+  ],
+  "question_candidates": [
+   "oxford"
+  ],
+  "passage_candidates": [
+   "iind",
+   "cholera",
+   "disease",
+   "oxford",
+   "map",
+   "woodstock",
+   "besselsleigh",
+   "wantage",
+   "steventon",
+   "hailey",
+   "case",
+   "palmer",
+   "diarrhoea",
+   "abingdon"
+  ]
+ },
+ {
+  "event_id": "NC2-PH-017",
+  "level": 1,
+  "matched_from": "question",
+  "candidate": "oxford",
+  "ocr_text": "POXFORD",
+  "similarity": 0.923,
+  "ocr_conf": 1,
+  "bbox_px": [
+   1938.6,
+   1775.6,
+   2128.4,
+   1829.2
+  ],
+  "question_candidates": [
+   "harriet thomas",
+   "oxford"
+  ],
+  "passage_candidates": [
+   "besselsleigh",
+   "hailey",
+   "both",
+   "case",
+   "harriet thomas",
+   "oxford",
+   "maizey",
+   "cholera",
+   "abingdon",
+   "now",
+   "robert rhymes",
+   "st ebbe s",
+   "maizey s yard",
+   "choleraic",
+   "edwin barr of witney",
+   "witney",
+   "richard plummer"
+  ]
+ },
+ {
+  "event_id": "NC2-PH-018",
+  "level": 1,
+  "matched_from": "passage",
+  "candidate": "abingdon",
+  "ocr_text": "Abingdon.",
+  "similarity": 1.0,
+  "ocr_conf": 1,
+  "bbox_px": [
+   1844.8,
+   2168.6,
+   2025.7,
+   2222.1
+  ],
+  "question_candidates": [
+   "robert rhymes"
+  ],
+  "passage_candidates": [
+   "besselsleigh",
+   "hailey",
+   "both",
+   "case",
+   "harriet thomas",
+   "oxford",
+   "maizey",
+   "cholera",
+   "abingdon",
+   "now",
+   "robert rhymes",
+   "st ebbe s",
+   "maizey s yard",
+   "choleraic",
+   "edwin barr of witney",
+   "witney",
+   "richard plummer"
+  ]
+ },
+ {
+  "event_id": "NC2-PH-019",
+  "level": 1,
+  "matched_from": "passage",
+  "candidate": "garsington",
+  "ocr_text": "Garsington",
+  "similarity": 1.0,
+  "ocr_conf": 1,
+  "bbox_px": [
+   2104.1,
+   2043.0,
+   2299.8,
+   2097.5
+  ],
+  "question_candidates": [
+   "ruffle"
+  ],
+  "passage_candidates": [
+   "garsington",
+   "oxford",
+   "epidemic",
+   "ruffle",
+   "cholera",
+   "disease"
+  ]
+ },
+ {
+  "event_id": "NC2-PH-020",
+  "level": 3,
+  "matched_from": "passage",
+  "candidate": "cholera",
+  "ocr_text": "CHOLERA",
+  "similarity": 1.0,
+  "ocr_conf": 1,
+  "bbox_px": [
+   3149.4,
+   308.1,
+   3720.9,
+   370.6
+  ],
+  "question_candidates": [],
+  "passage_candidates": [
+   "cholera",
+   "blue bell fold",
+   "irish",
+   "leeds",
+   "north",
+   "workhouse"
+  ]
+ },
+ {
+  "event_id": "NC2-PH-021",
+  "level": 1,
+  "matched_from": null,
+  "question_candidates": [],
+  "passage_candidates": [
+   "boot",
+   "shoe yard",
+   "vicar lane",
+   "george s street",
+   "court",
+   "kirkgate",
+   "along",
+   "compare",
+   "briggate"
+  ]
+ },
+ {
+  "event_id": "NC2-PH-022",
+  "level": 3,
+  "matched_from": "passage",
+  "candidate": "holbeck",
+  "ocr_text": "Holbeck",
+  "similarity": 1.0,
+  "ocr_conf": 1,
+  "bbox_px": [
+   1347.8,
+   2347.1,
+   1478.0,
+   2480.6
+  ],
+  "question_candidates": [],
+  "passage_candidates": [
+   "john s place",
+   "holbeck",
+   "again",
+   "board",
+   "mint",
+   "nineveh",
+   "cholera"
+  ]
+ },
+ {
+  "event_id": "NC2-PH-023",
+  "level": 1,
+  "matched_from": "question",
+  "candidate": "holbeck",
+  "ocr_text": "Holbeck",
+  "similarity": 1.0,
+  "ocr_conf": 1,
+  "bbox_px": [
+   1347.8,
+   2347.1,
+   1478.0,
+   2480.6
+  ],
+  "question_candidates": [
+   "along",
+   "folly",
+   "holbeck"
+  ],
+  "passage_candidates": [
+   "burmandtofts",
+   "york road",
+   "bath street",
+   "woodman street",
+   "pomfret lane",
+   "ellerby lane",
+   "little hunslet",
+   "folly",
+   "holbeck",
+   "all"
+  ]
+ },
+ {
+  "event_id": "NC2-PH-024",
+  "level": 2,
+  "matched_from": "passage",
+  "candidate": "st john s",
+  "ocr_text": "S'Johns",
+  "similarity": 0.875,
+  "ocr_conf": 1,
+  "bbox_px": [
+   2289.0,
+   166.9,
+   2407.6,
+   199.2
+  ],
+  "question_candidates": [
+   "along"
+  ],
+  "passage_candidates": [
+   "madrel",
+   "st john s",
+   "usk",
+   "mill green",
+   "bailyglas",
+   "even"
+  ]
+ },
+ {
+  "event_id": "NC2-PH-025",
+  "level": 2,
+  "matched_from": "passage",
+  "candidate": "money court",
+  "ocr_text": "out in Money Court.",
+  "similarity": 0.9,
+  "ocr_conf": 1,
+  "bbox_px": [
+   339.3,
+   3329.0,
+   680.9,
+   3373.5
+  ],
+  "question_candidates": [],
+  "passage_candidates": [
+   "madrel",
+   "bailyglas",
+   "money court"
+  ]
+ },
+ {
+  "event_id": "NC2-PH-026",
+  "level": 1,
+  "matched_from": "passage",
+  "candidate": "money court",
+  "ocr_text": "out in Money Court.",
+  "similarity": 0.9,
+  "ocr_conf": 1,
+  "bbox_px": [
+   339.3,
+   3329.0,
+   680.9,
+   3373.5
+  ],
+  "question_candidates": [],
+  "passage_candidates": [
+   "madrel",
+   "bailyglas",
+   "money court"
+  ]
+ },
+ {
+  "event_id": "NC2-PH-027",
+  "level": 3,
+  "matched_from": "passage",
+  "candidate": "london row",
+  "ocr_text": "LONDON ROW",
+  "similarity": 1.0,
+  "ocr_conf": 1,
+  "bbox_px": [
+   1753.9,
+   1722.3,
+   1898.5,
+   1847.7
+  ],
+  "question_candidates": [
+   "fryer"
+  ],
+  "passage_candidates": [
+   "well street",
+   "fryer",
+   "burnet s",
+   "london row",
+   "black boy"
+  ]
+ },
+ {
+  "event_id": "NC2-PH-028",
+  "level": 2,
+  "matched_from": null,
+  "question_candidates": [],
+  "passage_candidates": [
+   "madrel",
+   "clark",
+   "bailyglas",
+   "board of health"
+  ]
+ },
+ {
+  "event_id": "NC2-PH-033",
+  "level": 1,
+  "matched_from": "passage",
+  "candidate": "jahre",
+  "ocr_text": "Verbreitung der Cholera im Jahre 1832 nach der Zahl der Todesfälle,ber",
+  "similarity": 0.9,
+  "ocr_conf": 1,
+  "bbox_px": [
+   126.8,
+   186.1,
+   1534.3,
+   253.5
+  ],
+  "question_candidates": [
+   "altona"
+  ],
+  "passage_candidates": [
+   "anschaulichkeit",
+   "betrachtung der tafeln",
+   "reincke schen werkes",
+   "wir",
+   "verschontsein",
+   "teile der neustadt",
+   "netz der bieber schen wasserkunst",
+   "gegensatze",
+   "befallensein",
+   "teil der marsch",
+   "teiles der neustadt",
+   "brunnen der bieber schen wasserkunst",
+   "auffallend",
+   "befallensein der an altona",
+   "hamburger vorstadt st pauli",
+   "jahre",
+   "tafel",
+   "reincke"
+  ]
+ },
+ {
+  "event_id": "NC2-PH-035",
+  "level": 2,
+  "matched_from": "passage",
+  "candidate": "kunst",
+  "ocr_text": "Kunst.",
+  "similarity": 1.0,
+  "ocr_conf": 1,
+  "bbox_px": [
+   758.7,
+   1713.1,
+   848.8,
+   1740.7
+  ],
+  "question_candidates": [
+   "alster"
+  ],
+  "passage_candidates": [
+   "wasserversorgung",
+   "stadtteile",
+   "mitte der stadt",
+   "jahrhundert",
+   "wasserkunste",
+   "wasserrader",
+   "damme von der elbe",
+   "alster wasser",
+   "jungfernstieg",
+   "wasserkunst",
+   "grundstucke",
+   "kunst",
+   "graskeller",
+   "alsterwasser",
+   "alster",
+   "fehlen",
+   "sielanlage",
+   "schmutzwasser der nachbarschaft"
+  ]
+ },
+ {
+  "event_id": "NC2-PH-037",
+  "level": 1,
+  "matched_from": "passage",
+  "candidate": "beziehungen",
+  "ocr_text": "• und ihre Beziehungen",
+  "similarity": 0.9,
+  "ocr_conf": 1,
+  "bbox_px": [
+   1280.0,
+   140.7,
+   1902.2,
+   188.0
+  ],
+  "question_candidates": [],
+  "passage_candidates": [
+   "tage",
+   "arbeiter heins",
+   "altstadt am wasser",
+   "hafengegend",
+   "tag",
+   "erkrankungsfalle",
+   "patient",
+   "arbeitsstatte am hafen",
+   "frau",
+   "hafen",
+   "schiffer",
+   "seeleute brot",
+   "fall",
+   "konstabler",
+   "beziehungen",
+   "derselbe",
+   "erscheinungen",
+   "brechdurchfalls",
+   "tagen",
+   "vororte hamm",
+   "borstelmannswege",
+   "interesse",
+   "erkrankungen",
+   "erkrankungsfallen",
+   "im hinblick",
+   "thatsachen",
+   "zweifel",
+   "epidemie",
+   "krankheitsursache"
+  ]
+ },
+ {
+  "event_id": "NC2-PH-038",
+  "level": 2,
+  "matched_from": null,
+  "question_candidates": [],
+  "passage_candidates": [
+   "kurrachee",
+   "indus",
+   "european"
+  ]
+ },
+ {
+  "event_id": "NC2-PH-039",
+  "level": 2,
+  "matched_from": null,
+  "question_candidates": [
+   "along",
+   "persian"
+  ],
+  "passage_candidates": [
+   "persia",
+   "teheran",
+   "royal family",
+   "tabreez"
+  ]
+ },
+ {
+  "event_id": "NC2-PH-040",
+  "level": 2,
+  "matched_from": "passage",
+  "candidate": "ispahan",
+  "ocr_text": "[spahan.)",
+  "similarity": 0.923,
+  "ocr_conf": 1,
+  "bbox_px": [
+   2021.2,
+   555.8,
+   2179.7,
+   587.3
+  ],
+  "question_candidates": [],
+  "passage_candidates": [
+   "tabreez",
+   "ispahan",
+   "baghdad"
+  ]
+ },
+ {
+  "event_id": "NC2-PH-041",
+  "level": 2,
+  "matched_from": "passage",
+  "candidate": "moscow",
+  "ocr_text": "Moscow. September 18!",
+  "similarity": 0.9,
+  "ocr_conf": 1,
+  "bbox_px": [
+   2456.2,
+   705.4,
+   2814.4,
+   744.7
+  ],
+  "question_candidates": [],
+  "passage_candidates": [
+   "european russia",
+   "moscow"
+  ]
+ },
+ {
+  "event_id": "NC2-PH-042",
+  "level": 2,
+  "matched_from": "passage",
+  "candidate": "constantinople",
+  "ocr_text": "22 Constantinople,",
+  "similarity": 0.9,
+  "ocr_conf": 1,
+  "bbox_px": [
+   1961.8,
+   840.4,
+   2239.4,
+   889.8
+  ],
+  "question_candidates": [
+   "bosphorus"
+  ],
+  "passage_candidates": [
+   "while",
+   "russian",
+   "constantinople",
+   "bosphorus",
+   "appearing",
+   "odessa",
+   "danube"
+  ]
+ },
+ {
+  "event_id": "NC2-PH-043",
+  "level": 2,
+  "matched_from": "passage",
+  "candidate": "poland",
+  "ocr_text": ":POLAND",
+  "similarity": 1.0,
+  "ocr_conf": 1,
+  "bbox_px": [
+   705.5,
+   933.2,
+   819.3,
+   953.3
+  ],
+  "question_candidates": [
+   "german ocean"
+  ],
+  "passage_candidates": [
+   "moscow",
+   "st petersburgh",
+   "finland",
+   "sweden",
+   "riga",
+   "prussia",
+   "poland",
+   "hamburgh",
+   "holland",
+   "paris",
+   "german ocean",
+   "edinburgh",
+   "newhaven",
+   "portobello",
+   "loanhead",
+   "glasgow",
+   "lanarkshire",
+   "ayrshire",
+   "dumfrieshire",
+   "scotland",
+   "great britain",
+   "london"
+  ]
+ },
+ {
+  "event_id": "NC2-PH-045",
+  "level": 2,
+  "matched_from": "question",
+  "candidate": "london",
+  "ocr_text": "16 East London",
+  "similarity": 0.9,
+  "ocr_conf": 1,
+  "bbox_px": [
+   3522.2,
+   2061.0,
+   3685.2,
+   2084.0
+  ],
+  "question_candidates": [
+   "london"
+  ],
+  "passage_candidates": [
+   "rotherhithe",
+   "london",
+   "chandler"
+  ]
+ },
+ {
+  "event_id": "NC2-PH-046",
+  "level": 1,
+  "matched_from": null,
+  "question_candidates": [
+   "marshal lobau s"
+  ],
+  "passage_candidates": [
+   "cependant",
+   "lobau",
+   "mazarine",
+   "monnaie",
+   "haut moulin",
+   "cite"
+  ]
+ },
+ {
+  "event_id": "NC2-SP-002",
+  "level": 1,
+  "matched_from": null,
+  "question_candidates": [],
+  "passage_candidates": [
+   "macmahon",
+   "montmartre",
+   "rues lepic",
+   "mercadet",
+   "chaussee clignancourt",
+   "chateau rouge",
+   "versaillese",
+   "buttes",
+   "moulin de la galette",
+   "place st pierre"
+  ]
+ },
+ {
+  "event_id": "NC2-SP-003",
+  "level": 2,
+  "matched_from": null,
+  "question_candidates": [],
+  "passage_candidates": [
+   "macmahon",
+   "montmartre",
+   "rues lepic",
+   "mercadet",
+   "chaussee clignancourt",
+   "chateau rouge",
+   "versaillese",
+   "buttes",
+   "moulin de la galette",
+   "place st pierre"
+  ]
+ },
+ {
+  "event_id": "NC2-SP-004",
+  "level": 2,
+  "matched_from": "passage",
+  "candidate": "mont valerien",
+  "ocr_text": "Mort-Valérien",
+  "similarity": 0.923,
+  "ocr_conf": 1,
+  "bbox_px": [
+   -7.8,
+   763.7,
+   88.3,
+   883.7
+  ],
+  "question_candidates": [
+   "versaillese",
+   "paris"
+  ],
+  "passage_candidates": [
+   "versaillese",
+   "paris",
+   "st cloud",
+   "ducatel",
+   "returning",
+   "thiers",
+   "macmahon",
+   "admiral pothuan",
+   "mont valerien",
+   "versailles"
+  ]
+ },
+ {
+  "event_id": "NC2-SP-005",
+  "level": 2,
+  "matched_from": null,
+  "question_candidates": [
+   "versaillese"
+  ],
+  "passage_candidates": [
+   "versaillese",
+   "pere lachaise",
+   "federals",
+   "commune",
+   "sheltered"
+  ]
+ },
+ {
+  "event_id": "NC2-SP-006",
+  "level": 3,
+  "matched_from": null,
+  "question_candidates": [
+   "along",
+   "commune s"
+  ],
+  "passage_candidates": [
+   "let",
+   "rue de la roquette",
+   "pere lachaise",
+   "all",
+   "paris",
+   "commune",
+   "council",
+   "remember",
+   "vive la republique",
+   "vive la commune"
+  ]
+ },
+ {
+  "event_id": "NC2-SP-007",
+  "level": 1,
+  "matched_from": null,
+  "question_candidates": [
+   "hussars"
+  ],
+  "passage_candidates": [
+   "st peter s",
+   "star inn",
+   "buxton",
+   "mount street",
+   "manchester",
+   "salford yeomanry",
+   "pickford s",
+   "portland street",
+   "byrom street",
+   "trafford",
+   "hugh birley",
+   "corn law",
+   "cheshire yeomanry",
+   "sale",
+   "st john street",
+   "hussars",
+   "lower mosley street",
+   "royal horse artillery",
+   "infantry",
+   "brasenose street",
+   "dickinson street",
+   "lieut",
+   "l estrange"
+  ]
+ },
+ {
+  "event_id": "NC2-SP-008",
+  "level": 1,
+  "matched_from": null,
+  "question_candidates": [
+   "cheshire yeomanry"
+  ],
+  "passage_candidates": [
+   "st peter s",
+   "star inn",
+   "buxton",
+   "mount street",
+   "manchester",
+   "salford yeomanry",
+   "pickford s",
+   "portland street",
+   "byrom street",
+   "trafford",
+   "hugh birley",
+   "corn law",
+   "cheshire yeomanry",
+   "sale",
+   "st john street",
+   "hussars",
+   "lower mosley street",
+   "royal horse artillery",
+   "infantry",
+   "brasenose street",
+   "dickinson street",
+   "lieut",
+   "l estrange"
+  ]
+ },
+ {
+  "event_id": "NC2-SP-009",
+  "level": 2,
+  "matched_from": null,
+  "question_candidates": [
+   "infantry"
+  ],
+  "passage_candidates": [
+   "st peter s",
+   "star inn",
+   "buxton",
+   "mount street",
+   "manchester",
+   "salford yeomanry",
+   "pickford s",
+   "portland street",
+   "byrom street",
+   "trafford",
+   "hugh birley",
+   "corn law",
+   "cheshire yeomanry",
+   "sale",
+   "st john street",
+   "hussars",
+   "lower mosley street",
+   "royal horse artillery",
+   "infantry",
+   "brasenose street",
+   "dickinson street",
+   "lieut",
+   "l estrange"
+  ]
+ },
+ {
+  "event_id": "NC2-SP-010",
+  "level": 1,
+  "matched_from": null,
+  "question_candidates": [
+   "infantry"
+  ],
+  "passage_candidates": [
+   "st peter s",
+   "star inn",
+   "buxton",
+   "mount street",
+   "manchester",
+   "salford yeomanry",
+   "pickford s",
+   "portland street",
+   "byrom street",
+   "trafford",
+   "hugh birley",
+   "corn law",
+   "cheshire yeomanry",
+   "sale",
+   "st john street",
+   "hussars",
+   "lower mosley street",
+   "royal horse artillery",
+   "infantry",
+   "brasenose street",
+   "dickinson street",
+   "lieut",
+   "l estrange"
+  ]
+ },
+ {
+  "event_id": "NC2-SP-011",
+  "level": 1,
+  "matched_from": null,
+  "question_candidates": [
+   "hussars",
+   "royal horse artillery"
+  ],
+  "passage_candidates": [
+   "st peter s",
+   "star inn",
+   "buxton",
+   "mount street",
+   "manchester",
+   "salford yeomanry",
+   "pickford s",
+   "portland street",
+   "byrom street",
+   "trafford",
+   "hugh birley",
+   "corn law",
+   "cheshire yeomanry",
+   "sale",
+   "st john street",
+   "hussars",
+   "lower mosley street",
+   "royal horse artillery",
+   "infantry",
+   "brasenose street",
+   "dickinson street",
+   "lieut",
+   "l estrange"
+  ]
+ },
+ {
+  "event_id": "NC2-SP-012",
+  "level": 1,
+  "matched_from": null,
+  "question_candidates": [
+   "middleton"
+  ],
+  "passage_candidates": [
+   "bamford",
+   "middleton",
+   "yeomanry",
+   "friends meeting house",
+   "chronicle",
+   "another yeomanry",
+   "quakers",
+   "trials"
+  ]
+ },
+ {
+  "event_id": "NC2-SP-014",
+  "level": 1,
+  "matched_from": null,
+  "question_candidates": [
+   "romish"
+  ],
+  "passage_candidates": [
+   "mob",
+   "palace yard",
+   "romish chapel",
+   "duke street",
+   "lincoln s inn fields",
+   "warwick street",
+   "golden square",
+   "thirteen"
+  ]
+ },
+ {
+  "event_id": "NC2-SP-015",
+  "level": 1,
+  "matched_from": null,
+  "question_candidates": [],
+  "passage_candidates": [
+   "even",
+   "catholics",
+   "devonshire street",
+   "red lion square",
+   "justice cox",
+   "great queen street",
+   "new prison",
+   "clerkenwell",
+   "john fielding",
+   "lord mansfield",
+   "bloomsbury square",
+   "lordship s",
+   "england",
+   "lord",
+   "lady mansfield",
+   "bloomsbury",
+   "caen wood",
+   "horse"
+  ]
+ },
+ {
+  "event_id": "NC2-SP-016",
+  "level": 1,
+  "matched_from": null,
+  "question_candidates": [],
+  "passage_candidates": [
+   "even",
+   "catholics",
+   "devonshire street",
+   "red lion square",
+   "justice cox",
+   "great queen street",
+   "new prison",
+   "clerkenwell",
+   "john fielding",
+   "lord mansfield",
+   "bloomsbury square",
+   "lordship s",
+   "england",
+   "lord",
+   "lady mansfield",
+   "bloomsbury",
+   "caen wood",
+   "horse"
+  ]
+ },
+ {
+  "event_id": "NC2-SP-017",
+  "level": 1,
+  "matched_from": null,
+  "question_candidates": [
+   "catholics"
+  ],
+  "passage_candidates": [
+   "catholics",
+   "moorfields",
+   "popery",
+   "newgate",
+   "sardinian",
+   "warwick"
+  ]
+ },
+ {
+  "event_id": "NC2-SP-018",
+  "level": 1,
+  "matched_from": null,
+  "question_candidates": [],
+  "passage_candidates": [
+   "fleet",
+   "king s bench prison",
+   "new bridewell",
+   "st george s fields",
+   "toll houses",
+   "blackfriars bridge",
+   "langdale",
+   "holborn bridge",
+   "leather lane",
+   "holborn",
+   "whitecross street",
+   "east lane rotherhithe",
+   "mess",
+   "bullock",
+   "broad street",
+   "mollyner",
+   "poultry",
+   "houndsditch",
+   "kent street",
+   "st george s"
+  ]
+ },
+ {
+  "event_id": "NC2-SP-019",
+  "level": 3,
+  "matched_from": null,
+  "question_candidates": [],
+  "passage_candidates": [
+   "fleet",
+   "king s bench prison",
+   "new bridewell",
+   "st george s fields",
+   "toll houses",
+   "blackfriars bridge",
+   "langdale",
+   "holborn bridge",
+   "leather lane",
+   "holborn",
+   "whitecross street",
+   "east lane rotherhithe",
+   "mess",
+   "bullock",
+   "broad street",
+   "mollyner",
+   "poultry",
+   "houndsditch",
+   "kent street",
+   "st george s"
+  ]
+ },
+ {
+  "event_id": "NC2-SP-020",
+  "level": 3,
+  "matched_from": null,
+  "question_candidates": [],
+  "passage_candidates": [
+   "banker s clerk",
+   "narration",
+   "while the fleet prison",
+   "mob",
+   "military",
+   "market house"
+  ]
+ },
+ {
+  "event_id": "NC2-SP-021",
+  "level": 1,
+  "matched_from": null,
+  "question_candidates": [],
+  "passage_candidates": [
+   "fleet",
+   "king s bench prison",
+   "new bridewell",
+   "st george s fields",
+   "toll houses",
+   "blackfriars bridge",
+   "langdale",
+   "holborn bridge",
+   "leather lane",
+   "holborn",
+   "whitecross street",
+   "east lane rotherhithe",
+   "mess",
+   "bullock",
+   "broad street",
+   "mollyner",
+   "poultry",
+   "houndsditch",
+   "kent street",
+   "st george s"
+  ]
+ },
+ {
+  "event_id": "NC2-SP-022",
+  "level": 2,
+  "matched_from": "passage",
+  "candidate": "london",
+  "ocr_text": "LONDON",
+  "similarity": 1.0,
+  "ocr_conf": 1,
+  "bbox_px": [
+   2237.9,
+   2285.1,
+   2335.2,
+   2349.1
+  ],
+  "question_candidates": [
+   "duke s"
+  ],
+  "passage_candidates": [
+   "remains",
+   "walmer castle",
+   "hearse",
+   "rifle brigade",
+   "mourning coaches",
+   "marquess douro",
+   "duke of wellington",
+   "lord arthur hay",
+   "john j",
+   "watts",
+   "esq",
+   "thomas charles",
+   "chief clerk of the department of the lord chamberlain of her majesty s household",
+   "kendall",
+   "collins",
+   "minute guns",
+   "procession",
+   "station",
+   "deal",
+   "station the body",
+   "special train",
+   "london",
+   "body",
+   "life guards",
+   "chelsea hospital",
+   "norman hilton macdonald",
+   "comptroller of the lord chamberlain s department",
+   "guard of honour",
+   "grenadier guards",
+   "lieutenant colonel the honourable james lindsey"
+  ]
+ },
+ {
+  "event_id": "NC2-SP-023",
+  "level": 1,
+  "matched_from": "passage",
+  "candidate": "horse guards",
+  "ocr_text": "HORSEGUARDS",
+  "similarity": 0.957,
+  "ocr_conf": 1,
+  "bbox_px": [
+   2008.4,
+   955.5,
+   2137.6,
+   971.2
+  ],
+  "question_candidates": [
+   "body",
+   "audience chamber"
+  ],
+  "passage_candidates": [
+   "body",
+   "marquess of exeter",
+   "lord chamberlain",
+   "norman hilton macdonald",
+   "esq",
+   "comptroller of the lord chamberlain s",
+   "hearse",
+   "horse guards",
+   "life guards",
+   "mourning coaches",
+   "thomas c",
+   "chief clerk of the lord chamberlain s",
+   "kendall",
+   "collins",
+   "audience chamber"
+  ]
+ },
+ {
+  "event_id": "NC2-SP-024",
+  "level": 3,
+  "matched_from": "passage",
+  "candidate": "park",
+  "ocr_text": "PARK",
+  "similarity": 1.0,
+  "ocr_conf": 1,
+  "bbox_px": [
+   1668.4,
+   1177.4,
+   1837.1,
+   1257.5
+  ],
+  "question_candidates": [
+   "infantry"
+  ],
+  "passage_candidates": [
+   "morning",
+   "troops",
+   "st james s park",
+   "major general his royal highness the duke of cambridge",
+   "staff",
+   "earl of cardigan",
+   "lord de ros",
+   "adjutant",
+   "quarter master general s departments",
+   "his royal highness",
+   "lieutenant colonel lord william paulet",
+   "unattached",
+   "lieutenant colonel lord george paget",
+   "light dragoons",
+   "lieutenant colonel tyrwhitt",
+   "scots fusilier guards",
+   "his serene highness prince edward of saxe weimar",
+   "grenadier guards",
+   "his royal highness s aides de camp",
+   "military",
+   "pieces of artillery",
+   "squadrons of cavalry",
+   "battalions of infantry",
+   "infantry",
+   "parade",
+   "horse guards",
+   "battalion grenadier guards",
+   "cadiz mortar",
+   "battalion of the rifle brigade",
+   "bands"
+  ]
+ },
+ {
+  "event_id": "NC2-SP-025",
+  "level": 1,
+  "matched_from": "passage",
+  "candidate": "park",
+  "ocr_text": "PARK",
+  "similarity": 1.0,
+  "ocr_conf": 1,
+  "bbox_px": [
+   1668.4,
+   1177.4,
+   1837.1,
+   1257.5
+  ],
+  "question_candidates": [],
+  "passage_candidates": [
+   "morning",
+   "troops",
+   "st james s park",
+   "major general his royal highness the duke of cambridge",
+   "staff",
+   "earl of cardigan",
+   "lord de ros",
+   "adjutant",
+   "quarter master general s departments",
+   "his royal highness",
+   "lieutenant colonel lord william paulet",
+   "unattached",
+   "lieutenant colonel lord george paget",
+   "light dragoons",
+   "lieutenant colonel tyrwhitt",
+   "scots fusilier guards",
+   "his serene highness prince edward of saxe weimar",
+   "grenadier guards",
+   "his royal highness s aides de camp",
+   "military",
+   "pieces of artillery",
+   "squadrons of cavalry",
+   "battalions of infantry",
+   "infantry",
+   "parade",
+   "horse guards",
+   "battalion grenadier guards",
+   "cadiz mortar",
+   "battalion of the rifle brigade",
+   "bands"
+  ]
+ },
+ {
+  "event_id": "NC2-SP-026",
+  "level": 1,
+  "matched_from": "question",
+  "candidate": "constitution hill",
+  "ocr_text": "CONSTITUTION HELL",
+  "similarity": 0.941,
+  "ocr_conf": 1,
+  "bbox_px": [
+   979.6,
+   1113.6,
+   1228.4,
+   1142.2
+  ],
+  "question_candidates": [
+   "through",
+   "constitution hill",
+   "st james s street"
+  ],
+  "passage_candidates": [
+   "morning",
+   "troops",
+   "st james s park",
+   "major general his royal highness the duke of cambridge",
+   "staff",
+   "earl of cardigan",
+   "lord de ros",
+   "adjutant",
+   "quarter master general s departments",
+   "his royal highness",
+   "lieutenant colonel lord william paulet",
+   "unattached",
+   "lieutenant colonel lord george paget",
+   "light dragoons",
+   "lieutenant colonel tyrwhitt",
+   "scots fusilier guards",
+   "his serene highness prince edward of saxe weimar",
+   "grenadier guards",
+   "his royal highness s aides de camp",
+   "military",
+   "pieces of artillery",
+   "squadrons of cavalry",
+   "battalions of infantry",
+   "infantry",
+   "parade",
+   "horse guards",
+   "battalion grenadier guards",
+   "cadiz mortar",
+   "battalion of the rifle brigade",
+   "bands"
+  ]
+ },
+ {
+  "event_id": "NC2-SP-027",
+  "level": 1,
+  "matched_from": "passage",
+  "candidate": "park",
+  "ocr_text": "PARK",
+  "similarity": 1.0,
+  "ocr_conf": 1,
+  "bbox_px": [
+   1668.4,
+   1177.4,
+   1837.1,
+   1257.5
+  ],
+  "question_candidates": [
+   "along",
+   "st james s street",
+   "cockspur street"
+  ],
+  "passage_candidates": [
+   "morning",
+   "troops",
+   "st james s park",
+   "major general his royal highness the duke of cambridge",
+   "staff",
+   "earl of cardigan",
+   "lord de ros",
+   "adjutant",
+   "quarter master general s departments",
+   "his royal highness",
+   "lieutenant colonel lord william paulet",
+   "unattached",
+   "lieutenant colonel lord george paget",
+   "light dragoons",
+   "lieutenant colonel tyrwhitt",
+   "scots fusilier guards",
+   "his serene highness prince edward of saxe weimar",
+   "grenadier guards",
+   "his royal highness s aides de camp",
+   "military",
+   "pieces of artillery",
+   "squadrons of cavalry",
+   "battalions of infantry",
+   "infantry",
+   "parade",
+   "horse guards",
+   "battalion grenadier guards",
+   "cadiz mortar",
+   "battalion of the rifle brigade",
+   "bands"
+  ]
+ },
+ {
+  "event_id": "NC2-SP-028",
+  "level": 3,
+  "matched_from": null,
+  "question_candidates": [
+   "battalion grenadier guards",
+   "fusilier guards",
+   "coldstream guards"
+  ],
+  "passage_candidates": [
+   "battalion grenadier guards",
+   "fusilier guards",
+   "coldstream guards",
+   "ludgate hill",
+   "battalions",
+   "st paul s church",
+   "artillery",
+   "cavalry",
+   "infantry",
+   "st paul s"
+  ]
+ },
+ {
+  "event_id": "NC2-SP-029",
+  "level": 1,
+  "matched_from": null,
+  "question_candidates": [
+   "along",
+   "charing cross",
+   "temple bar"
+  ],
+  "passage_candidates": [
+   "morning",
+   "troops",
+   "st james s park",
+   "major general his royal highness the duke of cambridge",
+   "staff",
+   "earl of cardigan",
+   "lord de ros",
+   "adjutant",
+   "quarter master general s departments",
+   "his royal highness",
+   "lieutenant colonel lord william paulet",
+   "unattached",
+   "lieutenant colonel lord george paget",
+   "light dragoons",
+   "lieutenant colonel tyrwhitt",
+   "scots fusilier guards",
+   "his serene highness prince edward of saxe weimar",
+   "grenadier guards",
+   "his royal highness s aides de camp",
+   "military",
+   "pieces of artillery",
+   "squadrons of cavalry",
+   "battalions of infantry",
+   "infantry",
+   "parade",
+   "horse guards",
+   "battalion grenadier guards",
+   "cadiz mortar",
+   "battalion of the rifle brigade",
+   "bands"
+  ]
+ },
+ {
+  "event_id": "NC2-SP-030",
+  "level": 1,
+  "matched_from": null,
+  "question_candidates": [
+   "lord mayor of london",
+   "state carriage",
+   "procession"
+  ],
+  "passage_candidates": [
+   "within temple bar the right hon",
+   "lord mayor of london",
+   "state carriage",
+   "recorder",
+   "deputation",
+   "aldermen",
+   "sheriffs",
+   "common council",
+   "procession"
+  ]
+ },
+ {
+  "event_id": "NC2-SP-031",
+  "level": 3,
+  "matched_from": null,
+  "question_candidates": [
+   "artillery",
+   "cavalry",
+   "infantry"
+  ],
+  "passage_candidates": [
+   "battalion grenadier guards",
+   "fusilier guards",
+   "coldstream guards",
+   "ludgate hill",
+   "battalions",
+   "st paul s church",
+   "artillery",
+   "cavalry",
+   "infantry",
+   "st paul s"
+  ]
+ },
+ {
+  "event_id": "NC2-SP-032",
+  "level": 3,
+  "matched_from": null,
+  "question_candidates": [
+   "marshalsmen",
+   "conductors"
+  ],
+  "passage_candidates": [
+   "saint paul s cathedral the marshalsmen",
+   "conductors",
+   "great west door",
+   "chelsea",
+   "enrolled pensioners",
+   "soldier",
+   "regiment",
+   "her majesty s service",
+   "royal marines",
+   "soldiers of the east india company s armies of bengal",
+   "madras",
+   "bombay",
+   "officers",
+   "nave",
+   "soldiers"
+  ]
+ },
+ {
+  "event_id": "NC2-SP-033",
+  "level": 1,
+  "matched_from": "passage",
+  "candidate": "manufactures",
+  "ocr_text": "MANUEACTURES",
+  "similarity": 0.917,
+  "ocr_conf": 1,
+  "bbox_px": [
+   2764.5,
+   1192.2,
+   2869.6,
+   1393.2
+  ],
+  "question_candidates": [],
+  "passage_candidates": [
+   "construction",
+   "mines building",
+   "manufactures",
+   "liberal arts building",
+   "amid",
+   "vice president of the united states",
+   "white city",
+   "hardly"
+  ]
+ },
+ {
+  "event_id": "NC2-SP-034",
+  "level": 1,
+  "matched_from": "passage",
+  "candidate": "manufactures",
+  "ocr_text": "MANUEACTURES",
+  "similarity": 0.917,
+  "ocr_conf": 1,
+  "bbox_px": [
+   2764.5,
+   1192.2,
+   2869.6,
+   1393.2
+  ],
+  "question_candidates": [],
+  "passage_candidates": [
+   "construction",
+   "mines building",
+   "manufactures",
+   "liberal arts building",
+   "amid",
+   "vice president of the united states",
+   "white city",
+   "hardly"
+  ]
+ },
+ {
+  "event_id": "NC2-SP-035",
+  "level": 1,
+  "matched_from": "passage",
+  "candidate": "music hall",
+  "ocr_text": "Music Hall....",
+  "similarity": 1.0,
+  "ocr_conf": 1,
+  "bbox_px": [
+   705.5,
+   582.7,
+   817.1,
+   601.0
+  ],
+  "question_candidates": [
+   "duke of veragua"
+  ],
+  "passage_candidates": [
+   "public reception",
+   "duke of veragua",
+   "marquis de barboles",
+   "administration building",
+   "orchestral concert",
+   "music hall",
+   "electric fountain",
+   "unveiling montana s silver statue",
+   "catholic knights of america",
+   "orchid show",
+   "horticultural building"
+  ]
+ },
+ {
+  "event_id": "NC2-SP-037",
+  "level": 1,
+  "matched_from": "question",
+  "candidate": "exposition",
+  "ocr_text": "EXPOSITION UNIVERS",
+  "similarity": 0.9,
+  "ocr_conf": 1,
+  "bbox_px": [
+   1015.0,
+   132.5,
+   1534.8,
+   197.5
+  ],
+  "question_candidates": [
+   "exposition"
+  ],
+  "passage_candidates": [
+   "exposition",
+   "salle des fetes",
+   "festival hall",
+   "paris",
+   "place de la concord",
+   "all",
+   "pennants",
+   "place",
+   "opera",
+   "opera square",
+   "republic",
+   "military club"
+  ]
+ },
+ {
+  "event_id": "NC2-SP-038",
+  "level": 2,
+  "matched_from": "question",
+  "candidate": "exposition",
+  "ocr_text": "EXPOSITION UNIVERS",
+  "similarity": 0.9,
+  "ocr_conf": 1,
+  "bbox_px": [
+   1015.0,
+   132.5,
+   1534.8,
+   197.5
+  ],
+  "question_candidates": [
+   "exposition"
+  ],
+  "passage_candidates": [
+   "exposition",
+   "salle des fetes",
+   "festival hall",
+   "paris",
+   "place de la concord",
+   "all",
+   "pennants",
+   "place",
+   "opera",
+   "opera square",
+   "republic",
+   "military club"
+  ]
+ },
+ {
+  "event_id": "NC2-SP-039",
+  "level": 3,
+  "matched_from": "passage",
+  "candidate": "champs elysees",
+  "ocr_text": "CHAMPS ÉLYSÉES",
+  "similarity": 1.0,
+  "ocr_conf": 1,
+  "bbox_px": [
+   1357.9,
+   1279.1,
+   1499.5,
+   1499.3
+  ],
+  "question_candidates": [
+   "president loubet s",
+   "russian"
+  ],
+  "passage_candidates": [
+   "president",
+   "parisian",
+   "european",
+   "russian",
+   "french",
+   "russia",
+   "france",
+   "america",
+   "peck",
+   "american commissioner",
+   "president s",
+   "americans",
+   "president loubet s",
+   "avenue nicholas",
+   "fine arts building",
+   "soon",
+   "champs elysees",
+   "elysee palace"
+  ]
+ },
+ {
+  "event_id": "NC2-SP-040",
+  "level": 2,
+  "matched_from": "passage",
+  "candidate": "champs elysees",
+  "ocr_text": "CHAMPS ÉLYSÉES",
+  "similarity": 1.0,
+  "ocr_conf": 1,
+  "bbox_px": [
+   1357.9,
+   1279.1,
+   1499.5,
+   1499.3
+  ],
+  "question_candidates": [
+   "down",
+   "president loubet"
+  ],
+  "passage_candidates": [
+   "president",
+   "parisian",
+   "european",
+   "russian",
+   "french",
+   "russia",
+   "france",
+   "america",
+   "peck",
+   "american commissioner",
+   "president s",
+   "americans",
+   "president loubet s",
+   "avenue nicholas",
+   "fine arts building",
+   "soon",
+   "champs elysees",
+   "elysee palace"
+  ]
+ },
+ {
+  "event_id": "NC2-SP-041",
+  "level": 3,
+  "matched_from": "passage",
+  "candidate": "norte",
+  "ocr_text": "Norte",
+  "similarity": 1.0,
+  "ocr_conf": 1,
+  "bbox_px": [
+   3410.6,
+   2419.5,
+   3470.4,
+   2465.5
+  ],
+  "question_candidates": [
+   "republics"
+  ],
+  "passage_candidates": [
+   "republics",
+   "gulf of mexico",
+   "rio grande",
+   "rio bravo",
+   "norte",
+   "opposite",
+   "new mexico",
+   "paso",
+   "gila",
+   "rio colorado",
+   "upper",
+   "lower california",
+   "pacific ocean",
+   "united mexican states",
+   "congress",
+   "revised",
+   "new york",
+   "disturnell",
+   "plenipotentiaries",
+   "rio gila",
+   "colorado",
+   "san diego",
+   "don juan pantoja",
+   "spanish",
+   "madrid",
+   "sutil",
+   "mexicana",
+   "governments",
+   "government"
+  ]
+ },
+ {
+  "event_id": "NC2-SP-042",
+  "level": 3,
+  "matched_from": "passage",
+  "candidate": "norte",
+  "ocr_text": "Norte",
+  "similarity": 1.0,
+  "ocr_conf": 1,
+  "bbox_px": [
+   3410.6,
+   2419.5,
+   3470.4,
+   2465.5
+  ],
+  "question_candidates": [],
+  "passage_candidates": [
+   "republics",
+   "gulf of mexico",
+   "rio grande",
+   "rio bravo",
+   "norte",
+   "opposite",
+   "new mexico",
+   "paso",
+   "gila",
+   "rio colorado",
+   "upper",
+   "lower california",
+   "pacific ocean",
+   "united mexican states",
+   "congress",
+   "revised",
+   "new york",
+   "disturnell",
+   "plenipotentiaries",
+   "rio gila",
+   "colorado",
+   "san diego",
+   "don juan pantoja",
+   "spanish",
+   "madrid",
+   "sutil",
+   "mexicana",
+   "governments",
+   "government"
+  ]
+ },
+ {
+  "event_id": "NC2-SP-043",
+  "level": 3,
+  "matched_from": "question",
+  "candidate": "rio colorado",
+  "ocr_text": "cro Colorado",
+  "similarity": 0.917,
+  "ocr_conf": 1,
+  "bbox_px": [
+   1620.2,
+   2183.4,
+   1730.2,
+   2213.2
+  ],
+  "question_candidates": [
+   "new mexico",
+   "rio colorado"
+  ],
+  "passage_candidates": [
+   "republics",
+   "gulf of mexico",
+   "rio grande",
+   "rio bravo",
+   "norte",
+   "opposite",
+   "new mexico",
+   "paso",
+   "gila",
+   "rio colorado",
+   "upper",
+   "lower california",
+   "pacific ocean",
+   "united mexican states",
+   "congress",
+   "revised",
+   "new york",
+   "disturnell",
+   "plenipotentiaries",
+   "rio gila",
+   "colorado",
+   "san diego",
+   "don juan pantoja",
+   "spanish",
+   "madrid",
+   "sutil",
+   "mexicana",
+   "governments",
+   "government"
+  ]
+ },
+ {
+  "event_id": "NC2-SP-044",
+  "level": 3,
+  "matched_from": "passage",
+  "candidate": "norte",
+  "ocr_text": "Norte",
+  "similarity": 1.0,
+  "ocr_conf": 1,
+  "bbox_px": [
+   3410.6,
+   2419.5,
+   3470.4,
+   2465.5
+  ],
+  "question_candidates": [
+   "upper",
+   "lower california"
+  ],
+  "passage_candidates": [
+   "republics",
+   "gulf of mexico",
+   "rio grande",
+   "rio bravo",
+   "norte",
+   "opposite",
+   "new mexico",
+   "paso",
+   "gila",
+   "rio colorado",
+   "upper",
+   "lower california",
+   "pacific ocean",
+   "united mexican states",
+   "congress",
+   "revised",
+   "new york",
+   "disturnell",
+   "plenipotentiaries",
+   "rio gila",
+   "colorado",
+   "san diego",
+   "don juan pantoja",
+   "spanish",
+   "madrid",
+   "sutil",
+   "mexicana",
+   "governments",
+   "government"
+  ]
+ },
+ {
+  "event_id": "NC2-SP-045",
+  "level": 3,
+  "matched_from": "passage",
+  "candidate": "gila",
+  "ocr_text": "Gila",
+  "similarity": 1.0,
+  "ocr_conf": 1,
+  "bbox_px": [
+   1983.3,
+   2340.5,
+   2021.2,
+   2360.6
+  ],
+  "question_candidates": [
+   "rio grande"
+  ],
+  "passage_candidates": [
+   "mexican republic",
+   "united states",
+   "californias",
+   "guadalupe hidalgo",
+   "beginning",
+   "gulf of mexico",
+   "rio grande",
+   "greenwich",
+   "colorado river",
+   "english",
+   "gila",
+   "colorado",
+   "mexico",
+   "paso",
+   "norte",
+   "guadalupe",
+   "republics"
+  ]
+ },
+ {
+  "event_id": "NC2-SP-046",
+  "level": 2,
+  "matched_from": "passage",
+  "candidate": "gila",
+  "ocr_text": "Gila",
+  "similarity": 1.0,
+  "ocr_conf": 1,
+  "bbox_px": [
+   1983.3,
+   2340.5,
+   2021.2,
+   2360.6
+  ],
+  "question_candidates": [],
+  "passage_candidates": [
+   "mexican republic",
+   "united states",
+   "californias",
+   "guadalupe hidalgo",
+   "beginning",
+   "gulf of mexico",
+   "rio grande",
+   "greenwich",
+   "colorado river",
+   "english",
+   "gila",
+   "colorado",
+   "mexico",
+   "paso",
+   "norte",
+   "guadalupe",
+   "republics"
+  ]
+ },
+ {
+  "event_id": "NC2-SP-047",
+  "level": 1,
+  "matched_from": "passage",
+  "candidate": "gila",
+  "ocr_text": "Gila",
+  "similarity": 1.0,
+  "ocr_conf": 1,
+  "bbox_px": [
+   1983.3,
+   2340.5,
+   2021.2,
+   2360.6
+  ],
+  "question_candidates": [],
+  "passage_candidates": [
+   "mexican republic",
+   "united states",
+   "californias",
+   "guadalupe hidalgo",
+   "beginning",
+   "gulf of mexico",
+   "rio grande",
+   "greenwich",
+   "colorado river",
+   "english",
+   "gila",
+   "colorado",
+   "mexico",
+   "paso",
+   "norte",
+   "guadalupe",
+   "republics"
+  ]
+ },
+ {
+  "event_id": "NC2-SP-048",
+  "level": 1,
+  "matched_from": "passage",
+  "candidate": "iroquois",
+  "ocr_text": "Iroquois",
+  "similarity": 1.0,
+  "ocr_conf": 1,
+  "bbox_px": [
+   1055.0,
+   2144.2,
+   1155.8,
+   2271.3
+  ],
+  "question_candidates": [
+   "bay of fundy"
+  ],
+  "passage_candidates": [
+   "united states",
+   "nova scotia",
+   "st croix river",
+   "st lawrence",
+   "atlantic ocean",
+   "connecticut river",
+   "iroquois",
+   "cataraquy",
+   "lake ontario",
+   "lake erie",
+   "lake huron",
+   "lake superior",
+   "isles royal",
+   "phelipeaux",
+   "long lake",
+   "lake of the woods",
+   "mississippi",
+   "south",
+   "apalachicola",
+   "catahouche",
+   "flint river",
+   "saint mary s river",
+   "saint croix",
+   "bay of fundy",
+   "saint lawrence",
+   "east florida"
+  ]
+ },
+ {
+  "event_id": "NC2-SP-049",
+  "level": 3,
+  "matched_from": "passage",
+  "candidate": "iroquois",
+  "ocr_text": "Iroquois",
+  "similarity": 1.0,
+  "ocr_conf": 1,
+  "bbox_px": [
+   1055.0,
+   2144.2,
+   1155.8,
+   2271.3
+  ],
+  "question_candidates": [
+   "connecticut river"
+  ],
+  "passage_candidates": [
+   "united states",
+   "nova scotia",
+   "st croix river",
+   "st lawrence",
+   "atlantic ocean",
+   "connecticut river",
+   "iroquois",
+   "cataraquy",
+   "lake ontario",
+   "lake erie",
+   "lake huron",
+   "lake superior",
+   "isles royal",
+   "phelipeaux",
+   "long lake",
+   "lake of the woods",
+   "mississippi",
+   "south",
+   "apalachicola",
+   "catahouche",
+   "flint river",
+   "saint mary s river",
+   "saint croix",
+   "bay of fundy",
+   "saint lawrence",
+   "east florida"
+  ]
+ },
+ {
+  "event_id": "NC2-SP-050",
+  "level": 3,
+  "matched_from": "question",
+  "candidate": "lake ontario",
+  "ocr_text": "LAKE ONTARIO",
+  "similarity": 1.0,
+  "ocr_conf": 1,
+  "bbox_px": [
+   2560.0,
+   1388.8,
+   3097.6,
+   1446.4
+  ],
+  "question_candidates": [
+   "lake ontario",
+   "lake erie"
+  ],
+  "passage_candidates": [
+   "united states",
+   "nova scotia",
+   "st croix river",
+   "st lawrence",
+   "atlantic ocean",
+   "connecticut river",
+   "iroquois",
+   "cataraquy",
+   "lake ontario",
+   "lake erie",
+   "lake huron",
+   "lake superior",
+   "isles royal",
+   "phelipeaux",
+   "long lake",
+   "lake of the woods",
+   "mississippi",
+   "south",
+   "apalachicola",
+   "catahouche",
+   "flint river",
+   "saint mary s river",
+   "saint croix",
+   "bay of fundy",
+   "saint lawrence",
+   "east florida"
+  ]
+ },
+ {
+  "event_id": "NC2-SP-051",
+  "level": 2,
+  "matched_from": "passage",
+  "candidate": "south",
+  "ocr_text": "the South Seás.",
+  "similarity": 0.9,
+  "ocr_conf": 1,
+  "bbox_px": [
+   605.0,
+   1234.6,
+   861.8,
+   1273.0
+  ],
+  "question_candidates": [
+   "north",
+   "lake superior"
+  ],
+  "passage_candidates": [
+   "united states",
+   "nova scotia",
+   "st croix river",
+   "st lawrence",
+   "atlantic ocean",
+   "connecticut river",
+   "iroquois",
+   "cataraquy",
+   "lake ontario",
+   "lake erie",
+   "lake huron",
+   "lake superior",
+   "isles royal",
+   "phelipeaux",
+   "long lake",
+   "lake of the woods",
+   "mississippi",
+   "south",
+   "apalachicola",
+   "catahouche",
+   "flint river",
+   "saint mary s river",
+   "saint croix",
+   "bay of fundy",
+   "saint lawrence",
+   "east florida"
+  ]
+ },
+ {
+  "event_id": "NC2-SP-052",
+  "level": 3,
+  "matched_from": "passage",
+  "candidate": "south",
+  "ocr_text": "the South Seás.",
+  "similarity": 0.9,
+  "ocr_conf": 1,
+  "bbox_px": [
+   605.0,
+   1234.6,
+   861.8,
+   1273.0
+  ],
+  "question_candidates": [
+   "long lake",
+   "lake of the woods"
+  ],
+  "passage_candidates": [
+   "united states",
+   "nova scotia",
+   "st croix river",
+   "st lawrence",
+   "atlantic ocean",
+   "connecticut river",
+   "iroquois",
+   "cataraquy",
+   "lake ontario",
+   "lake erie",
+   "lake huron",
+   "lake superior",
+   "isles royal",
+   "phelipeaux",
+   "long lake",
+   "lake of the woods",
+   "mississippi",
+   "south",
+   "apalachicola",
+   "catahouche",
+   "flint river",
+   "saint mary s river",
+   "saint croix",
+   "bay of fundy",
+   "saint lawrence",
+   "east florida"
+  ]
+ },
+ {
+  "event_id": "NC2-SP-053",
+  "level": 3,
+  "matched_from": "passage",
+  "candidate": "kilia",
+  "ocr_text": "Kilin",
+  "similarity": 0.8,
+  "ocr_conf": 0.3,
+  "bbox_px": [
+   2388.7,
+   1474.1,
+   2550.9,
+   1542.8
+  ],
+  "question_candidates": [
+   "roumania",
+   "dobroutcha"
+  ],
+  "passage_candidates": [
+   "art",
+   "xlvi",
+   "delta of the danube",
+   "isle of serpents",
+   "sandjak of toultcha",
+   "kilia",
+   "soulina mahmoudie",
+   "isaktcha",
+   "toultcha",
+   "matchin",
+   "babadagh",
+   "hirsovo",
+   "kustendje",
+   "medjidie",
+   "roumania",
+   "principality",
+   "dobroutcha",
+   "silistria",
+   "black sea",
+   "mangalia",
+   "european commission",
+   "bulgaria"
+  ]
+ },
+ {
+  "event_id": "NC2-SP-054",
+  "level": 2,
+  "matched_from": "passage",
+  "candidate": "kilia",
+  "ocr_text": "Kilin",
+  "similarity": 0.8,
+  "ocr_conf": 0.3,
+  "bbox_px": [
+   2388.7,
+   1474.1,
+   2550.9,
+   1542.8
+  ],
+  "question_candidates": [
+   "principality",
+   "emperor of russia"
+  ],
+  "passage_candidates": [
+   "art",
+   "xlv",
+   "principality of roumania",
+   "his majesty the emperor of russia",
+   "bessarabian",
+   "russia",
+   "treaty of paris",
+   "pruth",
+   "kilia",
+   "stary stamboul"
+  ]
+ },
+ {
+  "event_id": "NC2-SP-055",
+  "level": 1,
+  "matched_from": "passage",
+  "candidate": "scutari",
+  "ocr_text": "ISsutari",
+  "similarity": 0.8,
+  "ocr_conf": 0.3,
+  "bbox_px": [
+   883.2,
+   1771.8,
+   1152.0,
+   1842.0
+  ],
+  "question_candidates": [
+   "montenegro"
+  ],
+  "passage_candidates": [
+   "art",
+   "xxix",
+   "antivari",
+   "montenegro",
+   "boyana",
+   "dulcinjo",
+   "turkey",
+   "commune of spica",
+   "dalmatia",
+   "scutari",
+   "montenegrin",
+   "austria hungary",
+   "consular",
+   "absolute"
+  ]
+ },
+ {
+  "event_id": "NC2-SP-056",
+  "level": 3,
+  "matched_from": "question",
+  "candidate": "thionville",
+  "ocr_text": "TIONVILLE",
+  "similarity": 0.947,
+  "ocr_conf": 1,
+  "bbox_px": [
+   1078.3,
+   1360.4,
+   1306.0,
+   1391.6
+  ],
+  "question_candidates": [
+   "thionville",
+   "luxemburg"
+  ],
+  "passage_candidates": [
+   "art",
+   "town of belfort",
+   "line of frontier",
+   "versailles",
+   "map",
+   "ratifications of the preliminaries",
+   "radius",
+   "clause",
+   "article i of the preliminaries",
+   "france",
+   "town",
+   "fortifications of belfort",
+   "german government",
+   "cantons of belfort",
+   "delle",
+   "giromagny",
+   "canton of fontaine",
+   "west",
+   "canal",
+   "rhone",
+   "rhine",
+   "canton of delle",
+   "south of montreux chateau",
+   "northern limits of the canton",
+   "bourg",
+   "felon",
+   "line",
+   "eastern limit of the canton of giromagny",
+   "territories",
+   "french republic"
+  ]
+ },
+ {
+  "event_id": "NC2-SP-057",
+  "level": 1,
+  "matched_from": "passage",
+  "candidate": "delle",
+  "ocr_text": "deprlle",
+  "similarity": 0.833,
+  "ocr_conf": 0.3,
+  "bbox_px": [
+   2178.9,
+   1488.9,
+   2293.7,
+   1517.6
+  ],
+  "question_candidates": [
+   "france"
+  ],
+  "passage_candidates": [
+   "art",
+   "france",
+   "german empire",
+   "rights",
+   "titles",
+   "territories",
+   "east of the frontier",
+   "line of demarcation",
+   "north west frontier of the canton of cattenom",
+   "grand duchy of luxemburg",
+   "south the western frontiers of the cantons of cattenom",
+   "thionville",
+   "canton of briey",
+   "western frontiers of the communes of montjois la montagne",
+   "roncourt",
+   "eastern frontiers of the communes of marie aux chenes",
+   "st ail",
+   "habonville",
+   "frontier of the canton de gorze",
+   "communal frontiers of vionville",
+   "bouxieres",
+   "onville",
+   "south west frontier",
+   "district of metz",
+   "western frontier of the district of chateau salins",
+   "commune of pettoncourt",
+   "western",
+   "southern frontiers",
+   "crest of the mountains",
+   "seille"
+  ]
+ },
+ {
+  "event_id": "NC2-SP-058",
+  "level": 2,
+  "matched_from": "passage",
+  "candidate": "malmedy",
+  "ocr_text": "MALMÈDY",
+  "similarity": 1.0,
+  "ocr_conf": 1,
+  "bbox_px": [
+   774.6,
+   1535.8,
+   1016.1,
+   1589.7
+  ],
+  "question_candidates": [
+   "germany",
+   "belgium"
+  ],
+  "passage_candidates": [
+   "article",
+   "germany",
+   "belgium",
+   "kreise of eupen",
+   "malmedy",
+   "treaty",
+   "belgian",
+   "eupen",
+   "german",
+   "belgian government",
+   "league of nations",
+   "league"
+  ]
+ },
+ {
+  "event_id": "NC2-SP-060",
+  "level": 3,
+  "matched_from": "question",
+  "candidate": "dirschau",
+  "ocr_text": "Dirsch",
+  "similarity": 0.857,
+  "ocr_conf": 1,
+  "bbox_px": [
+   741.2,
+   781.4,
+   899.7,
+   806.0
+  ],
+  "question_candidates": [
+   "dirschau"
+  ],
+  "passage_candidates": [
+   "article",
+   "germany",
+   "principal allied",
+   "associated powers",
+   "baltic sea",
+   "nogat",
+   "vistula",
+   "weichsel",
+   "east prussia",
+   "part ii",
+   "boundaries of germany",
+   "treaty",
+   "dirschau",
+   "guttland",
+   "kreis of berent",
+   "schoneck",
+   "muhlbanz",
+   "rambeltsch",
+   "lonkener see",
+   "neu fietz",
+   "schatarpi",
+   "barenhutte",
+   "lonken",
+   "pollenziner see",
+   "koliebken",
+   "danzig neustadt",
+   "kamehlen",
+   "krissau",
+   "fidlin",
+   "sulmin"
+  ]
+ },
+ {
+  "event_id": "Z0002",
+  "level": 2,
+  "matched_from": "passage",
+  "candidate": "limmat",
+  "ocr_text": "Limmat",
+  "similarity": 1.0,
+  "ocr_conf": 1,
+  "bbox_px": [
+   526.4,
+   49.9,
+   620.3,
+   108.9
+  ],
+  "question_candidates": [
+   "russian",
+   "gazan"
+  ],
+  "passage_candidates": [
+   "vendemiaire",
+   "preparations",
+   "dietikon",
+   "boats",
+   "foy",
+   "korsakof",
+   "kloster fahr",
+   "russian",
+   "gazan",
+   "lorges",
+   "mesnard s",
+   "limmat",
+   "fifteen",
+   "bontemps",
+   "regensdof",
+   "durasof",
+   "lower limmat",
+   "oudinot",
+   "zurich"
+  ]
+ },
+ {
+  "event_id": "Z0009",
+  "level": 3,
+  "matched_from": "passage",
+  "candidate": "limmat",
+  "ocr_text": "Limmat",
+  "similarity": 1.0,
+  "ocr_conf": 1,
+  "bbox_px": [
+   526.4,
+   49.9,
+   620.3,
+   108.9
+  ],
+  "question_candidates": [
+   "oudinot",
+   "russians"
+  ],
+  "passage_candidates": [
+   "meanwhile korsakof",
+   "limmat",
+   "oudinot",
+   "hong",
+   "zurich",
+   "winterthur",
+   "germany",
+   "russians"
+  ]
+ },
+ {
+  "event_id": "Z0010",
+  "level": 3,
+  "matched_from": "passage",
+  "candidate": "limmat",
+  "ocr_text": "Limmat",
+  "similarity": 1.0,
+  "ocr_conf": 1,
+  "bbox_px": [
+   526.4,
+   49.9,
+   620.3,
+   108.9
+  ],
+  "question_candidates": [
+   "zurich",
+   "korsakof"
+  ],
+  "passage_candidates": [
+   "korsakof",
+   "zurich",
+   "limmat",
+   "durasof",
+   "lower limmat",
+   "bontemps",
+   "winterthur",
+   "next",
+   "vendemiaire",
+   "russians",
+   "french",
+   "mortier",
+   "klein",
+   "oudinot",
+   "korsakof s",
+   "lavater",
+   "italy",
+   "rhine"
+  ]
+ }
+]

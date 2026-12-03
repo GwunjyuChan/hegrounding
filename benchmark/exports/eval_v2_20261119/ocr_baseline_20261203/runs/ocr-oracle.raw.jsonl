@@ -1,0 +1,260 @@
+{"event_id": "MF0005", "model": "ocr-oracle", "raw": "{\"type\": \"none\"}"}
+{"event_id": "MF0006", "model": "ocr-oracle", "raw": "{\"type\": \"none\"}"}
+{"event_id": "MF0008", "model": "ocr-oracle", "raw": "{\"type\": \"none\"}"}
+{"event_id": "MF0009", "model": "ocr-oracle", "raw": "{\"type\": \"box\", \"bbox\": [355.517, 540.0, 450.088, 561.667]}"}
+{"event_id": "MF0011", "model": "ocr-oracle", "raw": "{\"type\": \"box\", \"bbox\": [703.354, 518.051, 819.211, 558.487]}"}
+{"event_id": "MF0012", "model": "ocr-oracle", "raw": "{\"type\": \"box\", \"bbox\": [429.842, 594.07, 509.022, 650.667]}"}
+{"event_id": "MF0013", "model": "ocr-oracle", "raw": "{\"type\": \"box\", \"bbox\": [415.873, 715.405, 450.794, 744.125]}"}
+{"event_id": "MF0015", "model": "ocr-oracle", "raw": "{\"type\": \"box\", \"bbox\": [258.73, 221.932, 274.603, 234.987]}"}
+{"event_id": "MF0016", "model": "ocr-oracle", "raw": "{\"type\": \"box\", \"bbox\": [430.106, 200.67, 511.164, 232.75]}"}
+{"event_id": "MF0017", "model": "ocr-oracle", "raw": "{\"type\": \"box\", \"bbox\": [589.862, 714.286, 691.244, 737.327]}"}
+{"event_id": "MF0018", "model": "ocr-oracle", "raw": "{\"type\": \"box\", \"bbox\": [763.886, 642.11, 812.367, 688.068]}"}
+{"event_id": "MF0019", "model": "ocr-oracle", "raw": "{\"type\": \"box\", \"bbox\": [681.26, 428.512, 772.953, 461.598]}"}
+{"event_id": "MF0021", "model": "ocr-oracle", "raw": "{\"type\": \"none\"}"}
+{"event_id": "MF0022", "model": "ocr-oracle", "raw": "{\"type\": \"none\"}"}
+{"event_id": "MF0023", "model": "ocr-oracle", "raw": "{\"type\": \"none\"}"}
+{"event_id": "MF0025", "model": "ocr-oracle", "raw": "{\"type\": \"box\", \"bbox\": [530.017, 750.0, 591.767, 771.667]}"}
+{"event_id": "MF0026", "model": "ocr-oracle", "raw": "{\"type\": \"box\", \"bbox\": [101.146, 724.758, 209.317, 748.576]}"}
+{"event_id": "MF0028", "model": "ocr-oracle", "raw": "{\"type\": \"box\", \"bbox\": [530.017, 750.0, 591.767, 771.667]}"}
+{"event_id": "MF0029", "model": "ocr-oracle", "raw": "{\"type\": \"box\", \"bbox\": [331.611, 260.017, 410.736, 275.218]}"}
+{"event_id": "MF0030", "model": "ocr-oracle", "raw": "{\"type\": \"box\", \"bbox\": [333.488, 138.857, 383.967, 192.775]}"}
+{"event_id": "MF0032", "model": "ocr-oracle", "raw": "{\"type\": \"box\", \"bbox\": [331.611, 260.017, 410.736, 275.218]}"}
+{"event_id": "MF0033", "model": "ocr-oracle", "raw": "{\"type\": \"box\", \"bbox\": [191.76, 374.132, 283.263, 459.262]}"}
+{"event_id": "MF0034", "model": "ocr-oracle", "raw": "{\"type\": \"box\", \"bbox\": [557.54, 947.205, 605.159, 968.944]}"}
+{"event_id": "MF0035", "model": "ocr-oracle", "raw": "{\"type\": \"box\", \"bbox\": [448.875, 687.395, 471.641, 814.827]}"}
+{"event_id": "MF0037", "model": "ocr-oracle", "raw": "{\"type\": \"box\", \"bbox\": [530.026, 156.69, 665.796, 181.338]}"}
+{"event_id": "MF0039", "model": "ocr-oracle", "raw": "{\"type\": \"none\"}"}
+{"event_id": "MF0040", "model": "ocr-oracle", "raw": "{\"type\": \"box\", \"bbox\": [148.825, 698.944, 234.987, 714.789]}"}
+{"event_id": "MF0041", "model": "ocr-oracle", "raw": "{\"type\": \"box\", \"bbox\": [262.705, 361.336, 324.107, 370.402]}"}
+{"event_id": "MF0042", "model": "ocr-oracle", "raw": "{\"type\": \"none\"}"}
+{"event_id": "MF0046", "model": "ocr-oracle", "raw": "{\"type\": \"box\", \"bbox\": [364.826, 357.357, 420.058, 367.868]}"}
+{"event_id": "MF0047", "model": "ocr-oracle", "raw": "{\"type\": \"none\"}"}
+{"event_id": "MF0048", "model": "ocr-oracle", "raw": "{\"type\": \"box\", \"bbox\": [152.616, 289.79, 207.849, 300.3]}"}
+{"event_id": "MF0049", "model": "ocr-oracle", "raw": "{\"type\": \"box\", \"bbox\": [312.057, 501.453, 429.078, 520.349]}"}
+{"event_id": "MF0050", "model": "ocr-oracle", "raw": "{\"type\": \"none\"}"}
+{"event_id": "MF0052", "model": "ocr-oracle", "raw": "{\"type\": \"box\", \"bbox\": [581.56, 725.291, 648.936, 741.451]}"}
+{"event_id": "MF0053", "model": "ocr-oracle", "raw": "{\"type\": \"none\"}"}
+{"event_id": "MF0054", "model": "ocr-oracle", "raw": "{\"type\": \"box\", \"bbox\": [137.898, 295.466, 194.951, 310.917]}"}
+{"event_id": "MF0056", "model": "ocr-oracle", "raw": "{\"type\": \"box\", \"bbox\": [258.694, 221.78, 312.527, 237.186]}"}
+{"event_id": "MF0059", "model": "ocr-oracle", "raw": "{\"type\": \"box\", \"bbox\": [345.93, 530.682, 431.686, 555.024]}"}
+{"event_id": "MF0063", "model": "ocr-oracle", "raw": "{\"type\": \"none\"}"}
+{"event_id": "MF0064", "model": "ocr-oracle", "raw": "{\"type\": \"box\", \"bbox\": [319.728, 543.081, 435.374, 566.58]}"}
+{"event_id": "MF0067", "model": "ocr-oracle", "raw": "{\"type\": \"box\", \"bbox\": [236.565, 594.016, 279.083, 616.069]}"}
+{"event_id": "MF0069", "model": "ocr-oracle", "raw": "{\"type\": \"box\", \"bbox\": [198.61, 247.855, 258.812, 307.411]}"}
+{"event_id": "MF0070", "model": "ocr-oracle", "raw": "{\"type\": \"box\", \"bbox\": [529.134, 854.768, 572.494, 924.875]}"}
+{"event_id": "MF0072", "model": "ocr-oracle", "raw": "{\"type\": \"box\", \"bbox\": [507.79, 311.092, 572.602, 340.869]}"}
+{"event_id": "MF0074", "model": "ocr-oracle", "raw": "{\"type\": \"box\", \"bbox\": [280.36, 760.174, 301.349, 767.442]}"}
+{"event_id": "MF0075", "model": "ocr-oracle", "raw": "{\"type\": \"box\", \"bbox\": [395.946, 690.953, 449.388, 710.963]}"}
+{"event_id": "MF0077", "model": "ocr-oracle", "raw": "{\"type\": \"box\", \"bbox\": [260.213, 685.067, 301.284, 734.772]}"}
+{"event_id": "MF0078", "model": "ocr-oracle", "raw": "{\"type\": \"box\", \"bbox\": [729.651, 387.218, 754.36, 404.135]}"}
+{"event_id": "MF0080", "model": "ocr-oracle", "raw": "{\"type\": \"box\", \"bbox\": [636.628, 911.585, 728.198, 928.571]}"}
+{"event_id": "MF0081", "model": "ocr-oracle", "raw": "{\"type\": \"none\"}"}
+{"event_id": "MF0082", "model": "ocr-oracle", "raw": "{\"type\": \"none\"}"}
+{"event_id": "MF0083", "model": "ocr-oracle", "raw": "{\"type\": \"none\"}"}
+{"event_id": "MF0101", "model": "ocr-oracle", "raw": "{\"type\": \"none\"}"}
+{"event_id": "MF0103", "model": "ocr-oracle", "raw": "{\"type\": \"box\", \"bbox\": [660.342, 856.445, 791.271, 869.141]}"}
+{"event_id": "MF0104", "model": "ocr-oracle", "raw": "{\"type\": \"box\", \"bbox\": [563.27, 294.424, 690.795, 311.721]}"}
+{"event_id": "MF0114", "model": "ocr-oracle", "raw": "{\"type\": \"none\"}"}
+{"event_id": "MF0117", "model": "ocr-oracle", "raw": "{\"type\": \"box\", \"bbox\": [433.14, 305.682, 511.628, 327.751]}"}
+{"event_id": "MF0118", "model": "ocr-oracle", "raw": "{\"type\": \"none\"}"}
+{"event_id": "MF0120", "model": "ocr-oracle", "raw": "{\"type\": \"none\"}"}
+{"event_id": "MF0121", "model": "ocr-oracle", "raw": "{\"type\": \"box\", \"bbox\": [262.705, 361.336, 324.107, 370.402]}"}
+{"event_id": "MF0126", "model": "ocr-oracle", "raw": "{\"type\": \"none\"}"}
+{"event_id": "MF0127", "model": "ocr-oracle", "raw": "{\"type\": \"box\", \"bbox\": [643.617, 630.814, 687.943, 642.442]}"}
+{"event_id": "MF0131", "model": "ocr-oracle", "raw": "{\"type\": \"none\"}"}
+{"event_id": "MF0135", "model": "ocr-oracle", "raw": "{\"type\": \"none\"}"}
+{"event_id": "MF0136", "model": "ocr-oracle", "raw": "{\"type\": \"none\"}"}
+{"event_id": "MF0138", "model": "ocr-oracle", "raw": "{\"type\": \"box\", \"bbox\": [483.402, 642.496, 562.711, 672.675]}"}
+{"event_id": "NC-EPI-001", "model": "ocr-oracle", "raw": "{\"type\": \"box\", \"bbox\": [477.029, 352.277, 509.536, 372.128]}"}
+{"event_id": "NC-EPI-002", "model": "ocr-oracle", "raw": "{\"type\": \"box\", \"bbox\": [504.495, 413.954, 520.631, 440.852]}"}
+{"event_id": "NC-EPI-004", "model": "ocr-oracle", "raw": "{\"type\": \"box\", \"bbox\": [737.05, 816.554, 766.691, 825.827]}"}
+{"event_id": "NC-EPI-005", "model": "ocr-oracle", "raw": "{\"type\": \"box\", \"bbox\": [606.538, 216.478, 640.14, 236.385]}"}
+{"event_id": "NC-EPI-006", "model": "ocr-oracle", "raw": "{\"type\": \"box\", \"bbox\": [392.464, 384.72, 425.822, 400.571]}"}
+{"event_id": "NC-EPI-007", "model": "ocr-oracle", "raw": "{\"type\": \"box\", \"bbox\": [327.372, 729.214, 355.448, 776.544]}"}
+{"event_id": "NC-EPI-009", "model": "ocr-oracle", "raw": "{\"type\": \"box\", \"bbox\": [412.938, 579.098, 441.266, 616.415]}"}
+{"event_id": "NC-EPI-010", "model": "ocr-oracle", "raw": "{\"type\": \"box\", \"bbox\": [717.549, 536.811, 743.93, 557.178]}"}
+{"event_id": "NC-EPI-011", "model": "ocr-oracle", "raw": "{\"type\": \"box\", \"bbox\": [591.692, 591.233, 622.489, 638.877]}"}
+{"event_id": "NC-EPI-012", "model": "ocr-oracle", "raw": "{\"type\": \"box\", \"bbox\": [323.979, 388.7, 343.179, 395.113]}"}
+{"event_id": "NC-EPI-013", "model": "ocr-oracle", "raw": "{\"type\": \"box\", \"bbox\": [559.839, 453.007, 587.092, 471.153]}"}
+{"event_id": "NC-EPI-016", "model": "ocr-oracle", "raw": "{\"type\": \"box\", \"bbox\": [578.532, 86.549, 583.383, 143.113]}"}
+{"event_id": "NC-SF-005", "model": "ocr-oracle", "raw": "{\"type\": \"none\"}"}
+{"event_id": "NC-SF-006", "model": "ocr-oracle", "raw": "{\"type\": \"none\"}"}
+{"event_id": "NC-SF-007", "model": "ocr-oracle", "raw": "{\"type\": \"none\"}"}
+{"event_id": "NC-SF-008", "model": "ocr-oracle", "raw": "{\"type\": \"none\"}"}
+{"event_id": "NC-SF-009", "model": "ocr-oracle", "raw": "{\"type\": \"none\"}"}
+{"event_id": "NC-SF-010", "model": "ocr-oracle", "raw": "{\"type\": \"none\"}"}
+{"event_id": "NC-SF-011", "model": "ocr-oracle", "raw": "{\"type\": \"none\"}"}
+{"event_id": "NC-SF-012", "model": "ocr-oracle", "raw": "{\"type\": \"none\"}"}
+{"event_id": "NC-WW1-001", "model": "ocr-oracle", "raw": "{\"type\": \"none\"}"}
+{"event_id": "NC-WW1-005", "model": "ocr-oracle", "raw": "{\"type\": \"box\", \"bbox\": [49.844, 303.045, 115.217, 355.922]}"}
+{"event_id": "NC-WW1-007", "model": "ocr-oracle", "raw": "{\"type\": \"none\"}"}
+{"event_id": "NC-WW1-010", "model": "ocr-oracle", "raw": "{\"type\": \"none\"}"}
+{"event_id": "NC-WW1-011", "model": "ocr-oracle", "raw": "{\"type\": \"box\", \"bbox\": [105.542, 120.469, 237.131, 142.612]}"}
+{"event_id": "NC-WW1-014", "model": "ocr-oracle", "raw": "{\"type\": \"none\"}"}
+{"event_id": "NC-WW1-017", "model": "ocr-oracle", "raw": "{\"type\": \"none\"}"}
+{"event_id": "NC-WW1-020", "model": "ocr-oracle", "raw": "{\"type\": \"box\", \"bbox\": [809.679, 566.389, 837.637, 631.624]}"}
+{"event_id": "NC-WW1-021", "model": "ocr-oracle", "raw": "{\"type\": \"box\", \"bbox\": [917.151, 456.522, 966.57, 479.933]}"}
+{"event_id": "NC-WW1-024", "model": "ocr-oracle", "raw": "{\"type\": \"box\", \"bbox\": [329.52, 428.023, 420.541, 476.211]}"}
+{"event_id": "NC-WW1-025", "model": "ocr-oracle", "raw": "{\"type\": \"box\", \"bbox\": [200.263, 342.844, 267.679, 446.981]}"}
+{"event_id": "NC-WW1-027", "model": "ocr-oracle", "raw": "{\"type\": \"box\", \"bbox\": [582.5, 441.86, 685.0, 460.756]}"}
+{"event_id": "NC-WW1-028", "model": "ocr-oracle", "raw": "{\"type\": \"none\"}"}
+{"event_id": "NC-WW1-031", "model": "ocr-oracle", "raw": "{\"type\": \"box\", \"bbox\": [619.197, 394.101, 721.2, 409.456]}"}
+{"event_id": "NC-WW1-032", "model": "ocr-oracle", "raw": "{\"type\": \"box\", \"bbox\": [246.287, 724.156, 310.224, 758.023]}"}
+{"event_id": "NC-WW1-034", "model": "ocr-oracle", "raw": "{\"type\": \"box\", \"bbox\": [619.197, 394.101, 721.2, 409.456]}"}
+{"event_id": "NC-WW1-036", "model": "ocr-oracle", "raw": "{\"type\": \"box\", \"bbox\": [546.512, 595.349, 588.663, 620.155]}"}
+{"event_id": "NC-WW1-040", "model": "ocr-oracle", "raw": "{\"type\": \"box\", \"bbox\": [165.698, 274.419, 315.407, 294.574]}"}
+{"event_id": "NC-WW1-041", "model": "ocr-oracle", "raw": "{\"type\": \"box\", \"bbox\": [412.602, 354.651, 581.301, 386.628]}"}
+{"event_id": "NC-WW1-042", "model": "ocr-oracle", "raw": "{\"type\": \"box\", \"bbox\": [385.271, 414.969, 491.763, 558.567]}"}
+{"event_id": "NC-WW1-043", "model": "ocr-oracle", "raw": "{\"type\": \"box\", \"bbox\": [236.077, 255.304, 311.086, 320.849]}"}
+{"event_id": "NC-WW1-046", "model": "ocr-oracle", "raw": "{\"type\": \"none\"}"}
+{"event_id": "NC-WW1-048", "model": "ocr-oracle", "raw": "{\"type\": \"box\", \"bbox\": [521.02, 793.458, 698.625, 878.635]}"}
+{"event_id": "NC-WW1-049", "model": "ocr-oracle", "raw": "{\"type\": \"box\", \"bbox\": [309.462, 670.659, 407.107, 711.231]}"}
+{"event_id": "NC-WW1-052", "model": "ocr-oracle", "raw": "{\"type\": \"box\", \"bbox\": [388.879, 290.94, 433.642, 301.3]}"}
+{"event_id": "NC-WW1-054", "model": "ocr-oracle", "raw": "{\"type\": \"box\", \"bbox\": [223.611, 511.908, 337.436, 560.052]}"}
+{"event_id": "NC-WW1-059", "model": "ocr-oracle", "raw": "{\"type\": \"box\", \"bbox\": [373.353, 750.0, 491.947, 764.535]}"}
+{"event_id": "NC-WW1-061", "model": "ocr-oracle", "raw": "{\"type\": \"box\", \"bbox\": [395.205, 489.282, 516.948, 515.078]}"}
+{"event_id": "NC2-DS-001", "model": "ocr-oracle", "raw": "{\"type\": \"box\", \"bbox\": [666.788, 526.496, 673.328, 531.444]}"}
+{"event_id": "NC2-DS-002", "model": "ocr-oracle", "raw": "{\"type\": \"box\", \"bbox\": [666.788, 526.496, 673.328, 531.444]}"}
+{"event_id": "NC2-DS-004", "model": "ocr-oracle", "raw": "{\"type\": \"none\"}"}
+{"event_id": "NC2-DS-005", "model": "ocr-oracle", "raw": "{\"type\": \"box\", \"bbox\": [434.06, 404.36, 446.201, 438.904]}"}
+{"event_id": "NC2-DS-006", "model": "ocr-oracle", "raw": "{\"type\": \"box\", \"bbox\": [710.556, 610.704, 736.21, 618.682]}"}
+{"event_id": "NC2-DS-007", "model": "ocr-oracle", "raw": "{\"type\": \"box\", \"bbox\": [838.89, 641.387, 846.058, 712.595]}"}
+{"event_id": "NC2-DS-008", "model": "ocr-oracle", "raw": "{\"type\": \"box\", \"bbox\": [940.46, 538.923, 980.827, 573.387]}"}
+{"event_id": "NC2-DS-009", "model": "ocr-oracle", "raw": "{\"type\": \"none\"}"}
+{"event_id": "NC2-DS-010", "model": "ocr-oracle", "raw": "{\"type\": \"box\", \"bbox\": [306.868, 537.461, 311.773, 580.984]}"}
+{"event_id": "NC2-DS-011", "model": "ocr-oracle", "raw": "{\"type\": \"box\", \"bbox\": [504.36, 304.817, 512.536, 333.056]}"}
+{"event_id": "NC2-DS-012", "model": "ocr-oracle", "raw": "{\"type\": \"box\", \"bbox\": [738.662, 541.189, 804.17, 567.17]}"}
+{"event_id": "NC2-DS-013", "model": "ocr-oracle", "raw": "{\"type\": \"none\"}"}
+{"event_id": "NC2-DS-014", "model": "ocr-oracle", "raw": "{\"type\": \"none\"}"}
+{"event_id": "NC2-DS-015", "model": "ocr-oracle", "raw": "{\"type\": \"box\", \"bbox\": [738.662, 541.189, 804.17, 567.17]}"}
+{"event_id": "NC2-DS-016", "model": "ocr-oracle", "raw": "{\"type\": \"box\", \"bbox\": [559.208, 411.753, 576.562, 457.229]}"}
+{"event_id": "NC2-DS-017", "model": "ocr-oracle", "raw": "{\"type\": \"box\", \"bbox\": [647.109, 410.283, 658.285, 456.612]}"}
+{"event_id": "NC2-DS-018", "model": "ocr-oracle", "raw": "{\"type\": \"box\", \"bbox\": [170.269, 607.495, 186.704, 650.067]}"}
+{"event_id": "NC2-DS-019", "model": "ocr-oracle", "raw": "{\"type\": \"box\", \"bbox\": [126.266, 804.141, 450.412, 820.313]}"}
+{"event_id": "NC2-DS-021", "model": "ocr-oracle", "raw": "{\"type\": \"box\", \"bbox\": [828.549, 359.558, 849.377, 385.62]}"}
+{"event_id": "NC2-DS-022", "model": "ocr-oracle", "raw": "{\"type\": \"box\", \"bbox\": [828.549, 359.558, 849.377, 385.62]}"}
+{"event_id": "NC2-DS-023", "model": "ocr-oracle", "raw": "{\"type\": \"box\", \"bbox\": [643.599, 222.575, 660.53, 236.631]}"}
+{"event_id": "NC2-DS-024", "model": "ocr-oracle", "raw": "{\"type\": \"none\"}"}
+{"event_id": "NC2-DS-026", "model": "ocr-oracle", "raw": "{\"type\": \"box\", \"bbox\": [370.869, 68.102, 420.441, 75.113]}"}
+{"event_id": "NC2-DS-027", "model": "ocr-oracle", "raw": "{\"type\": \"box\", \"bbox\": [858.964, 881.987, 895.97, 926.992]}"}
+{"event_id": "NC2-DS-028", "model": "ocr-oracle", "raw": "{\"type\": \"none\"}"}
+{"event_id": "NC2-DS-029", "model": "ocr-oracle", "raw": "{\"type\": \"box\", \"bbox\": [873.584, 487.17, 904.508, 600.528]}"}
+{"event_id": "NC2-DS-030", "model": "ocr-oracle", "raw": "{\"type\": \"box\", \"bbox\": [416.023, 315.183, 486.866, 324.128]}"}
+{"event_id": "NC2-DS-031", "model": "ocr-oracle", "raw": "{\"type\": \"box\", \"bbox\": [277.664, 517.999, 346.423, 533.656]}"}
+{"event_id": "NC2-DS-032", "model": "ocr-oracle", "raw": "{\"type\": \"box\", \"bbox\": [280.837, 247.277, 358.262, 260.55]}"}
+{"event_id": "NC2-DS-033", "model": "ocr-oracle", "raw": "{\"type\": \"box\", \"bbox\": [574.76, 323.317, 671.269, 332.737]}"}
+{"event_id": "NC2-DS-034", "model": "ocr-oracle", "raw": "{\"type\": \"box\", \"bbox\": [625.227, 473.365, 649.5, 487.408]}"}
+{"event_id": "NC2-DS-035", "model": "ocr-oracle", "raw": "{\"type\": \"box\", \"bbox\": [680.138, 464.353, 701.929, 476.453]}"}
+{"event_id": "NC2-DS-036", "model": "ocr-oracle", "raw": "{\"type\": \"box\", \"bbox\": [634.259, 636.482, 643.658, 653.364]}"}
+{"event_id": "NC2-DS-037", "model": "ocr-oracle", "raw": "{\"type\": \"box\", \"bbox\": [677.397, 552.435, 710.7, 569.113]}"}
+{"event_id": "NC2-DS-038", "model": "ocr-oracle", "raw": "{\"type\": \"none\"}"}
+{"event_id": "NC2-DS-039", "model": "ocr-oracle", "raw": "{\"type\": \"none\"}"}
+{"event_id": "NC2-DS-040", "model": "ocr-oracle", "raw": "{\"type\": \"box\", \"bbox\": [772.283, 261.318, 806.547, 330.068]}"}
+{"event_id": "NC2-DS-041", "model": "ocr-oracle", "raw": "{\"type\": \"box\", \"bbox\": [498.265, 409.72, 518.595, 456.088]}"}
+{"event_id": "NC2-DS-042", "model": "ocr-oracle", "raw": "{\"type\": \"box\", \"bbox\": [390.307, 538.658, 416.123, 593.467]}"}
+{"event_id": "NC2-DS-043", "model": "ocr-oracle", "raw": "{\"type\": \"box\", \"bbox\": [867.213, 318.633, 904.967, 325.087]}"}
+{"event_id": "NC2-DS-044", "model": "ocr-oracle", "raw": "{\"type\": \"box\", \"bbox\": [745.272, 551.118, 763.524, 558.907]}"}
+{"event_id": "NC2-DS-045", "model": "ocr-oracle", "raw": "{\"type\": \"box\", \"bbox\": [784.383, 481.018, 802.635, 495.18]}"}
+{"event_id": "NC2-DS-046", "model": "ocr-oracle", "raw": "{\"type\": \"box\", \"bbox\": [238.574, 534.124, 249.655, 539.789]}"}
+{"event_id": "NC2-DS-047", "model": "ocr-oracle", "raw": "{\"type\": \"none\"}"}
+{"event_id": "NC2-DS-048", "model": "ocr-oracle", "raw": "{\"type\": \"box\", \"bbox\": [651.28, 583.781, 699.878, 588.97]}"}
+{"event_id": "NC2-DS-049", "model": "ocr-oracle", "raw": "{\"type\": \"none\"}"}
+{"event_id": "NC2-DS-050", "model": "ocr-oracle", "raw": "{\"type\": \"none\"}"}
+{"event_id": "NC2-DS-051", "model": "ocr-oracle", "raw": "{\"type\": \"none\"}"}
+{"event_id": "NC2-DS-052", "model": "ocr-oracle", "raw": "{\"type\": \"box\", \"bbox\": [262.181, 419.167, 282.146, 427.492]}"}
+{"event_id": "NC2-PH-001", "model": "ocr-oracle", "raw": "{\"type\": \"box\", \"bbox\": [270.621, 507.83, 295.149, 537.553]}"}
+{"event_id": "NC2-PH-002", "model": "ocr-oracle", "raw": "{\"type\": \"box\", \"bbox\": [393.507, 760.064, 461.395, 839.754]}"}
+{"event_id": "NC2-PH-003", "model": "ocr-oracle", "raw": "{\"type\": \"none\"}"}
+{"event_id": "NC2-PH-004", "model": "ocr-oracle", "raw": "{\"type\": \"box\", \"bbox\": [238.684, 811.576, 317.82, 826.954]}"}
+{"event_id": "NC2-PH-005", "model": "ocr-oracle", "raw": "{\"type\": \"box\", \"bbox\": [808.488, 37.772, 867.27, 49.233]}"}
+{"event_id": "NC2-PH-007", "model": "ocr-oracle", "raw": "{\"type\": \"none\"}"}
+{"event_id": "NC2-PH-008", "model": "ocr-oracle", "raw": "{\"type\": \"box\", \"bbox\": [263.096, 687.944, 289.693, 692.184]}"}
+{"event_id": "NC2-PH-009", "model": "ocr-oracle", "raw": "{\"type\": \"box\", \"bbox\": [388.33, 674.685, 408.946, 707.099]}"}
+{"event_id": "NC2-PH-010", "model": "ocr-oracle", "raw": "{\"type\": \"box\", \"bbox\": [420.097, 532.864, 438.595, 577.537]}"}
+{"event_id": "NC2-PH-011", "model": "ocr-oracle", "raw": "{\"type\": \"box\", \"bbox\": [300.551, 251.272, 328.339, 258.903]}"}
+{"event_id": "NC2-PH-013", "model": "ocr-oracle", "raw": "{\"type\": \"box\", \"bbox\": [131.904, 698.229, 177.689, 704.391]}"}
+{"event_id": "NC2-PH-014", "model": "ocr-oracle", "raw": "{\"type\": \"none\"}"}
+{"event_id": "NC2-PH-015", "model": "ocr-oracle", "raw": "{\"type\": \"none\"}"}
+{"event_id": "NC2-PH-016", "model": "ocr-oracle", "raw": "{\"type\": \"box\", \"bbox\": [508.609, 399.865, 556.093, 409.285]}"}
+{"event_id": "NC2-PH-017", "model": "ocr-oracle", "raw": "{\"type\": \"box\", \"bbox\": [537.227, 602.88, 589.888, 617.776]}"}
+{"event_id": "NC2-PH-018", "model": "ocr-oracle", "raw": "{\"type\": \"box\", \"bbox\": [414.04, 447.327, 452.293, 461.652]}"}
+{"event_id": "NC2-PH-019", "model": "ocr-oracle", "raw": "{\"type\": \"box\", \"bbox\": [612.735, 567.964, 669.719, 583.128]}"}
+{"event_id": "NC2-PH-020", "model": "ocr-oracle", "raw": "{\"type\": \"none\"}"}
+{"event_id": "NC2-PH-021", "model": "ocr-oracle", "raw": "{\"type\": \"box\", \"bbox\": [410.3, 496.414, 425.067, 507.303]}"}
+{"event_id": "NC2-PH-022", "model": "ocr-oracle", "raw": "{\"type\": \"box\", \"bbox\": [363.478, 825.005, 380.307, 834.973]}"}
+{"event_id": "NC2-PH-023", "model": "ocr-oracle", "raw": "{\"type\": \"box\", \"bbox\": [532.358, 853.273, 589.901, 878.511]}"}
+{"event_id": "NC2-PH-024", "model": "ocr-oracle", "raw": "{\"type\": \"box\", \"bbox\": [545.984, 457.623, 600.376, 512.764]}"}
+{"event_id": "NC2-PH-025", "model": "ocr-oracle", "raw": "{\"type\": \"box\", \"bbox\": [545.984, 457.623, 600.376, 512.764]}"}
+{"event_id": "NC2-PH-026", "model": "ocr-oracle", "raw": "{\"type\": \"none\"}"}
+{"event_id": "NC2-PH-027", "model": "ocr-oracle", "raw": "{\"type\": \"box\", \"bbox\": [485.581, 483.382, 525.612, 518.576]}"}
+{"event_id": "NC2-PH-028", "model": "ocr-oracle", "raw": "{\"type\": \"none\"}"}
+{"event_id": "NC2-PH-033", "model": "ocr-oracle", "raw": "{\"type\": \"box\", \"bbox\": [131.585, 509.246, 211.167, 541.411]}"}
+{"event_id": "NC2-PH-035", "model": "ocr-oracle", "raw": "{\"type\": \"box\", \"bbox\": [514.167, 312.79, 541.416, 358.64]}"}
+{"event_id": "NC2-PH-037", "model": "ocr-oracle", "raw": "{\"type\": \"box\", \"bbox\": [341.418, 527.4, 354.008, 546.138]}"}
+{"event_id": "NC2-PH-038", "model": "ocr-oracle", "raw": "{\"type\": \"box\", \"bbox\": [558.284, 667.365, 564.271, 699.844]}"}
+{"event_id": "NC2-PH-039", "model": "ocr-oracle", "raw": "{\"type\": \"none\"}"}
+{"event_id": "NC2-PH-040", "model": "ocr-oracle", "raw": "{\"type\": \"none\"}"}
+{"event_id": "NC2-PH-041", "model": "ocr-oracle", "raw": "{\"type\": \"box\", \"bbox\": [357.24, 344.97, 373.855, 361.536]}"}
+{"event_id": "NC2-PH-042", "model": "ocr-oracle", "raw": "{\"type\": \"box\", \"bbox\": [307.392, 509.659, 386.695, 530.336]}"}
+{"event_id": "NC2-PH-043", "model": "ocr-oracle", "raw": "{\"type\": \"box\", \"bbox\": [81.524, 317.569, 94.586, 342.849]}"}
+{"event_id": "NC2-PH-045", "model": "ocr-oracle", "raw": "{\"type\": \"box\", \"bbox\": [607.854, 685.073, 637.422, 697.64]}"}
+{"event_id": "NC2-PH-046", "model": "ocr-oracle", "raw": "{\"type\": \"box\", \"bbox\": [406.531, 505.241, 437.994, 560.067]}"}
+{"event_id": "NC2-SP-002", "model": "ocr-oracle", "raw": "{\"type\": \"box\", \"bbox\": [483.648, 121.917, 516.897, 130.374]}"}
+{"event_id": "NC2-SP-003", "model": "ocr-oracle", "raw": "{\"type\": \"box\", \"bbox\": [462.936, 120.507, 482.013, 130.374]}"}
+{"event_id": "NC2-SP-004", "model": "ocr-oracle", "raw": "{\"type\": \"none\"}"}
+{"event_id": "NC2-SP-005", "model": "ocr-oracle", "raw": "{\"type\": \"box\", \"bbox\": [777.616, 429.41, 802.689, 436.458]}"}
+{"event_id": "NC2-SP-006", "model": "ocr-oracle", "raw": "{\"type\": \"none\"}"}
+{"event_id": "NC2-SP-007", "model": "ocr-oracle", "raw": "{\"type\": \"box\", \"bbox\": [149.936, 464.687, 170.164, 517.752]}"}
+{"event_id": "NC2-SP-008", "model": "ocr-oracle", "raw": "{\"type\": \"box\", \"bbox\": [156.174, 522.399, 208.033, 545.782]}"}
+{"event_id": "NC2-SP-009", "model": "ocr-oracle", "raw": "{\"type\": \"box\", \"bbox\": [352.618, 370.153, 380.684, 384.762]}"}
+{"event_id": "NC2-SP-010", "model": "ocr-oracle", "raw": "{\"type\": \"box\", \"bbox\": [393.236, 436.5, 445.975, 454.16]}"}
+{"event_id": "NC2-SP-011", "model": "ocr-oracle", "raw": "{\"type\": \"box\", \"bbox\": [363.681, 684.996, 395.564, 729.919]}"}
+{"event_id": "NC2-SP-012", "model": "ocr-oracle", "raw": "{\"type\": \"box\", \"bbox\": [393.236, 436.5, 445.975, 454.16]}"}
+{"event_id": "NC2-SP-014", "model": "ocr-oracle", "raw": "{\"type\": \"none\"}"}
+{"event_id": "NC2-SP-015", "model": "ocr-oracle", "raw": "{\"type\": \"none\"}"}
+{"event_id": "NC2-SP-016", "model": "ocr-oracle", "raw": "{\"type\": \"none\"}"}
+{"event_id": "NC2-SP-017", "model": "ocr-oracle", "raw": "{\"type\": \"box\", \"bbox\": [853.327, 327.851, 940.821, 357.593]}"}
+{"event_id": "NC2-SP-018", "model": "ocr-oracle", "raw": "{\"type\": \"box\", \"bbox\": [433.249, 874.847, 484.646, 904.037]}"}
+{"event_id": "NC2-SP-019", "model": "ocr-oracle", "raw": "{\"type\": \"none\"}"}
+{"event_id": "NC2-SP-020", "model": "ocr-oracle", "raw": "{\"type\": \"none\"}"}
+{"event_id": "NC2-SP-021", "model": "ocr-oracle", "raw": "{\"type\": \"none\"}"}
+{"event_id": "NC2-SP-022", "model": "ocr-oracle", "raw": "{\"type\": \"box\", \"bbox\": [258.607, 878.513, 305.428, 917.752]}"}
+{"event_id": "NC2-SP-023", "model": "ocr-oracle", "raw": "{\"type\": \"box\", \"bbox\": [821.433, 340.048, 874.274, 345.61]}"}
+{"event_id": "NC2-SP-024", "model": "ocr-oracle", "raw": "{\"type\": \"box\", \"bbox\": [838.794, 353.38, 877.193, 365.79]}"}
+{"event_id": "NC2-SP-025", "model": "ocr-oracle", "raw": "{\"type\": \"box\", \"bbox\": [542.832, 408.737, 588.207, 448.893]}"}
+{"event_id": "NC2-SP-026", "model": "ocr-oracle", "raw": "{\"type\": \"box\", \"bbox\": [511.516, 305.859, 557.014, 335.994]}"}
+{"event_id": "NC2-SP-027", "model": "ocr-oracle", "raw": "{\"type\": \"box\", \"bbox\": [691.674, 272.312, 722.123, 297.571]}"}
+{"event_id": "NC2-SP-028", "model": "ocr-oracle", "raw": "{\"type\": \"none\"}"}
+{"event_id": "NC2-SP-029", "model": "ocr-oracle", "raw": "{\"type\": \"box\", \"bbox\": [450.708, 408.576, 491.43, 519.668]}"}
+{"event_id": "NC2-SP-030", "model": "ocr-oracle", "raw": "{\"type\": \"box\", \"bbox\": [450.708, 408.576, 491.43, 519.668]}"}
+{"event_id": "NC2-SP-031", "model": "ocr-oracle", "raw": "{\"type\": \"box\", \"bbox\": [783.499, 411.156, 821.626, 438.447]}"}
+{"event_id": "NC2-SP-032", "model": "ocr-oracle", "raw": "{\"type\": \"box\", \"bbox\": [783.499, 411.156, 821.626, 438.447]}"}
+{"event_id": "NC2-SP-033", "model": "ocr-oracle", "raw": "{\"type\": \"box\", \"bbox\": [695.938, 510.582, 726.427, 601.596]}"}
+{"event_id": "NC2-SP-034", "model": "ocr-oracle", "raw": "{\"type\": \"box\", \"bbox\": [591.337, 625.847, 610.113, 668.291]}"}
+{"event_id": "NC2-SP-035", "model": "ocr-oracle", "raw": "{\"type\": \"box\", \"bbox\": [620.643, 702.15, 660.849, 738.764]}"}
+{"event_id": "NC2-SP-037", "model": "ocr-oracle", "raw": "{\"type\": \"box\", \"bbox\": [768.503, 120.637, 790.309, 139.468]}"}
+{"event_id": "NC2-SP-038", "model": "ocr-oracle", "raw": "{\"type\": \"box\", \"bbox\": [311.41, 261.642, 326.89, 299.517]}"}
+{"event_id": "NC2-SP-039", "model": "ocr-oracle", "raw": "{\"type\": \"box\", \"bbox\": [399.903, 317.591, 421.346, 362.152]}"}
+{"event_id": "NC2-SP-040", "model": "ocr-oracle", "raw": "{\"type\": \"box\", \"bbox\": [326.292, 475.449, 348.994, 521.51]}"}
+{"event_id": "NC2-SP-041", "model": "ocr-oracle", "raw": "{\"type\": \"box\", \"bbox\": [893.714, 870.485, 918.786, 876.646]}"}
+{"event_id": "NC2-SP-042", "model": "ocr-oracle", "raw": "{\"type\": \"box\", \"bbox\": [570.588, 466.065, 609.773, 476.212]}"}
+{"event_id": "NC2-SP-043", "model": "ocr-oracle", "raw": "{\"type\": \"box\", \"bbox\": [248.833, 351.029, 291.711, 369.507]}"}
+{"event_id": "NC2-SP-044", "model": "ocr-oracle", "raw": "{\"type\": \"box\", \"bbox\": [220.078, 340.775, 239.993, 352.801]}"}
+{"event_id": "NC2-SP-045", "model": "ocr-oracle", "raw": "{\"type\": \"box\", \"bbox\": [624.827, 932.588, 725.466, 949.558]}"}
+{"event_id": "NC2-SP-046", "model": "ocr-oracle", "raw": "{\"type\": \"box\", \"bbox\": [525.507, 898.625, 587.107, 940.466]}"}
+{"event_id": "NC2-SP-047", "model": "ocr-oracle", "raw": "{\"type\": \"box\", \"bbox\": [799.964, 902.009, 812.5, 908.181]}"}
+{"event_id": "NC2-SP-048", "model": "ocr-oracle", "raw": "{\"type\": \"box\", \"bbox\": [723.001, 478.668, 742.297, 502.899]}"}
+{"event_id": "NC2-SP-049", "model": "ocr-oracle", "raw": "{\"type\": \"box\", \"bbox\": [59.405, 613.276, 114.903, 648.28]}"}
+{"event_id": "NC2-SP-050", "model": "ocr-oracle", "raw": "{\"type\": \"box\", \"bbox\": [556.207, 591.642, 578.887, 628.492]}"}
+{"event_id": "NC2-SP-051", "model": "ocr-oracle", "raw": "{\"type\": \"box\", \"bbox\": [586.531, 621.609, 638.043, 644.026]}"}
+{"event_id": "NC2-SP-052", "model": "ocr-oracle", "raw": "{\"type\": \"box\", \"bbox\": [220.203, 487.375, 278.525, 502.326]}"}
+{"event_id": "NC2-SP-053", "model": "ocr-oracle", "raw": "{\"type\": \"box\", \"bbox\": [346.424, 663.611, 413.886, 680.428]}"}
+{"event_id": "NC2-SP-054", "model": "ocr-oracle", "raw": "{\"type\": \"box\", \"bbox\": [540.743, 344.996, 640.706, 389.681]}"}
+{"event_id": "NC2-SP-055", "model": "ocr-oracle", "raw": "{\"type\": \"box\", \"bbox\": [187.535, 645.27, 259.721, 671.575]}"}
+{"event_id": "NC2-SP-056", "model": "ocr-oracle", "raw": "{\"type\": \"box\", \"bbox\": [144.438, 488.444, 173.977, 501.537]}"}
+{"event_id": "NC2-SP-057", "model": "ocr-oracle", "raw": "{\"type\": \"box\", \"bbox\": [256.744, 718.671, 327.708, 730.365]}"}
+{"event_id": "NC2-SP-058", "model": "ocr-oracle", "raw": "{\"type\": \"box\", \"bbox\": [274.038, 457.394, 380.857, 484.771]}"}
+{"event_id": "NC2-SP-060", "model": "ocr-oracle", "raw": "{\"type\": \"box\", \"bbox\": [350.34, 702.036, 366.369, 708.992]}"}
+{"event_id": "Z0002", "model": "ocr-oracle", "raw": "{\"type\": \"box\", \"bbox\": [342.254, 28.462, 403.291, 62.085]}"}
+{"event_id": "Z0009", "model": "ocr-oracle", "raw": "{\"type\": \"box\", \"bbox\": [829.47, 24.515, 985.099, 47.965]}"}
+{"event_id": "Z0010", "model": "ocr-oracle", "raw": "{\"type\": \"none\"}"}
