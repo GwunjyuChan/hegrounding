@@ -263,7 +263,7 @@ s = new_slide("A New Task: From Historical Text to a Region on the Historical Ma
     "[Check the wording against the papers before the meeting.]"))
 rows = [["", ("This benchmark", WHITE), "FRIEDA", "OmniMapBench", "MapRef"],
         ["Maps", ("Historical scans, 1799–1919", BLUE), "Real maps in modern reports", "Modern maps", "Mostly generated maps"],
-        ["Input text", ("Verbatim period passage (EN / FR / DE)", BLUE), "Question", "Question", "Referring expression"],
+        ["Input text", ("Historical narrative paragraph (verbatim; EN / FR / DE)", BLUE), "Question", "Question", "Referring expression"],
         ["Output", ("Region or line on the map", BLUE), "Text answer", "Text answer", "Box / mask"],
         ["Scoring", ("IoU, scale-aware line buffer", BLUE), "Accuracy", "Accuracy", "Overlap"]]
 table(s, 0.3, 1.35, 12.7, rows, [1.7, 3.5, 2.6, 2.3, 2.6], size=15, row_h=0.62)
@@ -275,7 +275,7 @@ tb(s, 0.6, 5.05, 12.1, 1.05, [[("To our knowledge, the first benchmark ", True),
 # =====================================================================
 # 6  Task
 s = new_slide("Task: Map + Passage + Question → Region or Line", notes=(
-    "Formal task: given a historical map M, a verbatim passage e and a question q about one event detail, output one region or line g on M. Compared with August (place name -> one point), the input is now a full narrative passage and the output a region or a line. One example end to end. Input: the scanned map, the full paragraph from Acland's 1856 memoir on cholera in Oxford, and a "
+    "Formal task: given a historical map M, a historical narrative paragraph e (verbatim) and a question q about one event detail, output one region or line g on M. Compared with August (place name -> one point), the input is now a full narrative passage and the output a region or a line. One example end to end. Input: the scanned map, the full paragraph from Acland's 1856 memoir on cholera in Oxford, and a "
     "question. The question cannot be answered from the map alone: the text ranks the parishes (gaol first, St Thomas's second, "
     "New Hincksey third). Output: one JSON object, a box or a line, coordinates 0-1000 relative to the image. The gold region "
     "is shown in green. Every model gets one call per question, image first, then the passage, then the question, no examples, "

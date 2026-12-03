@@ -1,6 +1,6 @@
 # Presenter Script — December Supervisor Meeting
 
-2026-11-29; restructured 2026-12-03; OCR backup slide added 2026-12-03 (structure follows the 26 Aug and 28 Oct decks: outline → task → benchmark → results → summary → next steps; content shows the results of August–December) · Lukaka · Online version: https://claude.ai/artifact/GKzBPSFcQtGgT4tg6FjRud (not yet updated to this version)
+2026-11-29; restructured 2026-12-03; OCR backup slide added 2026-12-03 (structure follows the 26 Aug and 28 Oct decks: outline → task → benchmark → results → summary → next steps; content shows the results of August–December) · Lukaka · Online version: https://claude.ai/artifact/GKzBPSFcQtGgT4tg6FjRud (synced 2026-12-03)
 
 Deck: `slides/2026-12_supervisor/slides_2026-12_supervisor.pptx`. Main results come from the official main table of 29 Nov (`docs/design/eval_final260_main_results_20261129.md`). The model-size finding comes from `qwen_size_scaling_results_20261130.md` and the language finding from `language_ablation_results_20261130.md`. The positioning table comes from `dataset_assessment_20261124.md` section 5.
 
@@ -49,7 +49,7 @@ Vision–language models claim to ground language in images, but they are mostly
 
 How does this compare with existing map benchmarks? FRIEDA, OmniMapBench and MapRef are three recent ones. They use modern or generated maps. They ask a question or give a short referring expression. And except for MapRef, they score a text answer.
 
-This benchmark is different on every row. It uses real historical scans from 1799 to 1919. The input is a verbatim period passage, in English, French or German. The answer is a region or a line on the map, scored by overlap. To our knowledge, it is the first benchmark that asks a model to read a historical narrative and draw where the event happened on the map of its time.
+This benchmark is different on every row. It uses real historical scans from 1799 to 1919. The input is a historical narrative paragraph, verbatim, in English, French or German. The answer is a region or a line on the map, scored by overlap. To our knowledge, it is the first benchmark that asks a model to read a historical narrative and draw where the event happened on the map of its time.
 
 **Slide 5 — Task (1:30)**
 
@@ -183,7 +183,7 @@ Not presented on the slides. These are prepared answers in case they come up.
 | 1 | August–December: new benchmark, five models, December plan. |
 | 2 | Motivation & task · benchmark · four findings · next steps. |
 | 3 | Places in words, renamed or gone; period map is the only reference. Can a model mark it? |
-| 4 | Others: modern / generated maps, questions, text answers. Ours: historical scans, verbatim passage EN/FR/DE, region or line, IoU. First to do this (to our knowledge). |
+| 4 | Others: modern / generated maps, questions, text answers. Ours: historical scans, historical narrative paragraph (verbatim; EN/FR/DE), region or line, IoU. First to do this (to our knowledge). |
 | 5 | Map + passage + question → region or line (August: name → point). Oxford: gaol, St Thomas's, then New Hincksey. |
 | 6 | 260 questions · 81 maps · 4 categories (98 / 56 / 57 / 49) · 1799–1919 · 154 / 31 / 75 · EN 237 / FR 16 / DE 7. |
 | 7 | Text first: passage → question → AI draft → hand review; 150 / 260 geometries corrected. |
