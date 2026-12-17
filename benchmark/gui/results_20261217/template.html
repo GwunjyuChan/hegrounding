@@ -7,66 +7,112 @@
 <title>评测结果 · HE Grounding</title>
 <link rel="icon" href="data:,">
 <style>
-:root{font-family:Inter,-apple-system,BlinkMacSystemFont,"Segoe UI","PingFang SC","Microsoft YaHei",sans-serif;color:#253330;background:#f8faf9;font-size:14px;
---accent:#167b6a;--border:#dce3df;--muted:#6b7872;--card:#fff;--soft:#eef4f1;
---strong:#15803d;--mid:#b45309;--weak:#6b7280;--gold:#eab308}
+:root{font-family:Inter,-apple-system,BlinkMacSystemFont,"Segoe UI","PingFang SC","Microsoft YaHei",sans-serif;color:#1f2a27;background:#f6f8f7;font-size:15px;line-height:1.6;
+--accent:#167b6a;--border:#dde4e0;--muted:#64716c;--soft:#eef4f1;
+--strong:#15803d;--mid:#b45309;--weak:#6b7280;--gold:#eab308;--head:56px}
 *{box-sizing:border-box}body{margin:0}button,select,input{font:inherit}a{color:var(--accent)}
-.he-head{height:56px;display:flex;align-items:center;gap:14px;padding:0 20px;border-bottom:1px solid var(--border);background:#fff;position:sticky;top:0;z-index:20}
-.he-brand{display:flex;align-items:center;gap:10px;font-weight:600;font-size:15px;color:#253330;text-decoration:none;white-space:nowrap}
-.he-brand b{background:#233e35;color:#fff;padding:5px 6px;border-radius:4px;font-size:13px;letter-spacing:.02em}
-.he-nav{display:inline-flex;align-items:center;height:34px;padding:0 12px;border:1px solid #c9d6d0;border-radius:6px;color:var(--accent);background:#fff;text-decoration:none;font-weight:600;font-size:13px;white-space:nowrap}
-.he-nav:hover{background:#eef6f3;border-color:var(--accent)}
-.tabs{display:flex;gap:2px;margin-left:8px;overflow-x:auto}.tabs a{padding:6px 9px;border-radius:6px;color:#3d4a45;text-decoration:none;font-size:13px;white-space:nowrap}.tabs a:hover{background:var(--soft)}
-.he-end{margin-left:auto}
-main{max-width:1240px;margin:0 auto;padding:20px 20px 40px}
-h1{font-size:22px;margin:4px 0 4px}h2{font-size:17px;margin:0}h3{font-size:14px;margin:16px 0 6px;color:#3d4a45}
-.lede{color:var(--muted);margin:0 0 16px;line-height:1.6;max-width:900px}
-section{background:var(--card);border:1px solid var(--border);border-radius:10px;padding:18px 20px;margin-bottom:18px;scroll-margin-top:70px}
-.sub{color:var(--muted);font-size:12.5px;margin:4px 0 10px;line-height:1.55}
-.tablewrap{overflow-x:auto}
-table{border-collapse:collapse;width:100%;font-size:13px}
-th,td{padding:6px 9px;border-bottom:1px solid #edf1ef;text-align:right;white-space:nowrap;font-variant-numeric:tabular-nums}
-th{font-weight:600;color:#3d4a45;background:#f6f9f8}
-th:first-child,td:first-child{text-align:left}
-td.wrap,th.wrap{white-space:normal;text-align:left;min-width:180px}
-.ci{color:var(--muted);font-size:11.5px;display:block}
-.dot{display:inline-block;width:10px;height:10px;border-radius:50%;margin-right:6px;vertical-align:-1px}
-.sig{color:var(--strong);font-weight:600}.ns{color:var(--muted)}
-/* overview */
-.overview{display:grid;grid-template-columns:repeat(auto-fill,minmax(360px,1fr));gap:12px}
-.ocard{display:block;border:1px solid var(--border);border-radius:9px;padding:12px 14px;text-decoration:none;color:inherit;background:#fff;border-left-width:4px}
-.ocard:hover{background:#fbfdfc;border-color:#b9cbc3}
-.ocard.s-strong{border-left-color:var(--strong)}.ocard.s-mid{border-left-color:var(--mid)}.ocard.s-weak{border-left-color:var(--weak)}
-.ocard .ot{display:flex;gap:8px;align-items:baseline;font-weight:600;font-size:14.5px;line-height:1.4}
-.ocard .on{color:var(--muted);font-weight:600}
-.ocard p{margin:6px 0 0;font-size:12.8px;line-height:1.55;color:#3d4a45}
-.badge{display:inline-block;font-size:11.5px;font-weight:600;border-radius:10px;padding:1px 8px;white-space:nowrap;margin-left:auto}
-.b-strong{background:#dcfce7;color:var(--strong)}.b-mid{background:#fef3c7;color:var(--mid)}.b-weak{background:#f3f4f6;color:var(--weak)}
-.legendline{font-size:12.5px;color:var(--muted);margin:10px 0 0;line-height:1.6}
+code{background:#eef2f0;padding:0 4px;border-radius:3px;font-size:.82em;word-break:break-all}
+/* header */
+.he-head{block-size:var(--head);display:flex;align-items:center;gap:14px;padding:0 20px;border-block-end:1px solid var(--border);background:#fff;position:sticky;inset-block-start:0;z-index:30}
+.he-brand{display:flex;align-items:center;gap:10px;font-weight:600;font-size:15px;color:inherit;text-decoration:none;white-space:nowrap}
+.he-brand b{background:#233e35;color:#fff;padding:5px 6px;border-radius:4px;font-size:13px}
+.he-nav{margin-inline-start:auto;display:inline-flex;align-items:center;block-size:34px;padding:0 12px;border:1px solid #c9d6d0;border-radius:6px;color:var(--accent);background:#fff;text-decoration:none;font-weight:600;font-size:13px}
+/* two-column layout: sticky table of contents + reading column */
+.layout{display:grid;grid-template-columns:200px minmax(0,1fr);gap:32px;max-inline-size:1280px;margin:0 auto;padding:24px 24px 60px}
+.toc{position:sticky;inset-block-start:calc(var(--head) + 24px);align-self:start;scroll-target-group:auto;font-size:13.5px}
+.toc ol{list-style:none;margin:0;padding:0;display:grid;gap:2px}
+.toc a{display:flex;gap:8px;align-items:baseline;padding:5px 10px;border-radius:6px;color:#3d4a45;text-decoration:none;border-inline-start:3px solid transparent}
+.toc a:hover{background:var(--soft)}
+.toc a:is(:target-current,.target-current){background:var(--soft);color:#123c32;font-weight:600;border-inline-start-color:var(--accent)}
+.toc .n{color:var(--muted);font-variant-numeric:tabular-nums;min-inline-size:1.2em}
+.toc .sep{margin:8px 10px 4px;font-size:11.5px;color:var(--muted);letter-spacing:.04em}
+main{min-inline-size:0;display:grid;gap:20px}
+section{background:#fff;border:1px solid var(--border);border-radius:12px;padding:24px 28px;scroll-margin-top:calc(var(--head) + 16px)}
+section:focus{outline:none}
+h1{font-size:24px;margin:0 0 6px}h2{font-size:19px;margin:0;line-height:1.35}h3{font-size:14.5px;margin:18px 0 8px}
+.lede{color:var(--muted);margin:0;max-inline-size:62em;font-size:14px}
+.muted{color:var(--muted)}
+/* evidence badge */
+.badge{display:inline-block;font-size:12px;font-weight:600;border-radius:999px;padding:1px 9px;white-space:nowrap}
+.b-strong{background:#dcfce7;color:var(--strong)}.b-mid{background:#fef3c7;color:var(--mid)}.b-weak{background:#eceef1;color:var(--weak)}
+/* overview cards: single-destination cards (link wraps the article) */
+.ov{list-style:none;margin:16px 0 0;padding:0;display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,300px),1fr));gap:12px}
+.ov a{display:block;block-size:100%;text-decoration:none;color:inherit;border-radius:10px}
+.ov a:focus-visible{outline:2px solid var(--accent);outline-offset:2px}
+.card{block-size:100%;border:1px solid var(--border);border-radius:10px;padding:14px 16px;display:grid;gap:6px;align-content:start;border-inline-start-width:4px;background:#fff}
+.ov a:hover .card{background:#fbfdfc;border-color:#b9cbc3}
+.card.s-strong{border-inline-start-color:var(--strong)}.card.s-mid{border-inline-start-color:var(--mid)}.card.s-weak{border-inline-start-color:var(--weak)}
+.card header{display:flex;gap:8px;align-items:center;justify-content:space-between}
+.card .no{font-size:12px;color:var(--muted);font-weight:600}
+.card h3{margin:0;font-size:15px;line-height:1.45}
+.card p{margin:0;font-size:13px;color:#3d4a45}
+.key{font-size:22px;font-weight:700;color:#123c32;font-variant-numeric:tabular-nums;line-height:1.2}
+.key small{font-size:12px;font-weight:500;color:var(--muted);margin-inline-start:6px}
+.legendline{font-size:12.5px;color:var(--muted);margin:14px 0 0}
 /* conclusion sections */
-.chead{display:flex;align-items:center;gap:10px;flex-wrap:wrap;margin-bottom:10px}
-.cn{display:inline-flex;align-items:center;justify-content:center;width:26px;height:26px;border-radius:50%;background:#233e35;color:#fff;font-weight:700;font-size:13px;flex:none}
-.chead .badge{margin-left:0}
-.verdict{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin-bottom:12px}
-.verdict div{border-radius:8px;padding:10px 12px;font-size:13px;line-height:1.6}
-.verdict .yes{background:#f0faf4;border:1px solid #cfe9d9}.verdict .but{background:#fffaf0;border:1px solid #f1e2c0}
-.verdict b.h{display:block;font-size:12px;margin-bottom:3px}.verdict .yes b.h{color:var(--strong)}.verdict .but b.h{color:var(--mid)}
-.verdict ul{margin:0;padding-left:18px}.verdict li{margin:2px 0}
-.figs{display:grid;grid-template-columns:1fr 1fr;gap:16px;margin:6px 0 8px}
-.fig{min-width:0}.fig .ft{font-size:12.5px;font-weight:600;color:#3d4a45;margin:0 0 2px}.fig .fs{font-size:11.5px;color:var(--muted);margin:0 0 4px}
-.fig svg{width:100%;height:auto;display:block}
-.fig text{font-family:inherit}
-.src{font-size:11.5px;color:var(--muted);margin-top:10px}
-.src code,.sub code,footer code{word-break:break-all;background:#eef2f0;padding:0 4px;border-radius:3px;font-size:11.5px}
-.hyp td:nth-child(2),.hyp td:nth-child(3){white-space:normal;text-align:left}
-.vt{font-weight:600;white-space:nowrap}.vt.no{color:var(--strong)}.vt.part{color:var(--mid)}
-/* other data */
-details.more{border:1px solid var(--border);border-radius:8px;margin:10px 0;background:#fff}
-details.more>summary{cursor:pointer;padding:10px 14px;font-weight:600;font-size:13.5px;list-style:none}
-details.more>summary::before{content:"▸ ";color:var(--accent)}details.more[open]>summary::before{content:"▾ "}
-details.more>summary span{font-weight:400;color:var(--muted);font-size:12.5px;margin-left:8px}
-details.more>div{padding:0 14px 14px}
-.septr td{background:#eef2f1;color:#4b5b57;font-size:12.5px;font-weight:600;text-align:left}
+.chead{display:flex;align-items:center;gap:10px;flex-wrap:wrap}
+.cn{display:inline-grid;place-items:center;inline-size:28px;block-size:28px;border-radius:50%;background:#233e35;color:#fff;font-weight:700;font-size:13px;flex:none}
+.takeaway{margin:10px 0 0;font-size:15px;color:#24312d;max-inline-size:60em}
+.stats{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,145px),1fr));gap:10px;margin:16px 0 4px;padding:0}
+.stats div{background:#f7faf9;border:1px solid #e6ece9;border-radius:10px;padding:10px 14px}
+.stats dt{font-size:12.5px;color:var(--muted)}
+.stats dd{margin:2px 0 0;font-size:24px;font-weight:700;font-variant-numeric:tabular-nums;color:#123c32;line-height:1.25}
+.stats dd small{display:block;font-size:12px;font-weight:500;color:var(--muted)}
+.stats .warn dd{color:var(--mid)}
+/* charts adapt to the section's width, not the viewport */
+.figs{container-type:inline-size;margin-block-start:16px}
+.figs-in{display:grid;gap:20px}
+@container (width >= 680px){.figs-in.two{grid-template-columns:1fr 1fr}}
+.figs-in:not(.two) figure{max-inline-size:620px}
+figure{margin:0;min-inline-size:0}
+figcaption{font-size:13px;font-weight:600;color:#3d4a45}
+figcaption span{display:block;font-weight:400;font-size:12px;color:var(--muted)}
+figure svg{inline-size:100%;block-size:auto;display:block;margin-block-start:4px}
+figure text{font-family:inherit}
+/* disclosure (accordion of adjacent details) */
+.acc{margin-block-start:18px;border-block-start:1px solid var(--border)}
+.acc details{border-block-end:1px solid var(--border)}
+.acc summary,details.more summary{list-style:none;display:flex;align-items:center;gap:.6ch;padding:11px 2px;font-weight:600;font-size:14px;cursor:pointer;color:#2c3a36}
+.acc summary::-webkit-details-marker,details.more summary::-webkit-details-marker{display:none}
+.acc summary::before,details.more summary::before{content:"";inline-size:.9em;block-size:.9em;flex-shrink:0;background-color:var(--accent);
+  mask:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 16 16'%3E%3Cpath d='M3 5.5l5 5 5-5' fill='none' stroke='black' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E") no-repeat center/contain;rotate:-90deg}
+details[open]>summary::before{rotate:0deg}
+.acc summary .hint,details.more summary .hint{font-weight:400;color:var(--muted);font-size:12.5px}
+.acc summary:hover,details.more summary:hover{color:var(--accent)}
+details::details-content{interpolate-size:allow-keywords;overflow:clip;contain:layout}
+details:not([open])::details-content{block-size:0}
+@media (prefers-reduced-motion:no-preference){
+  .acc summary::before,details.more summary::before{transition:rotate .2s}
+  details::details-content{transition:block-size,content-visibility;transition-duration:.25s;transition-timing-function:ease-in-out;transition-behavior:allow-discrete}}
+.dbody{padding:2px 2px 16px}
+.caveats{margin:0;padding-inline-start:20px;font-size:14px}.caveats li{margin:4px 0}
+.src{font-size:12px;color:var(--muted);margin:10px 0 0}
+details.more{border:1px solid var(--border);border-radius:10px;padding:0 14px;margin-block-start:10px}
+/* tables: scrollable region, sticky headers, stacked cards when the container is narrow */
+.tw{overflow:auto;max-inline-size:100%;container-type:inline-size;border:1px solid #e6ece9;border-radius:8px;margin-block-start:8px}
+.tw:focus-visible{outline:2px solid var(--accent)}
+table{border-collapse:separate;border-spacing:0;inline-size:100%;font-size:13px}
+caption{caption-side:top;text-align:start;font-weight:600;font-size:13px;padding:8px 10px;color:#3d4a45}
+th,td{padding:7px 10px;border-block-end:1px solid #edf1ef;text-align:end;white-space:nowrap;font-variant-numeric:tabular-nums}
+thead th{position:sticky;inset-block-start:0;z-index:1;background:#f4f7f6;font-weight:600;color:#3d4a45}
+tbody th{position:sticky;inset-inline-start:0;background:#fff;text-align:start;font-weight:600}
+thead th:first-child{inset-inline-start:0;z-index:2;text-align:start}
+td.l{text-align:start;white-space:normal;min-inline-size:14em}
+.ci{display:block;color:var(--muted);font-size:11.5px;font-weight:400}
+.dot{display:inline-block;inline-size:9px;block-size:9px;border-radius:50%;margin-inline-end:6px}
+.sig{color:var(--strong);font-weight:600}.ns{color:var(--muted)}
+.vt{font-weight:600}.vt.no{color:var(--strong)}.vt.part{color:var(--mid)}
+tr.septr th{background:#eef2f1;color:#4b5b57;font-size:12px;position:static}
+@container (width < 560px){
+  .tw table,.tw thead,.tw tbody,.tw tr,.tw th,.tw td{display:block}
+  .tw thead{display:none}
+  .tw tr{border-block-end:6px solid #f1f5f3}
+  .tw tbody th{position:static;background:#f4f7f6}
+  .tw td{text-align:start;white-space:normal;display:flex;justify-content:space-between;gap:12px}
+  .tw td::before{content:attr(data-label);color:var(--muted);font-size:12px;text-align:start}
+  .tw td .ci{display:inline;margin-inline-start:4px}
+}
+/* other data: grouped chart (from 12-11) */
 .controls{display:flex;flex-wrap:wrap;gap:10px 16px;align-items:center;margin-bottom:12px}
 .seg{display:inline-flex;border:1px solid var(--border);border-radius:7px;overflow:hidden}
 .seg button{border:0;background:#fff;padding:6px 11px;cursor:pointer;color:#3d4a45;font-size:13px}
@@ -77,12 +123,14 @@ select{height:32px;border:1px solid var(--border);border-radius:6px;background:#
 .legend{display:flex;flex-wrap:wrap;gap:12px;font-size:12.5px;color:#3d4a45}
 .legend span{display:flex;align-items:center}
 #chart svg{width:100%;height:auto;display:block}#chart text{font-family:inherit}
+.sub{color:var(--muted);font-size:12.5px;margin:6px 0 10px}
 /* item browser (unchanged from 12-11) */
-.browser{display:grid;grid-template-columns:minmax(330px,430px) 1fr;gap:16px;align-items:start}
+.browser{display:grid;grid-template-columns:minmax(300px,400px) 1fr;gap:16px;align-items:start}
 .browser>div{min-width:0}
 .listbox{border:1px solid var(--border);border-radius:8px;max-height:78vh;overflow:auto}
-.listbox table{font-size:12.5px}.listbox td,.listbox th{padding:6px 7px}
-.listbox th{cursor:pointer;user-select:none;position:sticky;top:0}.listbox th.sorted::after{content:attr(data-dir);margin-left:3px;color:var(--accent)}
+.listbox table{font-size:12.5px}.listbox td,.listbox th{padding:6px 7px;text-align:right}
+.listbox th{cursor:pointer;user-select:none;position:sticky;top:0;background:#f4f7f6}.listbox th.sorted::after{content:attr(data-dir);margin-left:3px;color:var(--accent)}
+.listbox td:first-child,.listbox th:first-child{text-align:left}
 .listbox tbody tr{cursor:pointer}.listbox tbody tr:hover{background:#f4f8f6}.listbox tbody tr.sel{background:#e3f1ec}
 .iou{display:inline-block;min-width:38px;padding:1px 5px;border-radius:4px;text-align:center}
 .np{color:#9aa49f}
@@ -90,6 +138,7 @@ select{height:32px;border:1px solid var(--border);border-radius:6px;background:#
 .filters select{height:30px;font-size:12.5px}
 #count{color:var(--muted);font-size:12.5px;margin-bottom:6px}
 .detail{min-width:0}
+.detail table th,.detail table td{position:static;text-align:right}.detail table td:first-child,.detail table th:first-child{text-align:left}
 .dhead{display:flex;flex-wrap:wrap;gap:6px 12px;align-items:baseline;margin-bottom:8px}
 .dhead h3{margin:0;font-size:16px}.tag{font-size:12px;background:var(--soft);border-radius:10px;padding:1px 8px;color:#3d4a45}
 .mapbar{display:flex;flex-wrap:wrap;gap:6px 14px;align-items:center;margin-bottom:8px;font-size:12.5px}
@@ -104,90 +153,99 @@ select{height:32px;border:1px solid var(--border);border-radius:6px;background:#
 .texts{display:grid;grid-template-columns:1fr 1fr;gap:12px;margin-top:12px}
 .texts div{background:#f6f9f8;border:1px solid #e6ece9;border-radius:8px;padding:10px 12px;line-height:1.6;font-size:13px;max-height:260px;overflow:auto;white-space:pre-wrap}
 .texts b{display:block;font-size:12px;color:var(--muted);margin-bottom:4px;font-weight:600}
-.mtable{margin-top:12px}
+.mtable{margin-top:12px;overflow-x:auto}
 .raw{font-family:ui-monospace,SFMono-Regular,Menlo,monospace;font-size:11.5px;color:#4a5752;white-space:pre-wrap;word-break:break-all;text-align:left;max-width:360px}
 .detail details summary{cursor:pointer;color:var(--accent);font-size:12.5px;margin-top:10px}
-footer{color:var(--muted);font-size:12.5px;line-height:1.7}
+footer{color:var(--muted);font-size:13px}
 .empty{color:var(--muted);padding:30px;text-align:center}
-@media(max-width:900px){.browser{grid-template-columns:1fr}.listbox{max-height:45vh}.texts,.verdict,.figs{grid-template-columns:1fr}.tabs{display:none}}
-@media(max-width:600px){main{padding:12px 14px 30px}.he-head{padding:0 12px}.he-brand span{display:none}section{padding:14px}.overview{grid-template-columns:1fr}}
+@media (width < 1000px){
+  .layout{grid-template-columns:1fr;padding:0 14px 40px;gap:16px}
+  .toc{inset-block-start:var(--head);z-index:20;background:#f6f8f7;margin:0 -14px;padding:8px 14px;border-block-end:1px solid var(--border);overflow-x:auto}
+  .toc ol{display:flex;gap:4px}.toc .sep{display:none}.toc a{white-space:nowrap;border-inline-start:0;border-block-end:2px solid transparent;border-radius:6px 6px 0 0}
+  .toc a:is(:target-current,.target-current){border-block-end-color:var(--accent)}
+  .browser,.texts{grid-template-columns:1fr}.listbox{max-height:45vh}
+  section{padding:18px 16px;scroll-margin-top:calc(var(--head) + 64px)}
+}
 </style>
 </head>
 <body>
 <header class="he-head">
   <a class="he-brand" href="./"><b>HE</b><span>历史事件定位数据集</span></a>
-  <nav class="tabs"><a href="#overview">结论</a><a href="#c1">1 闭源/开源</a><a href="#c2">2 规模</a><a href="#c3">3 难度</a><a href="#c4">4 thinking</a><a href="#c5">5 语言</a><a href="#c6">6 Gemma</a><a href="#other">其他数据</a><a href="#items">逐题</a><a href="#notes">口径</a></nav>
-  <div class="he-end"><a class="he-nav" href="./">← 返回主页</a></div>
+  <a class="he-nav" href="./">← 返回主页</a>
 </header>
-<main>
-  <h1>评测结果</h1>
-  <p class="lede" id="lede">加载中…</p>
+<div class="layout">
+  <nav class="toc" aria-label="页面目录">
+    <ol>
+      <li><a href="#overview"><span class="n">·</span>结论一览</a></li>
+      <li><a href="#c1"><span class="n">1</span>闭源 vs 开源</a></li>
+      <li><a href="#c2"><span class="n">2</span>模型规模</a></li>
+      <li><a href="#c3"><span class="n">3</span>名称不直达</a></li>
+      <li><a href="#c4"><span class="n">4</span>thinking</a></li>
+      <li><a href="#c5"><span class="n">5</span>语言</a></li>
+      <li><a href="#c6"><span class="n">6</span>Gemma 失败原因</a></li>
+      <li class="sep">参考</li>
+      <li><a href="#other"><span class="n">·</span>其他数据</a></li>
+      <li><a href="#items"><span class="n">·</span>逐题查看</a></li>
+      <li><a href="#notes"><span class="n">·</span>数据与口径</a></li>
+    </ol>
+  </nav>
+  <main>
+    <section id="overview" tabindex="-1" aria-labelledby="ov-h">
+      <h1 id="ov-h">评测结果：结论和证据</h1>
+      <p class="lede" id="lede">加载中…</p>
+      <ol class="ov" id="ov"></ol>
+      <p class="legendline"><span class="badge b-strong">证据强</span> 效应大，配对或按地图检验后仍显著。<span class="badge b-mid">证据中</span> 有显著结果，但只在部分题型或模型上成立。<span class="badge b-weak">证据弱</span> 样本小，只能说没看到效应。</p>
+    </section>
+    <section id="c1" tabindex="-1"></section>
+    <section id="c2" tabindex="-1"></section>
+    <section id="c3" tabindex="-1"></section>
+    <section id="c4" tabindex="-1"></section>
+    <section id="c5" tabindex="-1"></section>
+    <section id="c6" tabindex="-1"></section>
 
-  <section id="overview">
-    <h2>目前的结论，以及证据有多强</h2>
-    <p class="sub">点一条跳到它的证据。每条下面分成“数据支持什么”和“要注意什么”。不支撑任何结论的数字收在页面后面的“其他数据”里。</p>
-    <div class="overview" id="ov"></div>
-    <p class="legendline"><span class="badge b-strong">证据强</span> 效应大，主表数据，配对或按地图检验后仍显著 &nbsp; <span class="badge b-mid">证据中</span> 方向一致、有显著结果，但只在部分题型或模型上成立，或有明显的限定条件 &nbsp; <span class="badge b-weak">证据弱</span> 样本小，或只能说“没看到效应”</p>
-  </section>
-
-  <section id="c1"></section>
-  <section id="c2"></section>
-  <section id="c3"></section>
-  <section id="c4"></section>
-  <section id="c5"></section>
-  <section id="c6"></section>
-
-  <section id="other">
-    <h2>其他数据（不直接支撑上面的结论）</h2>
-    <p class="sub">这些数字都保留，但不作为结论的证据：要么没有对应的结论，要么只是稳健性检查，要么已经被新数据取代。</p>
-    <details class="more"><summary>完整面状表和线状表（含全部补充模型）<span>Boundary IoU、Hausdorff、缓冲 IoU 与主指标排序一致，只作参考</span></summary><div>
-      <h3>面状题（185 题）</h3><div class="tablewrap"><table id="areatable"></table></div>
-      <h3>线状题（75 题）</h3><p class="sub" id="line-intro"></p><div class="tablewrap"><table id="linetable"></table></div>
-    </div></details>
-    <details class="more"><summary>缓冲宽度稳健性（τ × 0.5 / 1 / 2 / 4）<span>稳健性检查：换宽度，模型顺序不变</span></summary><div>
-      <p class="sub">缓冲宽度从 ×0.5 到 ×4，Gemini 的线状缓冲 IoU 从 0.42 变到 0.69，数值本身没有固定含义，所以线状题以 F1@τ 和距离为主；但模型之间的顺序在所有宽度下都不变。</p>
-      <div class="tablewrap"><table id="sweeptable"></table></div>
-    </div></details>
-    <details class="more"><summary>全部模型间配对比较<span>结论里用到的几行已经放在各自的证据下</span></summary><div>
-      <p class="sub">同一批题上的差（前者 − 后者）。均值差用 bootstrap 95% CI 和符号翻转置换检验（10 000 次）；平均距离用 Wilcoxon 符号秩检验，负数表示前者离金标准更近。</p>
-      <div class="tablewrap"><table id="pairtable"></table></div>
-    </div></details>
-    <details class="more"><summary>分组图：类别、尺度、难度切法 A / B<span>类别和尺度没有对应结论；切法 A 是备选的难度定义</span></summary><div>
-      <p class="sub">误差线是 bootstrap 95% CI。平均距离是中位数（越低越好），其余是均值。切法 B = 名称直达 vs 不直达（主）；切法 A = 需要关系推理（第 3 档）vs 其余。切法 A 在闭源模型上两种题型都不显著，开源模型上只有部分按地图置换显著；第 2 档和第 3 档之间没有显著差别，所以主文用切法 B。</p>
-      <div class="controls">
-        <label class="ctl">分组 <span class="seg" id="g-group"></span></label>
-        <label class="ctl">指标 <select id="g-metric"></select></label>
-        <label class="ctl">题型 <span class="seg" id="g-sub"></span></label>
-      </div>
-      <div class="legend" id="g-legend"></div>
-      <div id="chart"></div>
-      <div id="g-tests" class="sub" style="margin-top:8px"></div>
-    </div></details>
-    <details class="more"><summary>none 选项消融（Qwen3.8-27B，11-28）<span>决定了主表统一用无 none 提示词，本身不支撑结论</span></summary><div><p class="sub" id="nonone"></p></div></details>
-  </section>
-
-  <section id="items">
-    <h2>逐题查看</h2>
-    <p class="sub">点一题查看地图：黄色是金标准，彩色是各模型的预测（线按评测缓冲宽度画成带子），圆点是几何中心。表中数字：面状题是 IoU，线状题是 F1@τ。可在地址后加 <code>#items/题号</code> 直接打开某题。</p>
-    <div class="browser">
-      <div>
-        <div class="filters">
-          <select id="f-cat"><option value="">全部类别</option></select>
-          <select id="f-level"><option value="">全部难度</option><option value="1">第1档 直接</option><option value="2">第2档 转换</option><option value="3">第3档 关系</option></select>
-          <select id="f-scale"><option value="">全部尺度</option><option>局地</option><option>区域</option><option>国家</option></select>
-          <select id="f-shape"><option value="">全部形状</option><option>矩形</option><option>多边形</option><option>线</option></select>
-          <select id="f-model"></select>
-          <select id="f-cond"><option value="">任意得分</option><option value="zero">得分 = 0</option><option value="low">0 &lt; 得分 &lt; 0.5</option><option value="hit">得分 ≥ 0.5</option><option value="nopred">无预测</option></select>
+    <section id="other" tabindex="-1" aria-labelledby="other-h">
+      <h2 id="other-h">其他数据</h2>
+      <p class="sub">这些数字不作为上面结论的证据：要么没有对应的结论，要么只是稳健性检查。</p>
+      <details class="more"><summary>完整面状表和线状表 <span class="hint">含全部补充模型、Boundary IoU、Hausdorff、缓冲 IoU</span></summary><div class="dbody" id="o-full"></div></details>
+      <details class="more"><summary>缓冲宽度稳健性 <span class="hint">τ × 0.5 / 1 / 2 / 4，模型顺序不变</span></summary><div class="dbody" id="o-sweep"></div></details>
+      <details class="more"><summary>全部模型间配对比较</summary><div class="dbody" id="o-pairs"></div></details>
+      <details class="more"><summary>分组图 <span class="hint">类别、尺度、难度切法 A / B</span></summary><div class="dbody">
+        <p class="sub">误差线是 bootstrap 95% CI。切法 B = 名称直达 vs 不直达（主文用）；切法 A = 需要关系推理 vs 其余。类别和尺度没有对应结论，只作描述。</p>
+        <div class="controls">
+          <label class="ctl">分组 <span class="seg" id="g-group"></span></label>
+          <label class="ctl">指标 <select id="g-metric"></select></label>
+          <label class="ctl">题型 <span class="seg" id="g-sub"></span></label>
         </div>
-        <div id="count"></div>
-        <div class="listbox"><table id="list"></table></div>
-      </div>
-      <div class="detail" id="detail"><div class="empty">从左侧选一题</div></div>
-    </div>
-  </section>
+        <div class="legend" id="g-legend"></div>
+        <div id="chart"></div>
+        <div id="g-tests" class="sub"></div>
+      </div></details>
+      <details class="more"><summary>none 选项消融 <span class="hint">Qwen3.8-27B，11-28</span></summary><div class="dbody"><p class="sub" id="nonone"></p></div></details>
+    </section>
 
-  <section id="notes"><h2>数据来源与口径</h2><footer id="foot"></footer></section>
-</main>
+    <section id="items" tabindex="-1" aria-labelledby="items-h">
+      <h2 id="items-h">逐题查看</h2>
+      <p class="sub">点一题查看地图：黄色是金标准，彩色是各模型的预测。表中数字：面状题是 IoU，线状题是 F1@τ。地址后加 <code>#items/题号</code> 可直接打开某题。</p>
+      <div class="browser">
+        <div>
+          <div class="filters">
+            <select id="f-cat" aria-label="类别"><option value="">全部类别</option></select>
+            <select id="f-level" aria-label="难度"><option value="">全部难度</option><option value="1">第1档 直接</option><option value="2">第2档 转换</option><option value="3">第3档 关系</option></select>
+            <select id="f-scale" aria-label="尺度"><option value="">全部尺度</option><option>局地</option><option>区域</option><option>国家</option></select>
+            <select id="f-shape" aria-label="形状"><option value="">全部形状</option><option>矩形</option><option>多边形</option><option>线</option></select>
+            <select id="f-model" aria-label="模型"></select>
+            <select id="f-cond" aria-label="得分"><option value="">任意得分</option><option value="zero">得分 = 0</option><option value="low">0 &lt; 得分 &lt; 0.5</option><option value="hit">得分 ≥ 0.5</option><option value="nopred">无预测</option></select>
+          </div>
+          <div id="count"></div>
+          <div class="listbox" tabindex="0" role="region" aria-label="题目列表"><table id="list"></table></div>
+        </div>
+        <div class="detail" id="detail"><div class="empty">从左侧选一题</div></div>
+      </div>
+    </section>
+
+    <section id="notes" tabindex="-1" aria-labelledby="notes-h"><h2 id="notes-h">数据来源与口径</h2><footer id="foot"></footer></section>
+  </main>
+</div>
 <script>
 (function(){
 "use strict";
@@ -197,6 +255,7 @@ const MODEL_NAMES={"Sol":"gpt-6.2-sol","Claude":"claude-opus-5-5","Gemini":"gemi
 let D=null;
 const $=s=>document.querySelector(s);
 const esc=s=>String(s??"").replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
+const strip=s=>String(s).replace(/<[^>]*>/g,"");
 const pct=(x,d=1)=>x==null?"—":(100*x).toFixed(d)+"%";
 const num=(x,d=3)=>x==null?"—":Number(x).toFixed(d);
 const ci=(c,f)=>c?`<span class="ci">[${f(c[0])}, ${f(c[1])}]</span>`:"";
@@ -206,109 +265,134 @@ const dpct=x=>x==null||x>=999?"无预测":x.toFixed(2)+"%";
 const col=m=>COLORS[Math.max(0,D.models.indexOf(m))];
 const sigp=p=>p!=null&&(typeof p==="string"?/^<|^0\.0[0-4]/.test(p.trim()):p<0.05);
 const pcell=p=>`<span class="${sigp(p)?"sig":"ns"}">p ${pv(p)}</span>`;
+const dfmt=x=>Math.abs(x)<0.005?"0":(x>0?"+":"−")+Math.abs(x).toFixed(2);
 const SL={strong:["b-strong","证据强"],mid:["b-mid","证据中"],weak:["b-weak","证据弱"]};
+let TID=0;
 
 fetch(DATA_URL,{credentials:"same-origin"}).then(r=>{if(!r.ok)throw new Error(r.status);return r.json()}).then(d=>{D=d;init()})
  .catch(e=>{$("#lede").textContent="数据加载失败（"+e.message+"），请刷新或重新登录。"});
 
-/* ---------- forest plot: rows {label, sub, color, v, lo, hi, hollow, muted} ---------- */
+/* ---------- building blocks ---------- */
+/* table: scrollable labelled region; first cell of each row is the row header; data-label feeds the stacked layout */
+function tbl(caption,head,rows){
+  const id="t"+(++TID);
+  let h=`<div class="tw" tabindex="0" role="region" aria-labelledby="${id}"><table><caption id="${id}">${caption}</caption><thead><tr>${head.map(x=>`<th scope="col">${x}</th>`).join("")}</tr></thead><tbody>`;
+  rows.forEach(r=>{if(r.sep){h+=`<tr class="septr"><th colspan="${head.length}" scope="rowgroup">${r.sep}</th></tr>`;return}
+    h+=`<tr><th scope="row">${r[0]}</th>`+r.slice(1).map((c,i)=>{const o=typeof c==="object"&&c?c:{h:c};return `<td${o.cls?` class="${o.cls}"`:""} data-label="${esc(strip(head[i+1]))}">${o.h}</td>`}).join("")+"</tr>"});
+  return h+"</tbody></table></div>";
+}
+const mname=m=>`<span class="dot" style="background:${col(m)}"></span>${esc(m)}`;
+const stats=items=>`<dl class="stats">${items.map(([dt,dd,note,warn])=>`<div${warn?' class="warn"':""}><dt>${dt}</dt><dd>${dd}${note?`<small>${note}</small>`:""}</dd></div>`).join("")}</dl>`;
+const fig=(title,subt,svg)=>`<figure><figcaption>${title}${subt?`<span>${subt}</span>`:""}</figcaption>${svg}</figure>`;
+const figs=(list)=>`<div class="figs"><div class="figs-in${list.length>1?" two":""}">${list.join("")}</div></div>`;
+const acc=items=>`<div class="acc">${items.map(([t,hint,body])=>`<details><summary>${t}${hint?` <span class="hint">${hint}</span>`:""}</summary><div class="dbody">${body}</div></details>`).join("")}</div>`;
+const caveats=list=>`<ul class="caveats">${list.map(x=>`<li>${x}</li>`).join("")}</ul>`;
+const src=s=>`<p class="src">来源：${s}</p>`;
+function head(n,title,strength,takeaway){const [c,l]=SL[strength];
+  return `<div class="chead"><span class="cn" aria-hidden="true">${n}</span><h2 id="c${n}-h">${title}</h2><span class="badge ${c}">${l}</span></div><p class="takeaway">${takeaway}</p>`}
+
+/* forest plot: rows {label, color, v, lo, hi, hollow, muted, sep} */
 function forest(rows,o){
   o=Object.assign({min:0,max:1,zero:false,fmt:x=>x.toFixed(2),ticks:5,lw:150},o||{});
-  const W=560,rh=26,mt=8,mb=26,ml=o.lw,mr=56,H=mt+mb+rows.length*rh;
+  const W=560,rh=26,mt=8,mb=26,ml=o.lw,mr=52,H=mt+mb+rows.length*rh;
   const x=v=>ml+(Math.max(o.min,Math.min(o.max,v))-o.min)/(o.max-o.min)*(W-ml-mr);
-  let s=`<svg viewBox="0 0 ${W} ${H}" role="img">`;
+  let s=`<svg viewBox="0 0 ${W} ${H}" role="img" aria-label="${esc(rows.filter(r=>!r.sep).map(r=>r.label+" "+o.fmt(r.v)).join("；"))}">`;
   for(let k=0;k<=o.ticks;k++){const t=o.min+(o.max-o.min)*k/o.ticks,xx=x(t);
-    s+=`<line x1="${xx}" x2="${xx}" y1="${mt}" y2="${H-mb}" stroke="#edf1ef"/><text x="${xx}" y="${H-mb+15}" text-anchor="middle" font-size="10.5" fill="#6b7872">${esc(o.fmt(t))}</text>`}
+    s+=`<line x1="${xx}" x2="${xx}" y1="${mt}" y2="${H-mb}" stroke="#edf1ef"/><text x="${xx}" y="${H-mb+15}" text-anchor="middle" font-size="10.5" fill="#64716c">${esc(o.fmt(t))}</text>`}
   if(o.zero&&o.min<0&&o.max>0)s+=`<line x1="${x(0)}" x2="${x(0)}" y1="${mt-4}" y2="${H-mb}" stroke="#4b5b57" stroke-width="1.2"/>`;
   rows.forEach((r,i)=>{const y=mt+i*rh+rh/2;
-    if(r.sep){s+=`<text x="4" y="${y+4}" font-size="11" fill="#6b7872" font-weight="600">${esc(r.label)}</text><line x1="${ml}" x2="${W-mr}" y1="${y}" y2="${y}" stroke="#dce3df" stroke-dasharray="3 3"/>`;return}
-    const op=r.muted?0.55:1;
-    s+=`<g opacity="${op}"><title>${esc(r.label)}：${esc(o.fmt(r.v))}${r.lo!=null?` [${o.fmt(r.lo)}, ${o.fmt(r.hi)}]`:""}${r.tip?"，"+r.tip:""}</title>`;
-    s+=`<text x="4" y="${y+4}" font-size="12" fill="#253330">${esc(r.label)}</text>`;
+    if(r.sep){s+=`<text x="4" y="${y+4}" font-size="11" fill="#64716c" font-weight="600">${esc(r.label)}</text><line x1="${ml}" x2="${W-mr}" y1="${y}" y2="${y}" stroke="#dde4e0" stroke-dasharray="3 3"/>`;return}
+    s+=`<g opacity="${r.muted?0.55:1}"><title>${esc(r.label)}：${esc(o.fmt(r.v))}${r.lo!=null?` [${o.fmt(r.lo)}, ${o.fmt(r.hi)}]`:""}${r.tip?"，"+r.tip:""}</title>`;
+    s+=`<text x="4" y="${y+4}" font-size="12" fill="#1f2a27">${esc(r.label)}</text>`;
     if(r.lo!=null)s+=`<line x1="${x(r.lo)}" x2="${x(r.hi)}" y1="${y}" y2="${y}" stroke="${r.color}" stroke-width="2.2"/>`;
     s+=`<circle cx="${x(r.v)}" cy="${y}" r="5" fill="${r.hollow?"#fff":r.color}" stroke="${r.color}" stroke-width="2"/>`;
-    s+=`<text x="${W-mr+6}" y="${y+4}" font-size="11.5" fill="#253330" font-weight="600">${esc(o.fmt(r.v))}</text></g>`});
+    s+=`<text x="${W-mr+6}" y="${y+4}" font-size="11.5" fill="#1f2a27" font-weight="600">${esc(o.fmt(r.v))}</text></g>`});
   return s+"</svg>";
 }
-const fig=(title,subt,svg)=>`<div class="fig"><p class="ft">${title}</p>${subt?`<p class="fs">${subt}</p>`:""}${svg}</div>`;
-function head(n,title,strength){const [c,l]=SL[strength];return `<div class="chead"><span class="cn">${n}</span><h2>${title}</h2><span class="badge ${c}">${l}</span></div>`}
-const verdict=(yes,but)=>`<div class="verdict"><div class="yes"><b class="h">数据支持什么</b><ul>${yes.map(x=>`<li>${x}</li>`).join("")}</ul></div><div class="but"><b class="h">要注意什么</b><ul>${but.map(x=>`<li>${x}</li>`).join("")}</ul></div></div>`;
 const S=m=>D.summary[m];
 const P=k=>D.paired[k]||D.paired_extra[k];
 const areaRow=(m,opt)=>Object.assign({label:m,color:col(m),v:S(m).area.iou.mean,lo:S(m).area.iou.ci[0],hi:S(m).area.iou.ci[1]},opt||{});
 const lineRow=(m,opt)=>{const f=S(m).line["F1@1.0"];return Object.assign({label:m,color:col(m),v:f.mean,lo:f.ci[0],hi:f.ci[1]},opt||{})};
-function pairRows(keys){
-  let h=`<thead><tr><th>比较（前者 − 后者）</th><th>面状 IoU 差</th><th>线状 F1@τ 差</th><th>线状平均距离<br><small>差的中位数（百分点）</small></th></tr></thead><tbody>`;
-  keys.forEach(k=>{const v=P(k);if(!v)return;const a=v.area_iou,f=v.line_F1,d=v.line_mean_dist;
-    h+=`<tr><td><b>${esc(k)}</b></td><td>${sgn(a.diff)}<span class="ci">[${sgn(a.ci[0])}, ${sgn(a.ci[1])}]，${pcell(a.p_perm)}</span></td><td>${sgn(f.diff)}<span class="ci">[${sgn(f.ci[0])}, ${sgn(f.ci[1])}]，${pcell(f.p_perm)}</span></td><td>${sgn(d.median_diff,2)}<span class="ci">Wilcoxon ${pcell(d.p_wilcoxon)}</span></td></tr>`});
-  return `<div class="tablewrap"><table>${h}</tbody></table></div>`;
+const diffRow=(label,a,color,opt)=>Object.assign({label,color,v:a.diff,lo:a.ci[0],hi:a.ci[1],tip:"p "+pv(a.p_perm)},opt||{});
+function pairTbl(caption,keys){
+  return tbl(caption,["比较（前者 − 后者）","面状 IoU 差","线状 F1@τ 差","线状平均距离<br><small>中位差，百分点</small>"],
+    keys.filter(P).map(k=>{const v=P(k),a=v.area_iou,f=v.line_F1,d=v.line_mean_dist;
+      return [esc(k),`${sgn(a.diff)}<span class="ci">[${sgn(a.ci[0])}, ${sgn(a.ci[1])}]，${pcell(a.p_perm)}</span>`,`${sgn(f.diff)}<span class="ci">[${sgn(f.ci[0])}, ${sgn(f.ci[1])}]，${pcell(f.p_perm)}</span>`,`${sgn(d.median_diff,2)}<span class="ci">Wilcoxon ${pcell(d.p_wilcoxon)}</span>`]}));
 }
-function diffRow(label,a,color,opt){return Object.assign({label,color,v:a.diff,lo:a.ci[0],hi:a.ci[1],tip:"p "+pv(a.p_perm)},opt||{})}
 
 function init(){
-  $("#lede").innerHTML=`260 题，<b>面状题（185）和线状题（75）分开统计</b>，不给混合总分：面状看 IoU、hit@0.5、中心在区域内；线状看 F1@τ 和平均距离。主表 5 个模型：Gemini（thinking LOW）、Sol（gpt-6.2-sol）、Claude（Opus 5.5）、Qwen3.5-27B（非 thinking）、Gemma 4 26B-A4B。其余模型只作对照。方括号和误差线都是 bootstrap 95% CI。页面生成于 ${esc(D.built)}；全部从已有预测计算，没有重跑模型。`;
+  $("#lede").innerHTML=`260 题，<b>面状（185 题）和线状（75 题）分开统计</b>：面状看 IoU，线状看 F1@τ 和平均距离。主表 5 个模型：Gemini、Sol、Claude、Qwen3.5-27B、Gemma；其余只作对照。误差线和方括号都是 bootstrap 95% CI。生成于 ${esc(D.built)}，全部来自已有预测。`;
   overview();c1();c2();c3();c4();c5();c6();
-  areaTable();lineTable();sweepTable();pairTable();groupsInit();nonone();itemsInit();footer();
+  otherTables();groupsInit();nonone();itemsInit();footer();scrollspy();
   window.addEventListener("hashchange",openFromHash);openFromHash();
+  /* sections are filled after the data loads, so redo the jump to #section */
+  const tg=/^#[\w-]+$/.test(location.hash)&&document.getElementById(location.hash.slice(1));if(tg)tg.scrollIntoView();
+}
+
+/* ---------- scrollspy: native scroll-target-group, IntersectionObserver fallback; aria-current mirrors the state ---------- */
+function scrollspy(){
+  const links=[...document.querySelectorAll(".toc a")];
+  if(CSS.supports("scroll-target-group: auto")){
+    const sync=()=>{const cur=document.querySelector(".toc a:target-current");links.forEach(a=>a.setAttribute("aria-current",a===cur?"true":"false"))};
+    sync();document.addEventListener("scrollend",sync);return;
+  }
+  const io=new IntersectionObserver(es=>es.forEach(e=>{if(!e.isIntersecting)return;const id=e.target.id;
+    links.forEach(a=>{const on=a.getAttribute("href")==="#"+id;a.classList.toggle("target-current",on);a.setAttribute("aria-current",on)})}),{rootMargin:"-45% 0px -50% 0px",threshold:0});
+  document.querySelectorAll("main > section").forEach(s=>io.observe(s));
 }
 
 /* ---------- overview ---------- */
-let OV=[];
 function overview(){
   const cl=P("Claude − Qwen3.5-27B"),sz=P("Qwen3.5-27B − Qwen3.5-9B"),th=P("Qwen3.5-27B thinking − Qwen3.5-27B");
   const q=D.difficulty["Qwen3.5-27B"].B.polygon.iou,pa=D.evidence.patch.pairs[0];
-  OV=[
-   ["c1","闭源模型远好于开源模型","strong",`最弱的闭源（Claude）比最强的开源（Qwen3.5-27B）面状 IoU 高 ${sgn(cl.area_iou.diff,2)}，线状 F1 高 ${sgn(cl.line_F1.diff,2)}，p < 0.001。`],
-   ["c2","开源模型越小越差","strong",`Qwen3.5 同一代：27B 比 9B 面状高 ${sgn(sz.area_iou.diff,2)}、线状 F1 高 ${sgn(sz.line_F1.diff,2)}（p < 0.001）。9B 到 2B 只在面状上显著，9B 有格式问题。`],
-   ["c3","名称不直达只稳定地拖累开源模型","mid",`只在面状题上：Qwen3.5-27B ${num(q.g1,2)} 对 ${num(q.g0,2)}，按地图置换仍显著。Gemini、Sol 也低约 0.08，但按地图置换不显著。线状题没有任何模型显著。`],
-   ["c4","thinking（4 096 预算）面状无效，线状略好","mid",`Qwen3.5-27B 面状 ${sgn(th.area_iou.diff)}（p = ${pv(th.area_iou.p_perm)}）；线状 F1 ${sgn(th.line_F1.diff)}（p = ${pv(th.line_F1.p_perm)}），距离也更近。每题耗时约 4 倍。`],
-   ["c5","没有稳定的语言效应","weak","23 道法、德文题换成英译，四个模型的差都包含 0。题太少，只能排除较大的效应。"],
-   ["c6","Gemma 的失败不是激活参数或上下文造成的，加 patch 更差","mid",`激活更少的 Qwen 35B-A3B 都比它好得多；prompt 约 1 100 token，远小于上下文。加 patch 后面状 IoU ${sgn(pa.area[0])}（p ${pa.area_p}），给含金标的 patch 也不涨。`]];
-  $("#ov").innerHTML=OV.map(([id,t,s,p],i)=>`<a class="ocard s-${s}" href="#${id}"><div class="ot"><span class="on">${i+1}</span><span>${t}</span><span class="badge ${SL[s][0]}">${SL[s][1]}</span></div><p>${p}</p></a>`).join("");
+  const C=[
+   ["c1","闭源模型远好于开源模型","strong",sgn(cl.area_iou.diff,2),"面状 IoU，Claude − Qwen3.5-27B","线状 F1 差更大（"+sgn(cl.line_F1.diff,2)+"）"],
+   ["c2","开源模型越小越差","strong",sgn(sz.area_iou.diff,2),"面状 IoU，Qwen3.5 27B − 9B","9B 到 2B 只在面状上显著"],
+   ["c3","名称不直达只稳定地拖累开源模型","mid","−"+Math.round(-100*q.diff/q.g0)+"%","Qwen3.5-27B 面状 IoU","闭源低约 16%，按地图检验不稳健；线状无差"],
+   ["c4","thinking 面状无效，线状略好","mid",sgn(th.line_F1.diff,2),"线状 F1（p = "+pv(th.line_F1.p_perm)+"）","面状 "+sgn(th.area_iou.diff)+"，p = "+pv(th.area_iou.p_perm)],
+   ["c5","没有稳定的语言效应","weak","4 / 4","模型的差 CI 都含 0","只有 23 题，机器翻译"],
+   ["c6","Gemma 失败不在激活参数或上下文，加 patch 更差","mid",sgn(pa.area[0]),"加 patch 后面状 IoU","oracle patch 也不涨"]];
+  $("#ov").innerHTML=C.map(([id,t,s,k,kl,p],i)=>`<li><a href="#${id}"><article class="card s-${s}"><header><span class="no">结论 ${i+1}</span><span class="badge ${SL[s][0]}">${SL[s][1]}</span></header><h3>${t}</h3><div class="key">${k}<small>${kl}</small></div><p>${p}</p></article></a></li>`).join("");
 }
 
 /* ---------- 1 closed vs open ---------- */
 function c1(){
   const M=D.main_models,cl=P("Claude − Qwen3.5-27B"),gs=P("Gemini − Sol"),sc=P("Sol − Claude");
-  const openMax=["Qwen3.8-27B","Qwen3.5-27B thinking","Qwen3.5-35B-A3B","Qwen4-35B-A3B","Qwen3.5-27B"].reduce((a,m)=>S(m).area.iou.mean>S(a).area.iou.mean?m:a);
-  let h=head(1,"闭源模型远好于开源模型","strong");
-  h+=verdict([
-    `面状：闭源三家 ${M.slice(0,3).map(m=>num(S(m).area.iou.mean)).join(" / ")}，开源 Qwen3.5-27B ${num(S("Qwen3.5-27B").area.iou.mean)}、Gemma ${num(S("Gemma").area.iou.mean)}。Claude − Qwen3.5-27B ${sgn(cl.area_iou.diff)}，p < 0.001。`,
-    `线状差距更大：F1@τ Claude − Qwen3.5-27B ${sgn(cl.line_F1.diff)}；平均距离中位数闭源 ${M.slice(0,3).map(m=>dpct(S(m).line.mean_dist_pct.median)).join(" / ")} 对角线，Qwen3.5-27B ${dpct(S("Qwen3.5-27B").line.mean_dist_pct.median)}。`,
-    `所有测过的开源模型（最好的是 ${openMax}，面状 ${num(S(openMax).area.iou.mean)}）都远低于最弱的闭源模型，CI 不重叠。`,
-    `不用 VLM 的 OCR 基线几乎为 0（面状 ${num(S("OCR").area.iou.mean)}），说明题目不能靠“在图上找文中出现的地名”答出来。`],[
-    `闭源内部的排名取决于题型：Gemini 只在面状题上领先 Sol（${sgn(gs.area_iou.diff)}，p = ${pv(gs.area_iou.p_perm)}），线状打平（${sgn(gs.line_F1.diff)}，p = ${pv(gs.line_F1.p_perm)}）。Claude 线状明显落后 Sol（${sgn(-sc.line_F1.diff)}，p = ${pv(sc.line_F1.p_perm)}）。`,
-    `开源只测到 27B dense 和 35B MoE，结论只对这个规模成立。`,
-    `设置不完全一样：闭源按各自 API 默认（Gemini 不能关 thinking，用 LOW），开源本地 4bit、temperature 0、不开 thinking。`]);
+  let h=head(1,"闭源模型远好于开源模型","strong",`最弱的闭源模型（Claude）在两种题型上都远好于最强的开源模型（Qwen3.5-27B），而且线状题的差距更大。`);
+  h+=stats([["面状 IoU 差<br>Claude − Qwen3.5-27B",sgn(cl.area_iou.diff),"p < 0.001"],["线状 F1@τ 差<br>Claude − Qwen3.5-27B",sgn(cl.line_F1.diff),"p < 0.001"],["线状平均距离中位数<br>闭源 / Qwen3.5-27B",`${S("Claude").line.mean_dist_pct.median.toFixed(1)}% / ${S("Qwen3.5-27B").line.mean_dist_pct.median.toFixed(1)}%`,"占图像对角线"],["OCR 基线面状 IoU",num(S("OCR").area.iou.mean),"不用 VLM，几乎为 0"]]);
   const rowsA=[...M.map(m=>areaRow(m)),areaRow("OCR",{muted:true,label:"OCR 基线"})];
   const rowsL=[...M.map(m=>lineRow(m)),lineRow("OCR",{muted:true,label:"OCR 基线"})];
-  h+=`<div class="figs">${fig("面状题：平均 IoU","185 题，越高越好",forest(rowsA,{max:0.6,ticks:6}))}${fig("线状题：F1@τ","75 题，τ = 该图的缓冲半宽，越高越好",forest(rowsL,{max:1,ticks:5}))}</div>`;
-  h+=`<h3>主表五个模型</h3><div class="tablewrap"><table><thead><tr><th>模型</th><th>面状 IoU</th><th>hit@0.5</th><th>中心在区域内</th><th>无预测</th><th>线状 F1@τ</th><th>平均距离中位数<br><small>占对角线</small></th><th>平均距离 ≤ τ</th><th>无预测</th></tr></thead><tbody>`+
-    M.map(m=>{const s=S(m);return `<tr><td><span class="dot" style="background:${col(m)}"></span><b>${esc(m)}</b><span class="ci">${esc(MODEL_NAMES[m])}</span></td><td>${num(s.area.iou.mean)}${ci(s.area.iou.ci,num)}</td><td>${pct(s.area.hit.mean)}</td><td>${pct(s.area.cin.mean)}</td><td>${s.area.n_no_pred}</td><td>${num(s.line["F1@1.0"].mean)}${ci(s.line["F1@1.0"].ci,num)}</td><td>${dpct(s.line.mean_dist_pct.median)}${ci(s.line.mean_dist_pct.ci,dpct)}</td><td>${pct(s.line.within_tau.mean)}</td><td>${s.line.n_no_pred}</td></tr>`}).join("")+`</tbody></table></div>`;
-  h+=`<h3>相邻模型的配对比较</h3>`+pairRows(["Gemini − Sol","Sol − Claude","Claude − Qwen3.5-27B","Qwen3.5-27B − Gemma"]);
-  h+=`<p class="src">来源：<code>docs/design/eval_by_type_results_20261209.md</code>，<code>benchmark/diagnostics/by_type_qwen4_20261210/</code>；OCR 基线 <code>docs/design/ocr_baseline_results_20261203.md</code>。</p>`;
-  $("#c1").innerHTML=h;
+  h+=figs([fig("面状题：平均 IoU","185 题",forest(rowsA,{max:0.6,ticks:6})),fig("线状题：F1@τ","75 题，τ = 该图的缓冲半宽",forest(rowsL,{max:1,ticks:5}))]);
+  h+=acc([
+    ["要注意什么","3 条",caveats([
+      `闭源内部的排名取决于题型：Gemini 只在面状题上领先 Sol（${sgn(gs.area_iou.diff)}，p = ${pv(gs.area_iou.p_perm)}），线状打平（${sgn(gs.line_F1.diff)}，p = ${pv(gs.line_F1.p_perm)}）；Claude 线状落后 Sol（${sgn(-sc.line_F1.diff)}，p = ${pv(sc.line_F1.p_perm)}）。`,
+      `开源只测到 27B dense 和 35B MoE，结论只对这个规模成立。`,
+      `设置不完全相同：闭源按各自 API 默认（Gemini 不能关 thinking，用 LOW），开源为本地 4bit、temperature 0、不开 thinking。`])],
+    ["详细数字","主表五个模型、相邻配对",
+      tbl("主表五个模型",["模型","面状 IoU","hit@0.5","中心在区域内","线状 F1@τ","平均距离中位数","平均距离 ≤ τ"],
+        M.map(m=>{const s=S(m);return [mname(m),num(s.area.iou.mean)+ci(s.area.iou.ci,num),pct(s.area.hit.mean),pct(s.area.cin.mean),num(s.line["F1@1.0"].mean)+ci(s.line["F1@1.0"].ci,num),dpct(s.line.mean_dist_pct.median),pct(s.line.within_tau.mean)]}))+
+      pairTbl("相邻模型的配对比较",["Gemini − Sol","Sol − Claude","Claude − Qwen3.5-27B","Qwen3.5-27B − Gemma"])+
+      src(`<code>docs/design/eval_by_type_results_20261209.md</code>，OCR 基线 <code>docs/design/ocr_baseline_results_20261203.md</code>`)]]);
+  $("#c1").setAttribute("aria-labelledby","c1-h");$("#c1").innerHTML=h;
 }
 
 /* ---------- 2 size ---------- */
 function c2(){
   const a=P("Qwen3.5-27B − Qwen3.5-9B"),b=P("Qwen3.5-9B − Qwen3.5-2B"),m1=P("Qwen3.5-35B-A3B − Qwen3.5-27B"),m2=P("Qwen4-35B-A3B − Qwen3.5-27B");
-  let h=head(2,"开源模型越小越差","strong");
-  h+=verdict([
-    `同一代 Qwen3.5，只改规模：面状 IoU 2B ${num(S("Qwen3.5-2B").area.iou.mean)} → 9B ${num(S("Qwen3.5-9B").area.iou.mean)} → 27B ${num(S("Qwen3.5-27B").area.iou.mean)}；线状 F1 ${num(S("Qwen3.5-2B").line["F1@1.0"].mean)} → ${num(S("Qwen3.5-9B").line["F1@1.0"].mean)} → ${num(S("Qwen3.5-27B").line["F1@1.0"].mean)}。`,
-    `27B − 9B 两种题型都大且显著：面状 ${sgn(a.area_iou.diff)}，线状 F1 ${sgn(a.line_F1.diff)}，p < 0.001。`,
-    `9B − 2B 面状 ${sgn(b.area_iou.diff)}（p = ${pv(b.area_iou.p_perm)}）。`],[
-    `9B − 2B 线状不显著（${sgn(b.line_F1.diff)}，p = ${pv(b.line_F1.p_perm)}），两者都已接近地板。`,
-    `9B 有 99/260 题用了 Qwen 原生 bbox_2d / point_2d 格式，统一规则读不出、记 0（面状题 ${S("Qwen3.5-9B").area.n_no_pred} 题无预测）。按原生格式换算后 260 题混合 IoU 也只有 0.086，约为 Qwen3.5-27B（0.176）的一半，所以格式解释不了 27B 和 9B 的大部分差距。`,
-    `“规模”指 dense 参数量。MoE（总 35B、每 token 激活约 3B）不比 27B dense 好：Qwen3.5-35B-A3B 面状 ${sgn(m1.area_iou.diff)}（p = ${pv(m1.area_iou.p_perm)}），Qwen4-35B-A3B ${sgn(m2.area_iou.diff)}（p = ${pv(m2.area_iou.p_perm)}）。`]);
-  const order=["Qwen3.5-2B","Qwen3.5-9B","Qwen3.5-27B"],moe=["Qwen3.5-35B-A3B","Qwen4-35B-A3B"];
+  let h=head(2,"开源模型越小越差","strong",`同一代 Qwen3.5 只改规模：27B 和 9B 之间差距很大，两种题型都显著；9B 和 2B 都已接近地板。`);
+  h+=stats([["27B − 9B，面状 IoU",sgn(a.area_iou.diff),"p < 0.001"],["27B − 9B，线状 F1@τ",sgn(a.line_F1.diff),"p < 0.001"],["9B − 2B，面状 IoU",sgn(b.area_iou.diff),"p = "+pv(b.area_iou.p_perm)],["9B − 2B，线状 F1@τ",sgn(b.line_F1.diff),"p = "+pv(b.line_F1.p_perm)+"，不显著",true]]);
   const lab={"Qwen3.5-2B":"2B","Qwen3.5-9B":"9B","Qwen3.5-27B":"27B dense","Qwen3.5-35B-A3B":"3.5-35B-A3B","Qwen4-35B-A3B":"4-35B-A3B"};
-  const rowsA=[...order.map(m=>areaRow(m,{label:lab[m]})),{sep:1,label:"MoE 对照"},...moe.map(m=>areaRow(m,{label:lab[m],hollow:true}))];
-  const rowsL=[...order.map(m=>lineRow(m,{label:lab[m]})),{sep:1,label:"MoE 对照"},...moe.map(m=>lineRow(m,{label:lab[m],hollow:true}))];
-  h+=`<div class="figs">${fig("面状题：平均 IoU","Qwen3.5 同一代，从小到大",forest(rowsA,{max:0.3,ticks:6,lw:110}))}${fig("线状题：F1@τ","空心点 = MoE，总 35B、激活约 3B",forest(rowsL,{max:0.4,ticks:4,lw:110}))}</div>`;
-  h+=`<h3>配对比较</h3>`+pairRows(["Qwen3.5-27B − Qwen3.5-9B","Qwen3.5-9B − Qwen3.5-2B","Qwen3.5-35B-A3B − Qwen3.5-27B","Qwen4-35B-A3B − Qwen3.5-27B"]);
-  h+=`<p class="src">27B − 9B 和 9B − 2B 两行是本页用逐题指标新算的（同一方法：bootstrap CI + 符号翻转置换，10 000 次，seed ${D.seed_extra}）；其余来自 <code>eval_by_type_results_20261209.md</code>。9B 格式换算见 <code>${esc(D.evidence.size_9b_format.src)}</code>。Qwen3.8-27B 与 Qwen3.5-27B 只差代际（面状差 −0.013，p = 0.44），不用于规模结论，见“其他数据”。</p>`;
-  $("#c2").innerHTML=h;
+  const order=["Qwen3.5-2B","Qwen3.5-9B","Qwen3.5-27B"],moe=["Qwen3.5-35B-A3B","Qwen4-35B-A3B"];
+  const rows=f=>[...order.map(m=>f(m,{label:lab[m]})),{sep:1,label:"MoE 对照"},...moe.map(m=>f(m,{label:lab[m],hollow:true}))];
+  h+=figs([fig("面状题：平均 IoU","空心 = MoE（总 35B，激活约 3B）",forest(rows(areaRow),{max:0.3,ticks:6,lw:110})),fig("线状题：F1@τ","",forest(rows(lineRow),{max:0.4,ticks:4,lw:110}))]);
+  h+=acc([
+    ["要注意什么","3 条",caveats([
+      `9B 有 99/260 题用了 Qwen 原生 bbox_2d / point_2d 格式，统一规则读不出、记 0（面状 ${S("Qwen3.5-9B").area.n_no_pred} 题无预测）。按原生格式换算后 260 题混合 IoU 也只有 0.086，约为 27B（0.176）的一半，所以格式解释不了大部分差距。`,
+      `“规模”指 dense 参数量。MoE 不比 27B dense 好：Qwen3.5-35B-A3B 面状 ${sgn(m1.area_iou.diff)}（p = ${pv(m1.area_iou.p_perm)}），Qwen4-35B-A3B ${sgn(m2.area_iou.diff)}（p = ${pv(m2.area_iou.p_perm)}）。`,
+      `Qwen3.8-27B 和 Qwen3.5-27B 只差代际（面状 −0.013，p = 0.44），不用于规模结论。`])],
+    ["详细数字","配对比较",pairTbl("配对比较",["Qwen3.5-27B − Qwen3.5-9B","Qwen3.5-9B − Qwen3.5-2B","Qwen3.5-35B-A3B − Qwen3.5-27B","Qwen4-35B-A3B − Qwen3.5-27B"])+
+      src(`前两行由本页从逐题指标新算（bootstrap CI + 符号翻转置换，10 000 次，seed ${D.seed_extra}）；其余 <code>eval_by_type_results_20261209.md</code>；9B 格式 <code>${esc(D.evidence.size_9b_format.src)}</code>`)]]);
+  $("#c2").setAttribute("aria-labelledby","c2-h");$("#c2").innerHTML=h;
 }
 
 /* ---------- 3 difficulty ---------- */
@@ -317,123 +401,107 @@ function c3(){
   const A=m=>D.difficulty[m].B.polygon.iou,L=m=>D.difficulty[m].B.line["F1@1.0"];
   const q=A("Qwen3.5-27B"),g=A("Gemini"),s=A("Sol");
   const rel=t=>Math.round(-100*t.diff/t.g0)+"%";
-  let h=head(3,"名称不直达只稳定地拖累开源模型（面状题）","mid");
-  h+=verdict([
-    `面状题上 Qwen3.5-27B 不直达 ${num(q.g1)} 对直达 ${num(q.g0)}（低 ${rel(q)}），MWU p = ${pv(q.p_mwu)}，按地图分层置换 p = ${pv(q.p_perm_map)}，地图聚类 CI 不含 0。`,
-    `另外两个开源模型 Qwen4-35B-A3B、Qwen3.5-35B-A3B 同样稳健显著。`,
-    `开源模型掉得更多：Qwen3.5-27B 低 ${rel(q)}，Gemini 低 ${rel(g)}、Sol 低 ${rel(s)}，Claude 低 ${rel(A("Claude"))}（不显著）。`],[
-    `不能说闭源“完全不受影响”：Gemini、Sol 面状也低约 0.08，MWU p = ${pv(g.p_mwu)} / ${pv(s.p_mwu)}。只是按地图置换后不显著（p ≈ ${pv(g.p_perm_map)}），Sol 的地图聚类 CI 上界只有 ${sgn(s.ci_cluster[1])}。更准确的说法是：开源模型的效应大且稳健，闭源的小且不稳健。`,
-    `线状题上没有任何模型显著（每组只有 36 / 39 题），闭源三家在不直达的线状题上反而略高。这里不显著不能当作没有差别。`,
-    `Gemma 整体接近 0，看不出难度差。开了 thinking 的 Qwen3.5-27B 难度差变小，地图置换 p = ${pv(A("Qwen3.5-27B thinking").p_perm_map)}。`,
-    `难度标签由 Claude 初审、Lukaka 复核，第二标注者的一致性还没做完。没有做多重比较校正，Qwen 的主要结果（p ≤ 0.003）在 Bonferroni 下仍显著。`]);
   const robust=t=>t.p_perm_map<0.05&&(t.ci_cluster[1]<0||t.ci_cluster[0]>0);
-  const fmt=x=>Math.abs(x)<1e-9?"0":(x>0?"+":x<0?"−":"")+Math.abs(x).toFixed(2);
+  let h=head(3,"名称不直达只稳定地拖累开源模型","mid",`只在面状题上：开源模型在“名称不能直接在图上找到”的题上大幅下降，按地图检验后仍显著；闭源模型下降小，而且不稳健。线状题上看不出差别。`);
+  h+=stats([["Qwen3.5-27B 面状 IoU","−"+rel(q),`${num(q.g1,2)} 对 ${num(q.g0,2)}，地图置换 p = ${pv(q.p_perm_map)}`],["Gemini / Sol 面状 IoU",`−${rel(g)} / −${rel(s)}`,`地图置换 p ≈ ${pv(g.p_perm_map)}，不稳健`,true],["线状题显著的模型",`0 / ${ms.length}`,"每组只有 36 / 39 题"]]);
   const rows=ms.map(m=>{const t=A(m);return {label:m,color:col(m),v:t.diff,lo:t.ci_cluster[0],hi:t.ci_cluster[1],hollow:!robust(t),tip:`MWU p ${pv(t.p_mwu)}，地图置换 p ${pv(t.p_perm_map)}`}});
   const rowsL=ms.map(m=>{const t=L(m);return {label:m,color:col(m),v:t.diff,lo:t.ci_cluster[0],hi:t.ci_cluster[1],hollow:!robust(t),tip:`MWU p ${pv(t.p_mwu)}，地图置换 p ${pv(t.p_perm_map)}`}});
-  h+=`<div class="figs">${fig("面状题：IoU 差（不直达 − 直达）","误差线 = 按地图聚类的 bootstrap 95% CI；实心 = 地图置换 p < 0.05 且 CI 不含 0",forest(rows,{min:-0.25,max:0.1,zero:true,fmt,ticks:7,lw:150}))}${fig("线状题：F1@τ 差（不直达 − 直达）","全部空心：没有模型显著",forest(rowsL,{min:-0.3,max:0.3,zero:true,fmt,ticks:6,lw:150}))}</div>`;
-  h+=`<h3>面状题，切法 B（不直达 ${q?D.difficulty["Qwen3.5-27B"].B.polygon.n[0]:""} 题 / 直达 ${D.difficulty["Qwen3.5-27B"].B.polygon.n[1]} 题）</h3><div class="tablewrap"><table><thead><tr><th>模型</th><th>IoU 不直达 / 直达</th><th>差 [地图聚类 CI]</th><th>相对下降</th><th>MWU p</th><th>地图置换 p</th><th>判断</th></tr></thead><tbody>`+
-    ms.map((m,i)=>{const t=A(m);const v=robust(t)?`<span class="sig">稳健显著</span>`:t.p_mwu<0.05?`<span style="color:var(--mid);font-weight:600">只有 MWU 显著</span>`:`<span class="ns">不显著</span>`;
-      return `${i===5?`<tr class="septr"><td colspan="7">补充对照</td></tr>`:""}<tr><td><span class="dot" style="background:${col(m)}"></span>${esc(m)}</td><td>${num(t.g1)} / ${num(t.g0)}</td><td>${sgn(t.diff)}<span class="ci">[${sgn(t.ci_cluster[0])}, ${sgn(t.ci_cluster[1])}]</span></td><td>${t.g0>0.1?rel(t):"—"}</td><td>${pcell(t.p_mwu)}</td><td>${pcell(t.p_perm_map)}</td><td>${v}</td></tr>`}).join("")+`</tbody></table></div>`;
-  h+=`<p class="src">切法 B：名称直达 = 原第 1 档（133 题），不直达 = 第 2+3 档（127 题）。第 2 档和第 3 档之间所有模型都没有显著差别，所以按“直达与否”二分。来源：<code>eval_by_type_results_20261209.md</code>“难度二分按题型”，<code>difficulty_binary_results_20261207.md</code>（12-15 更新）。切法 A 和类别、尺度分组见“其他数据”。</p>`;
-  $("#c3").innerHTML=h;
+  h+=figs([fig("面状题：IoU 差（不直达 − 直达）","误差线 = 按地图聚类的 95% CI；实心 = 按地图检验仍显著",forest(rows,{min:-0.25,max:0.1,zero:true,fmt:dfmt,ticks:7}))]);
+  h+=acc([
+    ["要注意什么","4 条",caveats([
+      `不能说闭源“完全不受影响”：Gemini、Sol 面状也低约 0.08，MWU p = ${pv(g.p_mwu)} / ${pv(s.p_mwu)}；只是按地图置换后不显著，Sol 的地图聚类 CI 上界也只有 ${sgn(s.ci_cluster[1])}。`,
+      `线状题每组只有 36 / 39 题，不显著不能当作没有差别；闭源三家在不直达的线状题上反而略高。`,
+      `Gemma 整体接近 0，看不出难度差。开 thinking 的 Qwen3.5-27B 难度差变小（地图置换 p = ${pv(A("Qwen3.5-27B thinking").p_perm_map)}）。`,
+      `难度标签由 Claude 初审、Lukaka 复核，第二标注者的一致性还没做完；没有做多重比较校正，Qwen 的主要结果（p ≤ 0.003）在 Bonferroni 下仍显著。`])],
+    ["线状题的同一张图","没有模型显著",figs([fig("线状题：F1@τ 差（不直达 − 直达）","",forest(rowsL,{min:-0.3,max:0.3,zero:true,fmt:dfmt,ticks:6}))])],
+    ["详细数字","面状题各模型的检验",
+      tbl(`面状题，切法 B（不直达 ${D.difficulty["Qwen3.5-27B"].B.polygon.n[0]} 题 / 直达 ${D.difficulty["Qwen3.5-27B"].B.polygon.n[1]} 题）`,["模型","IoU 不直达 / 直达","差 [地图聚类 CI]","相对下降","MWU p","地图置换 p","判断"],
+        ms.flatMap((m,i)=>{const t=A(m);const v=robust(t)?`<span class="sig">稳健显著</span>`:t.p_mwu<0.05?`<span class="vt part">只有 MWU 显著</span>`:`<span class="ns">不显著</span>`;
+          const r=[mname(m),`${num(t.g1)} / ${num(t.g0)}`,`${sgn(t.diff)}<span class="ci">[${sgn(t.ci_cluster[0])}, ${sgn(t.ci_cluster[1])}]</span>`,t.g0>0.1?rel(t):"—",pcell(t.p_mwu),pcell(t.p_perm_map),v];
+          return i===5?[{sep:"补充对照"},r]:[r]}))+
+      src(`切法 B：名称直达 = 原第 1 档（133 题），不直达 = 第 2+3 档（127 题），第 2、3 档之间没有显著差别。<code>eval_by_type_results_20261209.md</code>，<code>difficulty_binary_results_20261207.md</code>`)]]);
+  $("#c3").setAttribute("aria-labelledby","c3-h");$("#c3").innerHTML=h;
 }
 
 /* ---------- 4 thinking ---------- */
 function c4(){
   const t=P("Qwen3.5-27B thinking − Qwen3.5-27B"),E=D.evidence,c=E.thinking_cost,g=E.gemini_default99;
   const a=S("Qwen3.5-27B"),b=S("Qwen3.5-27B thinking");
-  let h=head(4,"thinking（4 096 token 预算）面状无效，线状略好","mid");
-  h+=verdict([
-    `同一个 Qwen3.5-27B，只差开不开 thinking：面状 IoU ${num(a.area.iou.mean)} → ${num(b.area.iou.mean)}，配对差 ${sgn(t.area_iou.diff)}，p = ${pv(t.area_iou.p_perm)}。`,
-    `线状 F1@τ ${num(a.line["F1@1.0"].mean)} → ${num(b.line["F1@1.0"].mean)}，配对差 ${sgn(t.line_F1.diff)} [${sgn(t.line_F1.ci[0])}, ${sgn(t.line_F1.ci[1])}]，p = ${pv(t.line_F1.p_perm)}；平均距离中位数 ${dpct(a.line.mean_dist_pct.median)} → ${dpct(b.line.mean_dist_pct.median)}，Wilcoxon p = ${pv(t.line_mean_dist.p_wilcoxon)}。`,
-    `代价大：平均每题 ${c.sec_think} s 对 ${c.sec_nothink} s，${c.capped}/260 题思考写满 ${c.budget} 上限被截断。`],[
-    `只测了一个开源模型、一个预算（${c.budget}）。不限预算时试跑 10 题有 6 题写满 16k 没有答案，所以没有测更大的预算。`,
-    `开 thinking 后线状题上画成框的反而更多（${b.line.n_pred_polygon} 对 ${a.line.n_pred_polygon} 题）。提升不是靠改画法：两种设置都画线的 43 题上 F1 也高 0.092。`,
-    `闭源这边只有 Gemini 的旁证：默认 thinking（约 8 200 token）在 ${g.n} 题上混合 IoU ${num(g.iou_default)}，LOW ${num(g.iou_low)}，几乎一样。但这 99 题是按题号取的前 99 题（67 题拿破仑），不是随机子集，用的是旧问法，也没有做检验，只能作描述。`]);
-  const rows=[diffRow("面状 IoU",t.area_iou,"#2563eb"),diffRow("线状 F1@τ",t.line_F1,"#0891b2"),diffRow("线状缓冲 IoU（参考）",t.line_iou,"#0891b2",{muted:true})];
-  h+=`<div class="figs">${fig("Qwen3.5-27B：thinking − 非 thinking","配对差和 bootstrap 95% CI；0 右边 = thinking 更好",forest(rows,{min:-0.05,max:0.2,zero:true,fmt:x=>(x>0?"+":x<0?"−":"")+Math.abs(x).toFixed(2),ticks:5,lw:150}))}`+
-    fig("Gemini：默认 thinking vs LOW（同 99 题，描述性）","260 题混合 IoU；非随机子集，未检验",forest([{label:"LOW（主表）",color:col("Gemini"),v:g.iou_low},{label:"默认（≈ 8 200 token）",color:"#7f93d2",v:g.iou_default}],{max:0.6,ticks:6,lw:150}))+`</div>`;
-  h+=`<div class="tablewrap"><table><thead><tr><th>Qwen3.5-27B</th><th>面状 IoU</th><th>hit@0.5</th><th>中心在区域内</th><th>线状 F1@τ</th><th>平均距离中位数</th><th>平均距离 ≤ τ</th><th>线状画成框</th><th>每题耗时</th></tr></thead><tbody>`+
-    [["非 thinking（主表）",a,c.sec_nothink],["thinking（上限 4 096）",b,c.sec_think]].map(([l,s,sec])=>`<tr><td>${l}</td><td>${num(s.area.iou.mean)}${ci(s.area.iou.ci,num)}</td><td>${pct(s.area.hit.mean)}</td><td>${pct(s.area.cin.mean)}</td><td>${num(s.line["F1@1.0"].mean)}${ci(s.line["F1@1.0"].ci,num)}</td><td>${dpct(s.line.mean_dist_pct.median)}</td><td>${pct(s.line.within_tau.mean)}</td><td>${s.line.n_pred_polygon}</td><td>${sec} s</td></tr>`).join("")+`</tbody></table></div>`;
-  h+=`<p class="src">来源：<code>${esc(c.src)}</code>，<code>eval_by_type_results_20261209.md</code>；Gemini 99 题 <code>${esc(g.src)}</code>。</p>`;
-  $("#c4").innerHTML=h;
+  let h=head(4,"thinking 面状无效，线状略好","mid",`同一个 Qwen3.5-27B，开 thinking（上限 ${c.budget} token）后面状完全不变，线状 F1 和距离有小而显著的改善，但每题耗时约 4 倍。`);
+  h+=stats([["面状 IoU 差",sgn(t.area_iou.diff),"p = "+pv(t.area_iou.p_perm)],["线状 F1@τ 差",sgn(t.line_F1.diff),"p = "+pv(t.line_F1.p_perm)],["线状平均距离中位数",`${dpct(a.line.mean_dist_pct.median)} → ${dpct(b.line.mean_dist_pct.median)}`,"Wilcoxon p = "+pv(t.line_mean_dist.p_wilcoxon)],["每题耗时",`${c.sec_nothink} → ${c.sec_think} s`,`${c.capped}/260 题写满上限`,true]]);
+  h+=figs([fig("Qwen3.5-27B：thinking − 非 thinking","配对差；0 右边 = thinking 更好",forest([diffRow("面状 IoU",t.area_iou,"#2563eb"),diffRow("线状 F1@τ",t.line_F1,"#0891b2"),diffRow("线状缓冲 IoU（参考）",t.line_iou,"#0891b2",{muted:true})],{min:-0.05,max:0.2,zero:true,fmt:dfmt,ticks:5}))]);
+  h+=acc([
+    ["要注意什么","3 条",caveats([
+      `只测了一个开源模型、一个预算。不限预算时试跑 10 题有 6 题写满 16k 没有答案，所以没有测更大的预算。`,
+      `开 thinking 后线状题上画成框的更多（${b.line.n_pred_polygon} 对 ${a.line.n_pred_polygon} 题）；提升不是靠改画法，两种设置都画线的 43 题上 F1 也高 0.092。`,
+      `闭源只有 Gemini 的旁证：默认 thinking（约 8 200 token）在 ${g.n} 题上混合 IoU ${num(g.iou_default)}，LOW ${num(g.iou_low)}。这 99 题是按题号取的前 99 题，不是随机子集，用旧问法，也没有检验，只能作描述。`])],
+    ["详细数字","两种设置对比",
+      tbl("Qwen3.5-27B",["设置","面状 IoU","hit@0.5","中心在区域内","线状 F1@τ","平均距离 ≤ τ","线状画成框"],
+        [["非 thinking（主表）",a],["thinking（上限 4 096）",b]].map(([l,s])=>[l,num(s.area.iou.mean)+ci(s.area.iou.ci,num),pct(s.area.hit.mean),pct(s.area.cin.mean),num(s.line["F1@1.0"].mean)+ci(s.line["F1@1.0"].ci,num),pct(s.line.within_tau.mean),s.line.n_pred_polygon]))+
+      src(`<code>${esc(c.src)}</code>，<code>eval_by_type_results_20261209.md</code>；Gemini 99 题 <code>${esc(g.src)}</code>`)]]);
+  $("#c4").setAttribute("aria-labelledby","c4-h");$("#c4").innerHTML=h;
 }
 
 /* ---------- 5 language ---------- */
 function c5(){
-  const L=D.lang_ablation,T=L.tables.in260_23,F=L.tables.in260_fr;
-  const fmt=x=>Math.abs(x)<1e-9?"0":(x>0?"+":x<0?"−":"")+Math.abs(x).toFixed(2);
-  let h=head(5,"没有稳定的语言效应","weak");
-  const gf=F.find(r=>r.model==="Gemini");
-  h+=verdict([
-    `把 23 道法、德文题（法 16 + 德 7）的原文换成英译，四个模型的 IoU 差（原文 − 英译）95% CI 都包含 0：${T.map(r=>`${esc(r.model)} ${sgn(r.diff)}`).join("，")}。`,
-    `Sol、Claude、Qwen 的差都在 0.03 以内，Gemini 英译点估计好一些（${sgn(T[0].diff)}，p = ${pv(T[0].p)}），但不显著。`],[
-    `只有 23 题、来自 15 段原文，只能排除“很大”的语言效应，不能说“没有效应”。`,
-    `英译是机器翻译，没有人工核对。Sol、Claude 的原文条件复用主表回复，不是严格配对。`,
-    `这里用的是 260 题口径的混合 IoU（面状 IoU + 线状缓冲 IoU），还没有按题型拆开，因为拆开后每组题数太少。`,
-    `只看 16 道法文题时，Gemini 英译显著更好（${sgn(gf.diff)} [${sgn(gf.ci[0])}, ${sgn(gf.ci[1])}]，p = ${pv(gf.p)}），其他模型不显著。这是一个提示，不是稳定结论。`]);
-  const rows=T.map(r=>({label:r.model,color:col(r.model),v:r.diff,lo:r.ci[0],hi:r.ci[1],hollow:true,tip:"Wilcoxon p "+pv(r.p)}));
-  h+=`<div class="figs">${fig("IoU 差（原文 − 英译），23 题","负数 = 英译更好；CI 全部包含 0",forest(rows,{min:-0.2,max:0.15,zero:true,fmt,ticks:7,lw:120}))}<div class="fig"><p class="ft">逐模型</p><div class="tablewrap"><table><thead><tr><th>模型</th><th>原文 / 英译 IoU</th><th>差 [95% CI]</th><th>Wilcoxon p</th><th>hit@0.5 原 / 英</th></tr></thead><tbody>`+
-    T.map(r=>`<tr><td><span class="dot" style="background:${col(r.model)}"></span>${esc(r.model)}<span class="ci">${esc(r.pairing)}</span></td><td>${num(r.iou_orig)} / ${num(r.iou_en)}</td><td>${sgn(r.diff)}<span class="ci">[${sgn(r.ci[0])}, ${sgn(r.ci[1])}]</span></td><td>${pcell(r.p)}</td><td>${pct(r.hit_orig,0)} / ${pct(r.hit_en,0)}</td></tr>`).join("")+`</tbody></table></div></div></div>`;
-  h+=`<p class="src">同一地图、同一问题、同一提示词，只换 passage 的语言。Qwen 这里是 Qwen3.8-27B（11-30 当时的主表 Qwen，权重已删，没有用 Qwen3.5-27B 重跑）。来源：<code>docs/design/language_ablation_results_20261130.md</code>。</p>`;
-  $("#c5").innerHTML=h;
+  const L=D.lang_ablation,T=L.tables.in260_23,F=L.tables.in260_fr,gf=F.find(r=>r.model==="Gemini");
+  let h=head(5,"没有稳定的语言效应","weak",`23 道法、德文题把原文换成英译后，四个模型的 IoU 差都包含 0。题太少，只能排除较大的语言效应。`);
+  h+=stats([["差的 CI 包含 0 的模型","4 / 4","原文 − 英译"],["最大的差（Gemini）",sgn(T[0].diff),"p = "+pv(T[0].p)+"，英译略好"],["题数","23","法 16 + 德 7，来自 15 段原文",true]]);
+  h+=figs([fig("IoU 差（原文 − 英译）","负数 = 英译更好",forest(T.map(r=>({label:r.model,color:col(r.model),v:r.diff,lo:r.ci[0],hi:r.ci[1],hollow:true,tip:"Wilcoxon p "+pv(r.p)})),{min:-0.2,max:0.15,zero:true,fmt:dfmt,ticks:7,lw:120}))]);
+  h+=acc([
+    ["要注意什么","4 条",caveats([
+      `英译是机器翻译，没有人工核对；Sol、Claude 的原文条件复用主表回复，不是严格配对。`,
+      `用的是混合 IoU（面状 IoU + 线状缓冲 IoU），题太少，没有按题型拆开。`,
+      `只看 16 道法文题时，Gemini 英译显著更好（${sgn(gf.diff)} [${sgn(gf.ci[0])}, ${sgn(gf.ci[1])}]，p = ${pv(gf.p)}），其他模型不显著。这是提示，不是结论。`,
+      `这里的 Qwen 是 Qwen3.8-27B（当时的主表 Qwen，权重已删，没有用 Qwen3.5-27B 重跑）。`])],
+    ["详细数字","逐模型",
+      tbl("23 题，原文 vs 英译",["模型","原文 / 英译 IoU","差 [95% CI]","Wilcoxon p","hit@0.5 原 / 英","配对"],
+        T.map(r=>[mname(r.model),`${num(r.iou_orig)} / ${num(r.iou_en)}`,`${sgn(r.diff)}<span class="ci">[${sgn(r.ci[0])}, ${sgn(r.ci[1])}]</span>`,pcell(r.p),`${pct(r.hit_orig,0)} / ${pct(r.hit_en,0)}`,esc(r.pairing)]))+
+      src(`<code>docs/design/language_ablation_results_20261130.md</code>`)]]);
+  $("#c5").setAttribute("aria-labelledby","c5-h");$("#c5").innerHTML=h;
 }
 
 /* ---------- 6 Gemma ---------- */
 function c6(){
   const E=D.evidence,cx=E.gemma_context,pt=E.patch,q4=P("Qwen4-35B-A3B − Gemma"),q35=P("Qwen3.5-35B-A3B − Gemma");
-  let h=head(6,"Gemma 的失败不是激活参数或上下文造成的，加 patch 反而更差","mid");
-  h+=verdict([
-    `Gemma 4 26B-A4B 面状 IoU ${num(S("Gemma").area.iou.mean)}，线状 F1 ${num(S("Gemma").line["F1@1.0"].mean)}。同为 MoE、每 token 激活更少（约 3B 对 4B）的 Qwen4-35B-A3B 和 Qwen3.5-35B-A3B 面状分别高 ${sgn(q4.area_iou.diff)} 和 ${sgn(q35.area_iou.diff)}，p < 0.001，所以不是激活参数不够。`,
-    `上下文没有溢出：主表每题 prompt ${cx.pt_min}–${cx.pt_max} token（均值 ${cx.pt_mean}），上下文 ${cx.ctx.toLocaleString()}；260 题里只有 ${cx.finish_length} 题输出写满。`,
-    `给它放大的局部（patch）反而更差：原图 + 4 块 patch 面状 ${sgn(pt.pairs[0].area[0])}（p ${pt.pairs[0].area_p}），线状 F1 ${sgn(pt.pairs[0].line[0])}（p = ${pt.pairs[0].line_p}）。只给含金标的那块（oracle）也不涨（C2 − C1 面状 ${sgn(pt.pairs[2].area[0])}，p = ${pt.pairs[2].area_p}），所以问题不是“看不清细节”。`],[
-    `多图坐标系混乱只能解释一部分：在只给 1 块 patch 的 ${pt.frame.n} 题上，线状回答按 patch 坐标重读后 F1 从 0.007 回到 0.061（只有 ${pt.frame.n_line} 题）；面状两种读法都不行，答案中心只有 ${pt.frame.centre_in_patch} 落在那块必含金标的 patch 里，多出来的图也干扰了找目标本身。`,
-    `x/y 顺序已经修正过（主表 Gemma 就是对调后的结果），修正后仍是 0.059。`,
-    `和 Qwen MoE 的比较只说明“激活参数少”不是决定因素；两家的训练数据和视觉编码器都不同，没有隔离出单一原因。`,
-    `patch 实验只跑了 Gemma。Qwen4-35B-A3B 的对照还没跑，所以“patch 让开源模型变差”还不能推广。坐标要求只写在提示词里，没有约束解码。`]);
-  const rA=pt.rows.map((r,i)=>({label:r.label,color:i?"#be185d":"#9d4b73",v:r.area[0],lo:r.area[1],hi:r.area[2],hollow:i>0}));
-  const rL=pt.rows.map((r,i)=>({label:r.label,color:i?"#be185d":"#9d4b73",v:r.line[0],lo:r.line[1],hi:r.line[2],hollow:i>0}));
-  h+=`<h3>排除过的解释</h3><div class="tablewrap"><table class="hyp"><thead><tr><th>可能的原因</th><th>怎么检验</th><th>结果</th><th>判断</th></tr></thead><tbody>
-    <tr><td>激活参数太少（A4B）</td><td>和激活更少的 MoE 比：Qwen4-35B-A3B、Qwen3.5-35B-A3B（约 3B）</td><td>面状 ${num(S("Qwen4-35B-A3B").area.iou.mean)} / ${num(S("Qwen3.5-35B-A3B").area.iou.mean)} 对 Gemma ${num(S("Gemma").area.iou.mean)}；配对 ${sgn(q4.area_iou.diff)} / ${sgn(q35.area_iou.diff)}，p < 0.001</td><td class="vt no">不是</td></tr>
-    <tr><td>上下文溢出</td><td>看每题实际 prompt 长度和截断</td><td>${cx.pt_min}–${cx.pt_max} token，上下文 ${cx.ctx.toLocaleString()}；加 4 块 patch 后平均 ${cx.pt_patch_mean.toLocaleString()} token；写满 ${cx.finish_length}/260</td><td class="vt no">不是</td></tr>
-    <tr><td>x / y 顺序反了</td><td>把每个坐标对调后重新评分</td><td>已修正，主表就是修正后的 ${num(S("Gemma").area.iou.mean)}</td><td class="vt part">部分（已修正）</td></tr>
-    <tr><td>看不清图上的字</td><td>加原分辨率 patch；只给含金标的 patch</td><td>两种都显著更差，oracle 和 4 块之间没有差别</td><td class="vt no">不是</td></tr>
-    <tr><td>多图之间坐标系混乱</td><td>同一回答按 patch 坐标重新解读</td><td>线状恢复到基线水平，面状不恢复</td><td class="vt part">只解释 patch 下降的一部分</td></tr></tbody></table></div>`;
-  h+=`<div class="figs">${fig("Gemma：面状 IoU","实心 = 主表整图；空心 = patch 条件",forest(rA,{max:0.1,ticks:5,lw:190}))}${fig("Gemma：线状 F1@τ","",forest(rL,{max:0.12,ticks:6,lw:190}))}</div>`;
-  h+=`<div class="tablewrap"><table><thead><tr><th>配对比较（同 260 题）</th><th>面状 IoU 差</th><th>线状 F1@τ 差</th></tr></thead><tbody>`+pt.pairs.map(r=>`<tr><td>${r.k}</td><td>${sgn(r.area[0])}${r.area[1]!=null?`<span class="ci">[${sgn(r.area[1])}, ${sgn(r.area[2])}]，${pcell(r.area_p)}</span>`:""}</td><td>${sgn(r.line[0])}<span class="ci">${r.line[1]!=null?`[${sgn(r.line[1])}, ${sgn(r.line[2])}]，`:""}${pcell(r.line_p)}</span></td></tr>`).join("")+`</tbody></table></div>`;
-  h+=`<p class="sub" style="margin-top:8px">C1：图 1 = 原图原文件，图 2–5 = 2×2 网格 patch（每块覆盖宽高 55%，原分辨率），坐标一律相对图 1。C2：只给与金标外接框相交的块。${esc(pt.v1_note)}</p>`;
-  h+=`<p class="src">来源：<code>${esc(pt.src)}</code>；prompt 长度 <code>${esc(cx.src)}</code>；35B-A3B 对 Gemma 的配对是本页新算的。</p>`;
-  $("#c6").innerHTML=h;
+  let h=head(6,"Gemma 失败不在激活参数或上下文，加 patch 反而更差","mid",`激活更少的 MoE 模型都比 Gemma 好得多，prompt 也远小于上下文；给它放大的局部后反而显著变差，说明问题不是“看不清细节”。`);
+  h+=stats([["Gemma 面状 IoU",num(S("Gemma").area.iou.mean),"Gemma 4 26B-A4B，激活约 4B"],["Qwen4-35B-A3B 面状 IoU",num(S("Qwen4-35B-A3B").area.iou.mean),"激活约 3B；配对 "+sgn(q4.area_iou.diff)+"，p < 0.001"],["prompt / 上下文",`${(cx.pt_max/1000).toFixed(1)}k / ${Math.round(cx.ctx/1024)}k`,"每题最长 prompt token"],["加 patch 后面状 IoU",sgn(pt.pairs[0].area[0]),"p "+pt.pairs[0].area_p+"；oracle 也不涨",true]]);
+  h+=`<h3>逐条排除</h3>`+tbl("可能的原因和检验结果",["可能的原因","怎么检验","结果","判断"],[
+    ["激活参数太少",{h:"和激活更少（约 3B）的 Qwen4-35B-A3B、Qwen3.5-35B-A3B 比",cls:"l"},{h:`${num(S("Qwen4-35B-A3B").area.iou.mean)} / ${num(S("Qwen3.5-35B-A3B").area.iou.mean)} 对 ${num(S("Gemma").area.iou.mean)}，p < 0.001`,cls:"l"},`<span class="vt no">不是</span>`],
+    ["上下文溢出",{h:"每题实际 prompt 长度和截断",cls:"l"},{h:`${cx.pt_min}–${cx.pt_max} token，上下文 ${cx.ctx.toLocaleString()}；写满 ${cx.finish_length}/260`,cls:"l"},`<span class="vt no">不是</span>`],
+    ["x / y 顺序反了",{h:"把每个坐标对调后重新评分",cls:"l"},{h:`已修正，主表就是修正后的 ${num(S("Gemma").area.iou.mean)}`,cls:"l"},`<span class="vt part">已修正，仍很低</span>`],
+    ["看不清图上的字",{h:"加原分辨率 patch；只给含金标的 patch",cls:"l"},{h:"两种都显著更差，两者之间没有差别",cls:"l"},`<span class="vt no">不是</span>`],
+    ["多图坐标系混乱",{h:"同一回答按 patch 坐标重新解读",cls:"l"},{h:"线状恢复到基线，面状不恢复",cls:"l"},`<span class="vt part">只解释一部分</span>`]]);
+  const rA=pt.rows.map((r,i)=>({label:r.label,color:"#be185d",v:r.area[0],lo:r.area[1],hi:r.area[2],hollow:i>0}));
+  const rL=pt.rows.map((r,i)=>({label:r.label,color:"#be185d",v:r.line[0],lo:r.line[1],hi:r.line[2],hollow:i>0}));
+  h+=acc([
+    ["要注意什么","4 条",caveats([
+      `坐标系混乱只解释一部分：只给 1 块 patch 的 ${pt.frame.n} 题上，线状回答按 patch 坐标重读后 F1 从 0.007 回到 0.061（只有 ${pt.frame.n_line} 题）；面状两种读法都不行，答案中心只有 ${pt.frame.centre_in_patch} 落在必含金标的 patch 里。`,
+      `和 Qwen MoE 的比较只说明激活参数不是决定因素；两家的训练数据和视觉编码器都不同，没有隔离出单一原因。`,
+      `patch 实验只跑了 Gemma，Qwen4-35B-A3B 的对照还没跑，所以还不能说“patch 让开源模型变差”。`,
+      `坐标要求只写在提示词里，没有约束解码。`])],
+    ["patch 实验","三种输入的结果和配对检验",
+      figs([fig("Gemma：面状 IoU","实心 = 主表整图；空心 = 加 patch",forest(rA,{max:0.1,ticks:5,lw:190})),fig("Gemma：线状 F1@τ","",forest(rL,{max:0.12,ticks:6,lw:190}))])+
+      tbl("配对比较（同 260 题）",["比较","面状 IoU 差","线状 F1@τ 差"],pt.pairs.map(r=>[r.k,`${sgn(r.area[0])}<span class="ci">${r.area[1]!=null?`[${sgn(r.area[1])}, ${sgn(r.area[2])}]，`:""}${pcell(r.area_p)}</span>`,`${sgn(r.line[0])}<span class="ci">${r.line[1]!=null?`[${sgn(r.line[1])}, ${sgn(r.line[2])}]，`:""}${pcell(r.line_p)}</span>`]))+
+      `<p class="sub">C0 = 主表整图。C1 = 原图 + 2×2 网格 patch（每块覆盖宽高 55%，原分辨率），坐标一律相对原图。C2 = 只给与金标外接框相交的块。${esc(pt.v1_note)}</p>`+
+      src(`<code>${esc(pt.src)}</code>；prompt 长度 <code>${esc(cx.src)}</code>；35B-A3B 对 Gemma 的配对由本页新算`)]]);
+  $("#c6").setAttribute("aria-labelledby","c6-h");$("#c6").innerHTML=h;
 }
 
-/* ---------- other data: full tables ---------- */
-function rowsTable(sel,cols){
-  let h="<thead><tr><th>模型</th>"+cols.map(c=>`<th>${c[0]}</th>`).join("")+"</tr></thead><tbody>";
-  D.models.forEach((k,i)=>{if(i===D.main_models.length)h+=`<tr class="septr"><td colspan="${cols.length+1}">补充对照（不在主表）</td></tr>`;const m=D.summary[k];
-    h+=`<tr><td><span class="dot" style="background:${COLORS[i]}"></span><b>${esc(k)}</b><span class="ci">${esc(MODEL_NAMES[k]||"")}</span></td>`+cols.map(c=>`<td>${c[1](m)}</td>`).join("")+"</tr>"});
-  $(sel).innerHTML=h+"</tbody>";
-}
-const mc=(d,f=num)=>f(d.mean)+ci(d.ci,f);
-function areaTable(){rowsTable("#areatable",[
-  ["平均 IoU",m=>mc(m.area.iou)],["hit@0.5",m=>mc(m.area.hit,pct)],["中心在区域内",m=>pct(m.area.cin.mean)],
-  ["Boundary IoU",m=>num(m.area.biou.mean)],["无预测",m=>m.area.n_no_pred]])}
-function lineTable(){
+/* ---------- other data ---------- */
+function otherTables(){
+  const rowsFor=cols=>D.models.flatMap((k,i)=>{const r=[`${mname(k)}<span class="ci">${esc(MODEL_NAMES[k]||"")}</span>`,...cols.map(c=>c[1](D.summary[k]))];return i===D.main_models.length?[{sep:"补充对照"},r]:[r]});
+  const mc=(d,f=num)=>f(d.mean)+ci(d.ci,f);
   const t=D.meta.tau_pct_line;
-  $("#line-intro").innerHTML=`平均距离 = 两个方向平均最近距离的均值，Hausdorff = 两个方向最大距离的较大者，都按图像对角线的百分比报中位数（无预测记最差）。精确率@τ / 召回率@τ = 预测线 / 金标线长度中落在对方 τ 以内的比例，F1 为调和平均；τ 是原缓冲半宽（战场 100 m、城市 30 m、区域约 1% 对角线；75 题中位数 ${t.median.toFixed(2)}%）。线状题上画成框的按框的轮廓算。`;
-  rowsTable("#linetable",[
-  ["平均距离<br><small>中位数</small>",m=>dpct(m.line.mean_dist_pct.median)+ci(m.line.mean_dist_pct.ci,dpct)],
-  ["Hausdorff<br><small>中位数</small>",m=>dpct(m.line.hausdorff_pct.median)],
-  ["平均距离 ≤ τ",m=>pct(m.line.within_tau.mean)],
-  ["精确率@τ",m=>num(m.line["P@1.0"].mean)],["召回率@τ",m=>num(m.line["R@1.0"].mean)],
-  ["F1@τ",m=>mc(m.line["F1@1.0"])],["缓冲 IoU@τ<br><small>参考</small>",m=>num(m.line["IoU@1.0"].mean)],
-  ["画成框 / 无预测",m=>`${m.line.n_pred_polygon} / ${m.line.n_no_pred}`]])}
-function sweepTable(){const ms=["0.5","1.0","2.0","4.0"],lab={"0.5":"×0.5","1.0":"×1","2.0":"×2","4.0":"×4"};
-  rowsTable("#sweeptable",[...ms.map(x=>[`F1 ${lab[x]}`,m=>num(m.line["F1@"+x].mean)]),...ms.map(x=>[`缓冲 IoU ${lab[x]}`,m=>num(m.line["IoU@"+x].mean)])])}
-function pairTable(){
-  let h="<thead><tr><th>比较</th><th>面状 IoU 差<br><small>95% CI，p</small></th><th>线状 F1@τ 差<br><small>95% CI，p</small></th><th>线状 平均距离<br><small>差的中位数（百分点），p</small></th><th>线状 缓冲 IoU 差<br><small>p</small></th></tr></thead><tbody>";
-  Object.entries(D.paired).forEach(([k,v])=>{const a=v.area_iou,f=v.line_F1,d=v.line_mean_dist,i=v.line_iou;
-    h+=`<tr><td><b>${esc(k)}</b></td><td>${sgn(a.diff)}<span class="ci">[${sgn(a.ci[0])}, ${sgn(a.ci[1])}]，p ${pv(a.p_perm)}</span></td><td>${sgn(f.diff)}<span class="ci">[${sgn(f.ci[0])}, ${sgn(f.ci[1])}]，p ${pv(f.p_perm)}</span></td><td>${sgn(d.median_diff,2)}<span class="ci">p ${pv(d.p_wilcoxon)}</span></td><td>${sgn(i.diff)}<span class="ci">p ${pv(i.p_perm)}</span></td></tr>`});
-  $("#pairtable").innerHTML=h+"</tbody>";
+  const A=[["平均 IoU",m=>mc(m.area.iou)],["hit@0.5",m=>mc(m.area.hit,pct)],["中心在区域内",m=>pct(m.area.cin.mean)],["Boundary IoU",m=>num(m.area.biou.mean)],["无预测",m=>m.area.n_no_pred]];
+  const Ln=[["平均距离中位数",m=>dpct(m.line.mean_dist_pct.median)+ci(m.line.mean_dist_pct.ci,dpct)],["Hausdorff 中位数",m=>dpct(m.line.hausdorff_pct.median)],["平均距离 ≤ τ",m=>pct(m.line.within_tau.mean)],["精确率@τ",m=>num(m.line["P@1.0"].mean)],["召回率@τ",m=>num(m.line["R@1.0"].mean)],["F1@τ",m=>mc(m.line["F1@1.0"])],["缓冲 IoU（参考）",m=>num(m.line["IoU@1.0"].mean)],["画成框 / 无预测",m=>`${m.line.n_pred_polygon} / ${m.line.n_no_pred}`]];
+  $("#o-full").innerHTML=tbl("面状题（185 题）",["模型",...A.map(c=>c[0])],rowsFor(A))+
+    `<p class="sub">线状：平均距离 = 两个方向平均最近距离的均值，Hausdorff = 两个方向最大距离的较大者，都按对角线百分比报中位数（无预测记最差）。精确率 / 召回率@τ = 预测线 / 金标线长度中落在对方 τ 以内的比例；τ 中位数 ${t.median.toFixed(2)}% 对角线。</p>`+
+    tbl("线状题（75 题）",["模型",...Ln.map(c=>c[0])],rowsFor(Ln));
+  const ms=["0.5","1.0","2.0","4.0"],lab={"0.5":"×0.5","1.0":"×1","2.0":"×2","4.0":"×4"};
+  const W=[...ms.map(x=>[`F1 ${lab[x]}`,m=>num(m.line["F1@"+x].mean)]),...ms.map(x=>[`缓冲 IoU ${lab[x]}`,m=>num(m.line["IoU@"+x].mean)])];
+  $("#o-sweep").innerHTML=tbl("换缓冲宽度后的线状指标",["模型",...W.map(c=>c[0])],rowsFor(W));
+  $("#o-pairs").innerHTML=pairTbl("全部配对比较（同一批题，前者 − 后者）",[...Object.keys(D.paired),...Object.keys(D.paired_extra)]);
 }
 function nonone(){$("#nonone").innerHTML=esc(D.evidence.nonone.note)+` 来源：<code>${esc(D.evidence.nonone.src)}</code>。`}
 
