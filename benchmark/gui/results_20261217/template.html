@@ -191,10 +191,9 @@ footer{color:var(--muted);font-size:13px}
   </nav>
   <main>
     <section id="overview" tabindex="-1" aria-labelledby="ov-h">
-      <h1 id="ov-h">评测结果：结论和证据</h1>
+      <h1 id="ov-h">评测结果</h1>
       <p class="lede" id="lede">加载中…</p>
       <ol class="ov" id="ov"></ol>
-      <p class="legendline"><span class="badge b-strong">证据强</span> 效应大，配对或按地图检验后仍显著。<span class="badge b-mid">证据中</span> 有显著结果，但只在部分题型或模型上成立。<span class="badge b-weak">证据弱</span> 样本小，只能说没看到效应。</p>
     </section>
     <section id="c1" tabindex="-1"></section>
     <section id="c2" tabindex="-1"></section>
@@ -205,7 +204,7 @@ footer{color:var(--muted);font-size:13px}
 
     <section id="other" tabindex="-1" aria-labelledby="other-h">
       <h2 id="other-h">其他数据</h2>
-      <p class="sub">这些数字不作为上面结论的证据：要么没有对应的结论，要么只是稳健性检查。</p>
+      
       <details class="more"><summary>完整面状表和线状表 <span class="hint">含全部补充模型、Boundary IoU、Hausdorff、缓冲 IoU</span></summary><div class="dbody" id="o-full"></div></details>
       <details class="more"><summary>缓冲宽度稳健性 <span class="hint">τ × 0.5 / 1 / 2 / 4，模型顺序不变</span></summary><div class="dbody" id="o-sweep"></div></details>
       <details class="more"><summary>全部模型间配对比较</summary><div class="dbody" id="o-pairs"></div></details>
@@ -225,7 +224,7 @@ footer{color:var(--muted);font-size:13px}
 
     <section id="items" tabindex="-1" aria-labelledby="items-h">
       <h2 id="items-h">逐题查看</h2>
-      <p class="sub">点一题查看地图：黄色是金标准，彩色是各模型的预测。表中数字：面状题是 IoU，线状题是 F1@τ。地址后加 <code>#items/题号</code> 可直接打开某题。</p>
+      <p class="sub">面状题为 IoU，线状题为 F1@τ。黄色 = 金标准。</p>
       <div class="browser">
         <div>
           <div class="filters">
@@ -289,7 +288,7 @@ const acc=items=>`<div class="acc">${items.map(([t,hint,body])=>`<details><summa
 const caveats=list=>`<ul class="caveats">${list.map(x=>`<li>${x}</li>`).join("")}</ul>`;
 const src=s=>`<p class="src">来源：${s}</p>`;
 function head(n,title,strength,takeaway){const [c,l]=SL[strength];
-  return `<div class="chead"><span class="cn" aria-hidden="true">${n}</span><h2 id="c${n}-h">${title}</h2><span class="badge ${c}">${l}</span></div><p class="takeaway">${takeaway}</p>`}
+  return `<div class="chead"><span class="cn" aria-hidden="true">${n}</span><h2 id="c${n}-h">${title}</h2><span class="badge ${c}">${l}</span></div>`}
 
 /* forest plot: rows {label, color, v, lo, hi, hollow, muted, sep} */
 function forest(rows,o){
@@ -321,7 +320,7 @@ function pairTbl(caption,keys){
 }
 
 function init(){
-  $("#lede").innerHTML=`260 题，<b>面状（185 题）和线状（75 题）分开统计</b>：面状看 IoU，线状看 F1@τ 和平均距离。主表 5 个模型：Gemini、Sol、Claude、Qwen3.5-27B、Gemma；其余只作对照。误差线和方括号都是 bootstrap 95% CI。生成于 ${esc(D.built)}，全部来自已有预测。`;
+  $("#lede").innerHTML=`260 题：面状 185、线状 75，分开统计。误差线为 95% CI。`;
   overview();c1();c2();c3();c4();c5();c6();
   otherTables();groupsInit();nonone();itemsInit();footer();scrollspy();
   window.addEventListener("hashchange",openFromHash);openFromHash();
@@ -352,17 +351,17 @@ function overview(){
    ["c4","thinking 面状无效，线状略好","mid",sgn(th.line_F1.diff,2),"线状 F1（p = "+pv(th.line_F1.p_perm)+"）","面状 "+sgn(th.area_iou.diff)+"，p = "+pv(th.area_iou.p_perm)],
    ["c5","没有稳定的语言效应","weak","4 / 4","模型的差 CI 都含 0","只有 23 题，机器翻译"],
    ["c6","Gemma 失败不在激活参数或上下文，加 patch 更差","mid",sgn(pa.area[0]),"加 patch 后面状 IoU","oracle patch 也不涨"]];
-  $("#ov").innerHTML=C.map(([id,t,s,k,kl,p],i)=>`<li><a href="#${id}"><article class="card s-${s}"><header><span class="no">结论 ${i+1}</span><span class="badge ${SL[s][0]}">${SL[s][1]}</span></header><h3>${t}</h3><div class="key">${k}<small>${kl}</small></div><p>${p}</p></article></a></li>`).join("");
+  $("#ov").innerHTML=C.map(([id,t,s,k,kl,p],i)=>`<li><a href="#${id}"><article class="card s-${s}"><header><span class="no">结论 ${i+1}</span><span class="badge ${SL[s][0]}">${SL[s][1]}</span></header><h3>${t}</h3><div class="key">${k}<small>${kl}</small></div></article></a></li>`).join("");
 }
 
 /* ---------- 1 closed vs open ---------- */
 function c1(){
   const M=D.main_models,cl=P("Claude − Qwen3.5-27B"),gs=P("Gemini − Sol"),sc=P("Sol − Claude");
   let h=head(1,"闭源模型远好于开源模型","strong",`最弱的闭源模型（Claude）在两种题型上都远好于最强的开源模型（Qwen3.5-27B），而且线状题的差距更大。`);
-  h+=stats([["面状 IoU 差<br>Claude − Qwen3.5-27B",sgn(cl.area_iou.diff),"p < 0.001"],["线状 F1@τ 差<br>Claude − Qwen3.5-27B",sgn(cl.line_F1.diff),"p < 0.001"],["线状平均距离中位数<br>闭源 / Qwen3.5-27B",`${S("Claude").line.mean_dist_pct.median.toFixed(1)}% / ${S("Qwen3.5-27B").line.mean_dist_pct.median.toFixed(1)}%`,"占图像对角线"],["OCR 基线面状 IoU",num(S("OCR").area.iou.mean),"不用 VLM，几乎为 0"]]);
+  h+=stats([["面状 IoU 差",sgn(cl.area_iou.diff),"Claude − Qwen3.5-27B"],["线状 F1 差",sgn(cl.line_F1.diff),"Claude − Qwen3.5-27B"],["OCR 基线",num(S("OCR").area.iou.mean),"面状 IoU"]]);
   const rowsA=[...M.map(m=>areaRow(m)),areaRow("OCR",{muted:true,label:"OCR 基线"})];
   const rowsL=[...M.map(m=>lineRow(m)),lineRow("OCR",{muted:true,label:"OCR 基线"})];
-  h+=figs([fig("面状题：平均 IoU","185 题",forest(rowsA,{max:0.6,ticks:6})),fig("线状题：F1@τ","75 题，τ = 该图的缓冲半宽",forest(rowsL,{max:1,ticks:5}))]);
+  h+=figs([fig("面状题：平均 IoU","",forest(rowsA,{max:0.6,ticks:6})),fig("线状题：F1@τ","",forest(rowsL,{max:1,ticks:5}))]);
   h+=acc([
     ["要注意什么","3 条",caveats([
       `闭源内部的排名取决于题型：Gemini 只在面状题上领先 Sol（${sgn(gs.area_iou.diff)}，p = ${pv(gs.area_iou.p_perm)}），线状打平（${sgn(gs.line_F1.diff)}，p = ${pv(gs.line_F1.p_perm)}）；Claude 线状落后 Sol（${sgn(-sc.line_F1.diff)}，p = ${pv(sc.line_F1.p_perm)}）。`,
@@ -380,11 +379,11 @@ function c1(){
 function c2(){
   const a=P("Qwen3.5-27B − Qwen3.5-9B"),b=P("Qwen3.5-9B − Qwen3.5-2B"),m1=P("Qwen3.5-35B-A3B − Qwen3.5-27B"),m2=P("Qwen4-35B-A3B − Qwen3.5-27B");
   let h=head(2,"开源模型越小越差","strong",`同一代 Qwen3.5 只改规模：27B 和 9B 之间差距很大，两种题型都显著；9B 和 2B 都已接近地板。`);
-  h+=stats([["27B − 9B，面状 IoU",sgn(a.area_iou.diff),"p < 0.001"],["27B − 9B，线状 F1@τ",sgn(a.line_F1.diff),"p < 0.001"],["9B − 2B，面状 IoU",sgn(b.area_iou.diff),"p = "+pv(b.area_iou.p_perm)],["9B − 2B，线状 F1@τ",sgn(b.line_F1.diff),"p = "+pv(b.line_F1.p_perm)+"，不显著",true]]);
+  h+=stats([["27B − 9B",sgn(a.area_iou.diff),"面状 IoU"],["27B − 9B",sgn(a.line_F1.diff),"线状 F1"],["9B − 2B",sgn(b.line_F1.diff),"线状 F1，不显著",true]]);
   const lab={"Qwen3.5-2B":"2B","Qwen3.5-9B":"9B","Qwen3.5-27B":"27B dense","Qwen3.5-35B-A3B":"3.5-35B-A3B","Qwen4-35B-A3B":"4-35B-A3B"};
   const order=["Qwen3.5-2B","Qwen3.5-9B","Qwen3.5-27B"],moe=["Qwen3.5-35B-A3B","Qwen4-35B-A3B"];
   const rows=f=>[...order.map(m=>f(m,{label:lab[m]})),{sep:1,label:"MoE 对照"},...moe.map(m=>f(m,{label:lab[m],hollow:true}))];
-  h+=figs([fig("面状题：平均 IoU","空心 = MoE（总 35B，激活约 3B）",forest(rows(areaRow),{max:0.3,ticks:6,lw:110})),fig("线状题：F1@τ","",forest(rows(lineRow),{max:0.4,ticks:4,lw:110}))]);
+  h+=figs([fig("面状题：平均 IoU","空心 = MoE",forest(rows(areaRow),{max:0.3,ticks:6,lw:110})),fig("线状题：F1@τ","",forest(rows(lineRow),{max:0.4,ticks:4,lw:110}))]);
   h+=acc([
     ["要注意什么","3 条",caveats([
       `9B 有 99/260 题用了 Qwen 原生 bbox_2d / point_2d 格式，统一规则读不出、记 0（面状 ${S("Qwen3.5-9B").area.n_no_pred} 题无预测）。按原生格式换算后 260 题混合 IoU 也只有 0.086，约为 27B（0.176）的一半，所以格式解释不了大部分差距。`,
@@ -403,10 +402,10 @@ function c3(){
   const rel=t=>Math.round(-100*t.diff/t.g0)+"%";
   const robust=t=>t.p_perm_map<0.05&&(t.ci_cluster[1]<0||t.ci_cluster[0]>0);
   let h=head(3,"名称不直达只稳定地拖累开源模型","mid",`只在面状题上：开源模型在“名称不能直接在图上找到”的题上大幅下降，按地图检验后仍显著；闭源模型下降小，而且不稳健。线状题上看不出差别。`);
-  h+=stats([["Qwen3.5-27B 面状 IoU","−"+rel(q),`${num(q.g1,2)} 对 ${num(q.g0,2)}，地图置换 p = ${pv(q.p_perm_map)}`],["Gemini / Sol 面状 IoU",`−${rel(g)} / −${rel(s)}`,`地图置换 p ≈ ${pv(g.p_perm_map)}，不稳健`,true],["线状题显著的模型",`0 / ${ms.length}`,"每组只有 36 / 39 题"]]);
+  h+=stats([["Qwen3.5-27B","−"+rel(q),"面状 IoU，稳健"],["Gemini / Sol",`−${rel(g)} / −${rel(s)}`,"面状 IoU，不稳健",true],["线状题",`0 / ${ms.length}`,"模型显著"]]);
   const rows=ms.map(m=>{const t=A(m);return {label:m,color:col(m),v:t.diff,lo:t.ci_cluster[0],hi:t.ci_cluster[1],hollow:!robust(t),tip:`MWU p ${pv(t.p_mwu)}，地图置换 p ${pv(t.p_perm_map)}`}});
   const rowsL=ms.map(m=>{const t=L(m);return {label:m,color:col(m),v:t.diff,lo:t.ci_cluster[0],hi:t.ci_cluster[1],hollow:!robust(t),tip:`MWU p ${pv(t.p_mwu)}，地图置换 p ${pv(t.p_perm_map)}`}});
-  h+=figs([fig("面状题：IoU 差（不直达 − 直达）","误差线 = 按地图聚类的 95% CI；实心 = 按地图检验仍显著",forest(rows,{min:-0.25,max:0.1,zero:true,fmt:dfmt,ticks:7}))]);
+  h+=figs([fig("面状题：IoU 差（不直达 − 直达）","实心 = 稳健显著",forest(rows,{min:-0.25,max:0.1,zero:true,fmt:dfmt,ticks:7}))]);
   h+=acc([
     ["要注意什么","4 条",caveats([
       `不能说闭源“完全不受影响”：Gemini、Sol 面状也低约 0.08，MWU p = ${pv(g.p_mwu)} / ${pv(s.p_mwu)}；只是按地图置换后不显著，Sol 的地图聚类 CI 上界也只有 ${sgn(s.ci_cluster[1])}。`,
@@ -428,8 +427,8 @@ function c4(){
   const t=P("Qwen3.5-27B thinking − Qwen3.5-27B"),E=D.evidence,c=E.thinking_cost,g=E.gemini_default99;
   const a=S("Qwen3.5-27B"),b=S("Qwen3.5-27B thinking");
   let h=head(4,"thinking 面状无效，线状略好","mid",`同一个 Qwen3.5-27B，开 thinking（上限 ${c.budget} token）后面状完全不变，线状 F1 和距离有小而显著的改善，但每题耗时约 4 倍。`);
-  h+=stats([["面状 IoU 差",sgn(t.area_iou.diff),"p = "+pv(t.area_iou.p_perm)],["线状 F1@τ 差",sgn(t.line_F1.diff),"p = "+pv(t.line_F1.p_perm)],["线状平均距离中位数",`${dpct(a.line.mean_dist_pct.median)} → ${dpct(b.line.mean_dist_pct.median)}`,"Wilcoxon p = "+pv(t.line_mean_dist.p_wilcoxon)],["每题耗时",`${c.sec_nothink} → ${c.sec_think} s`,`${c.capped}/260 题写满上限`,true]]);
-  h+=figs([fig("Qwen3.5-27B：thinking − 非 thinking","配对差；0 右边 = thinking 更好",forest([diffRow("面状 IoU",t.area_iou,"#2563eb"),diffRow("线状 F1@τ",t.line_F1,"#0891b2"),diffRow("线状缓冲 IoU（参考）",t.line_iou,"#0891b2",{muted:true})],{min:-0.05,max:0.2,zero:true,fmt:dfmt,ticks:5}))]);
+  h+=stats([["面状 IoU",sgn(t.area_iou.diff),"p = "+pv(t.area_iou.p_perm)],["线状 F1",sgn(t.line_F1.diff),"p = "+pv(t.line_F1.p_perm)],["耗时","×"+Math.round(c.sec_think/c.sec_nothink),"",true]]);
+  h+=figs([fig("Qwen3.5-27B：thinking − 非 thinking","",forest([diffRow("面状 IoU",t.area_iou,"#2563eb"),diffRow("线状 F1@τ",t.line_F1,"#0891b2"),diffRow("线状缓冲 IoU（参考）",t.line_iou,"#0891b2",{muted:true})],{min:-0.05,max:0.2,zero:true,fmt:dfmt,ticks:5}))]);
   h+=acc([
     ["要注意什么","3 条",caveats([
       `只测了一个开源模型、一个预算。不限预算时试跑 10 题有 6 题写满 16k 没有答案，所以没有测更大的预算。`,
@@ -446,8 +445,8 @@ function c4(){
 function c5(){
   const L=D.lang_ablation,T=L.tables.in260_23,F=L.tables.in260_fr,gf=F.find(r=>r.model==="Gemini");
   let h=head(5,"没有稳定的语言效应","weak",`23 道法、德文题把原文换成英译后，四个模型的 IoU 差都包含 0。题太少，只能排除较大的语言效应。`);
-  h+=stats([["差的 CI 包含 0 的模型","4 / 4","原文 − 英译"],["最大的差（Gemini）",sgn(T[0].diff),"p = "+pv(T[0].p)+"，英译略好"],["题数","23","法 16 + 德 7，来自 15 段原文",true]]);
-  h+=figs([fig("IoU 差（原文 − 英译）","负数 = 英译更好",forest(T.map(r=>({label:r.model,color:col(r.model),v:r.diff,lo:r.ci[0],hi:r.ci[1],hollow:true,tip:"Wilcoxon p "+pv(r.p)})),{min:-0.2,max:0.15,zero:true,fmt:dfmt,ticks:7,lw:120}))]);
+  h+=stats([["CI 含 0","4 / 4","模型"],["题数","23","",true]]);
+  h+=figs([fig("IoU 差（原文 − 英译）","",forest(T.map(r=>({label:r.model,color:col(r.model),v:r.diff,lo:r.ci[0],hi:r.ci[1],hollow:true,tip:"Wilcoxon p "+pv(r.p)})),{min:-0.2,max:0.15,zero:true,fmt:dfmt,ticks:7,lw:120}))]);
   h+=acc([
     ["要注意什么","4 条",caveats([
       `英译是机器翻译，没有人工核对；Sol、Claude 的原文条件复用主表回复，不是严格配对。`,
@@ -465,13 +464,13 @@ function c5(){
 function c6(){
   const E=D.evidence,cx=E.gemma_context,pt=E.patch,q4=P("Qwen4-35B-A3B − Gemma"),q35=P("Qwen3.5-35B-A3B − Gemma");
   let h=head(6,"Gemma 失败不在激活参数或上下文，加 patch 反而更差","mid",`激活更少的 MoE 模型都比 Gemma 好得多，prompt 也远小于上下文；给它放大的局部后反而显著变差，说明问题不是“看不清细节”。`);
-  h+=stats([["Gemma 面状 IoU",num(S("Gemma").area.iou.mean),"Gemma 4 26B-A4B，激活约 4B"],["Qwen4-35B-A3B 面状 IoU",num(S("Qwen4-35B-A3B").area.iou.mean),"激活约 3B；配对 "+sgn(q4.area_iou.diff)+"，p < 0.001"],["prompt / 上下文",`${(cx.pt_max/1000).toFixed(1)}k / ${Math.round(cx.ctx/1024)}k`,"每题最长 prompt token"],["加 patch 后面状 IoU",sgn(pt.pairs[0].area[0]),"p "+pt.pairs[0].area_p+"；oracle 也不涨",true]]);
-  h+=`<h3>逐条排除</h3>`+tbl("可能的原因和检验结果",["可能的原因","怎么检验","结果","判断"],[
-    ["激活参数太少",{h:"和激活更少（约 3B）的 Qwen4-35B-A3B、Qwen3.5-35B-A3B 比",cls:"l"},{h:`${num(S("Qwen4-35B-A3B").area.iou.mean)} / ${num(S("Qwen3.5-35B-A3B").area.iou.mean)} 对 ${num(S("Gemma").area.iou.mean)}，p < 0.001`,cls:"l"},`<span class="vt no">不是</span>`],
-    ["上下文溢出",{h:"每题实际 prompt 长度和截断",cls:"l"},{h:`${cx.pt_min}–${cx.pt_max} token，上下文 ${cx.ctx.toLocaleString()}；写满 ${cx.finish_length}/260`,cls:"l"},`<span class="vt no">不是</span>`],
-    ["x / y 顺序反了",{h:"把每个坐标对调后重新评分",cls:"l"},{h:`已修正，主表就是修正后的 ${num(S("Gemma").area.iou.mean)}`,cls:"l"},`<span class="vt part">已修正，仍很低</span>`],
-    ["看不清图上的字",{h:"加原分辨率 patch；只给含金标的 patch",cls:"l"},{h:"两种都显著更差，两者之间没有差别",cls:"l"},`<span class="vt no">不是</span>`],
-    ["多图坐标系混乱",{h:"同一回答按 patch 坐标重新解读",cls:"l"},{h:"线状恢复到基线，面状不恢复",cls:"l"},`<span class="vt part">只解释一部分</span>`]]);
+  h+=stats([["Gemma","0.059","面状 IoU"],["Qwen4-35B-A3B",num(S("Qwen4-35B-A3B").area.iou.mean),"激活参数更少"],["加 patch",sgn(pt.pairs[0].area[0]),"面状 IoU",true]]);
+  h+=tbl("逐条排除",["原因","结果","判断"],[
+    ["激活参数太少","Qwen4-35B-A3B（激活更少）"+num(S("Qwen4-35B-A3B").area.iou.mean),`<span class="vt no">不是</span>`],
+    ["上下文溢出",`≤ ${(cx.pt_max/1000).toFixed(1)}k / ${Math.round(cx.ctx/1024)}k token`,`<span class="vt no">不是</span>`],
+    ["看不清细节","加 patch 更差",`<span class="vt no">不是</span>`],
+    ["x / y 顺序","已修正，仍 "+num(S("Gemma").area.iou.mean),`<span class="vt part">已修正</span>`],
+    ["多图坐标混乱","只解释线状",`<span class="vt part">部分</span>`]]);
   const rA=pt.rows.map((r,i)=>({label:r.label,color:"#be185d",v:r.area[0],lo:r.area[1],hi:r.area[2],hollow:i>0}));
   const rL=pt.rows.map((r,i)=>({label:r.label,color:"#be185d",v:r.line[0],lo:r.line[1],hi:r.line[2],hollow:i>0}));
   h+=acc([
@@ -481,7 +480,7 @@ function c6(){
       `patch 实验只跑了 Gemma，Qwen4-35B-A3B 的对照还没跑，所以还不能说“patch 让开源模型变差”。`,
       `坐标要求只写在提示词里，没有约束解码。`])],
     ["patch 实验","三种输入的结果和配对检验",
-      figs([fig("Gemma：面状 IoU","实心 = 主表整图；空心 = 加 patch",forest(rA,{max:0.1,ticks:5,lw:190})),fig("Gemma：线状 F1@τ","",forest(rL,{max:0.12,ticks:6,lw:190}))])+
+      figs([fig("Gemma：面状 IoU","空心 = 加 patch",forest(rA,{max:0.1,ticks:5,lw:190})),fig("Gemma：线状 F1@τ","",forest(rL,{max:0.12,ticks:6,lw:190}))])+
       tbl("配对比较（同 260 题）",["比较","面状 IoU 差","线状 F1@τ 差"],pt.pairs.map(r=>[r.k,`${sgn(r.area[0])}<span class="ci">${r.area[1]!=null?`[${sgn(r.area[1])}, ${sgn(r.area[2])}]，`:""}${pcell(r.area_p)}</span>`,`${sgn(r.line[0])}<span class="ci">${r.line[1]!=null?`[${sgn(r.line[1])}, ${sgn(r.line[2])}]，`:""}${pcell(r.line_p)}</span>`]))+
       `<p class="sub">C0 = 主表整图。C1 = 原图 + 2×2 网格 patch（每块覆盖宽高 55%，原分辨率），坐标一律相对原图。C2 = 只给与金标外接框相交的块。${esc(pt.v1_note)}</p>`+
       src(`<code>${esc(pt.src)}</code>；prompt 长度 <code>${esc(cx.src)}</code>；35B-A3B 对 Gemma 的配对由本页新算`)]]);
@@ -522,6 +521,7 @@ function groupsInit(){
   drawChart();window.addEventListener("resize",()=>{clearTimeout(window._rt);window._rt=setTimeout(drawChart,150)});
 }
 function drawChart(){
+  if(!$("#chart").clientWidth)return; /* hidden inside a closed details: draw when opened */
   const grp=D.groups[G.group],order=grp.order,[label,fmt,fixedMax]=METRICS[G.sub][G.metric];
   const W=Math.max(320,$("#chart").clientWidth||900),H=340,ml=56,mr=10,mt=16,mb=58;
   const cells=[];let vmax=0;
@@ -538,7 +538,7 @@ function drawChart(){
     s+=`<text x="${ml+gi*gw+gw/2}" y="${H-mb+18}" text-anchor="middle" font-size="12.5" fill="#253330">${esc(v)}</text><text x="${ml+gi*gw+gw/2}" y="${H-mb+34}" text-anchor="middle" font-size="11" fill="#6b7872">n = ${cs[0]?cs[0].n:0}</text>`;
     cs.forEach(c=>{const x=x0+c.i*bw;if(c.val==null){s+=`<text x="${x+bw/2}" y="${y(0)-4}" text-anchor="middle" font-size="10" fill="#9aa49f">—</text>`;return}
       const tip=`${c.m} · ${v}：${fmt(c.val)}${c.cc?` [${fmt(c.cc[0])}, ${fmt(c.cc[1])}]`:""}，n = ${c.n}，无预测 ${c.np}`;
-      s+=`<g><title>${esc(tip)}</title><rect x="${x+2}" y="${y(c.val)}" width="${bw-4}" height="${Math.max(0,y(0)-y(c.val))}" rx="2" fill="${COLORS[c.i]}" opacity=".85"/>`;
+      s+=`<g><title>${esc(tip)}</title><rect x="${x+2}" y="${y(c.val)}" width="${Math.max(1,bw-4)}" height="${Math.max(0,y(0)-y(c.val))}" rx="2" fill="${COLORS[c.i]}" opacity=".85"/>`;
       if(c.cc){const xm=x+bw/2;s+=`<line x1="${xm}" x2="${xm}" y1="${y(c.cc[0])}" y2="${y(c.cc[1])}" stroke="#253330" stroke-width="1.2"/>`}
       s+="</g>"})});
   s+=`<line x1="${ml}" x2="${W-mr}" y1="${y(0)}" y2="${y(0)}" stroke="#9aa49f"/><text x="12" y="${mt+ph/2}" font-size="11.5" fill="#3d4a45" transform="rotate(-90 12 ${mt+ph/2})" text-anchor="middle">${esc(label)}</text></svg>`;
