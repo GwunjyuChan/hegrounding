@@ -1,0 +1,562 @@
+{
+ "area": {
+  "Gemini": {
+   "ok": 80,
+   "too_large": 41,
+   "too_small": 12,
+   "misaligned": 33,
+   "label": 12,
+   "near_miss": 4,
+   "wrong_place": 0,
+   "no_output": 3
+  },
+  "Sol": {
+   "ok": 72,
+   "too_large": 19,
+   "too_small": 35,
+   "misaligned": 36,
+   "label": 7,
+   "near_miss": 8,
+   "wrong_place": 4,
+   "no_output": 4
+  },
+  "Claude": {
+   "ok": 66,
+   "too_large": 38,
+   "too_small": 7,
+   "misaligned": 47,
+   "label": 10,
+   "near_miss": 13,
+   "wrong_place": 1,
+   "no_output": 3
+  },
+  "Qwen3.5-27B": {
+   "ok": 25,
+   "too_large": 42,
+   "too_small": 2,
+   "misaligned": 43,
+   "label": 8,
+   "near_miss": 20,
+   "wrong_place": 40,
+   "no_output": 5
+  },
+  "Gemma": {
+   "ok": 4,
+   "too_large": 7,
+   "too_small": 6,
+   "misaligned": 28,
+   "label": 7,
+   "near_miss": 34,
+   "wrong_place": 78,
+   "no_output": 21
+  },
+  "Qwen3.5-27B thinking": {
+   "ok": 22,
+   "too_large": 21,
+   "too_small": 8,
+   "misaligned": 51,
+   "label": 14,
+   "near_miss": 39,
+   "wrong_place": 28,
+   "no_output": 2
+  },
+  "Qwen3.8-27B": {
+   "ok": 28,
+   "too_large": 16,
+   "too_small": 23,
+   "misaligned": 30,
+   "label": 16,
+   "near_miss": 23,
+   "wrong_place": 36,
+   "no_output": 13
+  },
+  "Qwen3.5-9B": {
+   "ok": 3,
+   "too_large": 28,
+   "too_small": 0,
+   "misaligned": 16,
+   "label": 2,
+   "near_miss": 19,
+   "wrong_place": 35,
+   "no_output": 82
+  },
+  "Qwen3.5-2B": {
+   "ok": 3,
+   "too_large": 14,
+   "too_small": 2,
+   "misaligned": 4,
+   "label": 4,
+   "near_miss": 21,
+   "wrong_place": 56,
+   "no_output": 81
+  },
+  "OCR 基线": {
+   "ok": 2,
+   "too_large": 0,
+   "too_small": 7,
+   "misaligned": 1,
+   "label": 45,
+   "near_miss": 0,
+   "wrong_place": 95,
+   "no_output": 35
+  }
+ },
+ "line": {
+  "Gemini": {
+   "ok": 64,
+   "too_short": 0,
+   "too_long": 1,
+   "offset": 6,
+   "drew_box": 4,
+   "wrong_place": 0,
+   "no_output": 0
+  },
+  "Sol": {
+   "ok": 63,
+   "too_short": 1,
+   "too_long": 1,
+   "offset": 6,
+   "drew_box": 4,
+   "wrong_place": 0,
+   "no_output": 0
+  },
+  "Claude": {
+   "ok": 56,
+   "too_short": 1,
+   "too_long": 2,
+   "offset": 8,
+   "drew_box": 7,
+   "wrong_place": 1,
+   "no_output": 0
+  },
+  "Qwen3.5-27B": {
+   "ok": 15,
+   "too_short": 1,
+   "too_long": 1,
+   "offset": 12,
+   "drew_box": 17,
+   "wrong_place": 29,
+   "no_output": 0
+  },
+  "Gemma": {
+   "ok": 3,
+   "too_short": 0,
+   "too_long": 0,
+   "offset": 3,
+   "drew_box": 27,
+   "wrong_place": 41,
+   "no_output": 1
+  },
+  "Qwen3.5-27B thinking": {
+   "ok": 24,
+   "too_short": 1,
+   "too_long": 0,
+   "offset": 15,
+   "drew_box": 19,
+   "wrong_place": 15,
+   "no_output": 1
+  },
+  "Qwen3.8-27B": {
+   "ok": 27,
+   "too_short": 3,
+   "too_long": 2,
+   "offset": 14,
+   "drew_box": 6,
+   "wrong_place": 23,
+   "no_output": 0
+  },
+  "Qwen3.5-9B": {
+   "ok": 4,
+   "too_short": 2,
+   "too_long": 0,
+   "offset": 9,
+   "drew_box": 8,
+   "wrong_place": 28,
+   "no_output": 24
+  },
+  "Qwen3.5-2B": {
+   "ok": 3,
+   "too_short": 0,
+   "too_long": 0,
+   "offset": 3,
+   "drew_box": 4,
+   "wrong_place": 61,
+   "no_output": 4
+  },
+  "OCR 基线": {
+   "ok": 1,
+   "too_short": 0,
+   "too_long": 0,
+   "offset": 0,
+   "drew_box": 59,
+   "wrong_place": 0,
+   "no_output": 15
+  }
+ },
+ "by_level": {
+  "area": {
+   "Gemini": {
+    "1": {
+     "n": 94,
+     "location": 1,
+     "extent": 45,
+     "ok": 47
+    },
+    "2": {
+     "n": 40,
+     "location": 2,
+     "extent": 25,
+     "ok": 12
+    },
+    "3": {
+     "n": 51,
+     "location": 1,
+     "extent": 28,
+     "ok": 21
+    }
+   },
+   "Sol": {
+    "1": {
+     "n": 94,
+     "location": 7,
+     "extent": 41,
+     "ok": 44
+    },
+    "2": {
+     "n": 40,
+     "location": 3,
+     "extent": 22,
+     "ok": 14
+    },
+    "3": {
+     "n": 51,
+     "location": 2,
+     "extent": 34,
+     "ok": 14
+    }
+   },
+   "Claude": {
+    "1": {
+     "n": 94,
+     "location": 6,
+     "extent": 48,
+     "ok": 38
+    },
+    "2": {
+     "n": 40,
+     "location": 2,
+     "extent": 26,
+     "ok": 12
+    },
+    "3": {
+     "n": 51,
+     "location": 6,
+     "extent": 28,
+     "ok": 16
+    }
+   },
+   "Qwen3.5-27B": {
+    "1": {
+     "n": 94,
+     "location": 25,
+     "extent": 49,
+     "ok": 19
+    },
+    "2": {
+     "n": 40,
+     "location": 19,
+     "extent": 18,
+     "ok": 2
+    },
+    "3": {
+     "n": 51,
+     "location": 16,
+     "extent": 28,
+     "ok": 4
+    }
+   },
+   "Gemma": {
+    "1": {
+     "n": 94,
+     "location": 57,
+     "extent": 25,
+     "ok": 2
+    },
+    "2": {
+     "n": 40,
+     "location": 24,
+     "extent": 10,
+     "ok": 0
+    },
+    "3": {
+     "n": 51,
+     "location": 31,
+     "extent": 13,
+     "ok": 2
+    }
+   }
+  },
+  "line": {
+   "Gemini": {
+    "1": {
+     "n": 39,
+     "location": 0,
+     "extent": 4,
+     "ok": 32
+    },
+    "2": {
+     "n": 11,
+     "location": 0,
+     "extent": 1,
+     "ok": 10
+    },
+    "3": {
+     "n": 25,
+     "location": 0,
+     "extent": 2,
+     "ok": 22
+    }
+   },
+   "Sol": {
+    "1": {
+     "n": 39,
+     "location": 0,
+     "extent": 4,
+     "ok": 32
+    },
+    "2": {
+     "n": 11,
+     "location": 0,
+     "extent": 2,
+     "ok": 9
+    },
+    "3": {
+     "n": 25,
+     "location": 0,
+     "extent": 2,
+     "ok": 22
+    }
+   },
+   "Claude": {
+    "1": {
+     "n": 39,
+     "location": 1,
+     "extent": 5,
+     "ok": 27
+    },
+    "2": {
+     "n": 11,
+     "location": 0,
+     "extent": 2,
+     "ok": 9
+    },
+    "3": {
+     "n": 25,
+     "location": 0,
+     "extent": 4,
+     "ok": 20
+    }
+   },
+   "Qwen3.5-27B": {
+    "1": {
+     "n": 39,
+     "location": 12,
+     "extent": 5,
+     "ok": 9
+    },
+    "2": {
+     "n": 11,
+     "location": 5,
+     "extent": 2,
+     "ok": 3
+    },
+    "3": {
+     "n": 25,
+     "location": 12,
+     "extent": 7,
+     "ok": 3
+    }
+   },
+   "Gemma": {
+    "1": {
+     "n": 39,
+     "location": 16,
+     "extent": 2,
+     "ok": 2
+    },
+    "2": {
+     "n": 11,
+     "location": 7,
+     "extent": 1,
+     "ok": 0
+    },
+    "3": {
+     "n": 25,
+     "location": 18,
+     "extent": 0,
+     "ok": 1
+    }
+   }
+  }
+ },
+ "all_fail": {
+  "area": {
+   "all5": [
+    "MF0006",
+    "MF0008",
+    "MF0013",
+    "MF0016",
+    "MF0021",
+    "MF0022",
+    "MF0023",
+    "MF0026",
+    "MF0033",
+    "MF0034",
+    "MF0035",
+    "MF0041",
+    "MF0046",
+    "MF0047",
+    "MF0075",
+    "MF0077",
+    "MF0078",
+    "MF0081",
+    "MF0083",
+    "MF0101",
+    "MF0117",
+    "MF0121",
+    "MF0135",
+    "MF0138",
+    "NC-SF-007",
+    "NC-SF-008",
+    "NC-SF-010",
+    "NC-SF-011",
+    "NC-SF-012",
+    "NC-WW1-014",
+    "NC-WW1-021",
+    "NC-WW1-034",
+    "NC-WW1-046",
+    "NC-WW1-049",
+    "NC2-DS-002",
+    "NC2-DS-006",
+    "NC2-DS-009",
+    "NC2-DS-023",
+    "NC2-DS-027",
+    "NC2-DS-030",
+    "NC2-DS-033",
+    "NC2-DS-034",
+    "NC2-DS-042",
+    "NC2-DS-044",
+    "NC2-DS-045",
+    "NC2-DS-047",
+    "NC2-DS-048",
+    "NC2-DS-049",
+    "NC2-DS-052",
+    "NC2-PH-002",
+    "NC2-PH-011",
+    "NC2-PH-028",
+    "NC2-PH-035",
+    "NC2-PH-037",
+    "NC2-PH-038",
+    "NC2-PH-045",
+    "NC2-SP-003",
+    "NC2-SP-004",
+    "NC2-SP-005",
+    "NC2-SP-017",
+    "NC2-SP-019",
+    "NC2-SP-023",
+    "NC2-SP-028",
+    "NC2-SP-032",
+    "NC2-SP-039",
+    "NC2-SP-047",
+    "NC2-SP-054",
+    "NC2-SP-057"
+   ],
+   "closed3": [
+    "MF0006",
+    "MF0008",
+    "MF0013",
+    "MF0016",
+    "MF0021",
+    "MF0022",
+    "MF0023",
+    "MF0026",
+    "MF0033",
+    "MF0034",
+    "MF0035",
+    "MF0041",
+    "MF0046",
+    "MF0047",
+    "MF0075",
+    "MF0077",
+    "MF0078",
+    "MF0081",
+    "MF0083",
+    "MF0101",
+    "MF0117",
+    "MF0121",
+    "MF0135",
+    "MF0136",
+    "MF0138",
+    "NC-SF-007",
+    "NC-SF-008",
+    "NC-SF-010",
+    "NC-SF-011",
+    "NC-SF-012",
+    "NC-WW1-014",
+    "NC-WW1-021",
+    "NC-WW1-034",
+    "NC-WW1-046",
+    "NC-WW1-049",
+    "NC2-DS-002",
+    "NC2-DS-006",
+    "NC2-DS-009",
+    "NC2-DS-013",
+    "NC2-DS-023",
+    "NC2-DS-027",
+    "NC2-DS-030",
+    "NC2-DS-033",
+    "NC2-DS-034",
+    "NC2-DS-042",
+    "NC2-DS-044",
+    "NC2-DS-045",
+    "NC2-DS-047",
+    "NC2-DS-048",
+    "NC2-DS-049",
+    "NC2-DS-052",
+    "NC2-PH-002",
+    "NC2-PH-011",
+    "NC2-PH-028",
+    "NC2-PH-035",
+    "NC2-PH-037",
+    "NC2-PH-038",
+    "NC2-PH-045",
+    "NC2-SP-003",
+    "NC2-SP-004",
+    "NC2-SP-005",
+    "NC2-SP-017",
+    "NC2-SP-019",
+    "NC2-SP-023",
+    "NC2-SP-028",
+    "NC2-SP-032",
+    "NC2-SP-039",
+    "NC2-SP-047",
+    "NC2-SP-054",
+    "NC2-SP-057"
+   ]
+  },
+  "line": {
+   "all5": [
+    "MF0054",
+    "MF0131",
+    "NC2-PH-007",
+    "NC2-PH-014"
+   ],
+   "closed3": [
+    "MF0054",
+    "MF0131",
+    "NC2-PH-007",
+    "NC2-PH-014"
+   ]
+  }
+ }
+}

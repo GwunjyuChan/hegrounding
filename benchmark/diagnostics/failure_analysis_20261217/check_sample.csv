@@ -1,0 +1,33 @@
+n,model,event_id,gold_type,level,auto_tag,manual_ok,note,tag_after_fix
+0,Gemini,NC2-DS-013,area,3,too_large,y,,too_large
+1,Gemma,NC2-DS-027,area,3,too_large,y,,too_large
+2,Claude,NC2-DS-013,area,3,too_large,y,,too_large
+3,Qwen3.5-27B,MF0041,area,3,too_large,partly,offset and too large,too_large
+4,Gemini,NC2-PH-038,area,2,too_small,y,,too_small
+5,Sol,NC-WW1-020,area,1,too_small,n,boxed the label inside a larger gold area (label rule needs an OCR hit),too_small
+6,Sol,NC2-DS-030,area,1,too_small,y,"boxed the symbol, gold drawn wider",too_small
+7,Sol,MF0025,area,3,too_small,y,,too_small
+8,Gemini,MF0127,area,3,misaligned,y,,misaligned
+9,Claude,NC-WW1-017,area,1,misaligned,partly,label + symbol,misaligned
+10,Gemini,MF0136,area,1,misaligned,y,,misaligned
+11,Gemini,NC2-DS-002,area,2,misaligned,y,,misaligned
+12,Sol,NC2-DS-032,area,1,label,n,"gold itself includes the label -> rule fixed (label now needs precision < 0.5), retagged too_small",too_small
+13,Gemma,NC-WW1-034,area,3,label,y,,misaligned
+14,Sol,NC2-SP-057,area,1,label,y,,label
+15,Sol,NC2-DS-042,area,1,label,y,,label
+16,Claude,MF0033,area,1,label,y,,label
+17,Claude,MF0104,area,1,label,partly,label plus overlap,misaligned
+18,Qwen3.5-27B,NC-WW1-048,area,1,near_miss,y,boxed another named place (la Lairesse),near_miss
+19,Gemma,NC2-DS-016,area,1,near_miss,y,,near_miss
+20,Qwen3.5-27B,MF0081,area,3,near_miss,y,,near_miss
+21,Claude,MF0121,area,1,near_miss,y,,near_miss
+22,Gemma,NC2-SP-041,area,3,wrong_place,y,,wrong_place
+23,Gemma,MF0050,line,3,wrong_place,y,,wrong_place
+24,Gemma,MF0117,area,2,wrong_place,y,,wrong_place
+25,Sol,MF0054,line,1,wrong_place,y,drew a box on a line item,drew_box
+26,Claude,NC2-PH-007,line,1,too_short,partly,"box on a line item -> rule fixed, retagged drew_box",drew_box
+27,Gemma,NC2-SP-021,line,1,too_long,partly,"box on a line item -> rule fixed, retagged drew_box",drew_box
+28,Sol,NC2-SP-048,line,1,too_long,y,,too_long
+29,Sol,NC2-PH-021,line,1,offset,y,,offset
+30,Sol,NC2-PH-014,line,1,offset,n,"a crossing street, not a shifted copy",offset
+31,Claude,NC2-SP-007,line,1,offset,partly,"neighbouring parallel street, offset label renamed",offset
