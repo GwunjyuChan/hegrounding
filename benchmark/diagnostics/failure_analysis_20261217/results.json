@@ -1,18 +1,18 @@
 {
  "area": {
   "Gemini": {
-   "ok": 80,
+   "ok": 79,
    "too_large": 41,
    "too_small": 12,
-   "misaligned": 33,
+   "misaligned": 34,
    "label": 12,
    "near_miss": 4,
    "wrong_place": 0,
    "no_output": 3
   },
   "Sol": {
-   "ok": 72,
-   "too_large": 19,
+   "ok": 71,
+   "too_large": 20,
    "too_small": 35,
    "misaligned": 36,
    "label": 7,
@@ -22,9 +22,9 @@
   },
   "Claude": {
    "ok": 66,
-   "too_large": 38,
+   "too_large": 39,
    "too_small": 7,
-   "misaligned": 47,
+   "misaligned": 46,
    "label": 10,
    "near_miss": 13,
    "wrong_place": 1,
@@ -32,12 +32,12 @@
   },
   "Qwen3.5-27B": {
    "ok": 25,
-   "too_large": 42,
+   "too_large": 44,
    "too_small": 2,
-   "misaligned": 43,
+   "misaligned": 42,
    "label": 8,
    "near_miss": 20,
-   "wrong_place": 40,
+   "wrong_place": 39,
    "no_output": 5
   },
   "Gemma": {
@@ -46,8 +46,8 @@
    "too_small": 6,
    "misaligned": 28,
    "label": 7,
-   "near_miss": 34,
-   "wrong_place": 78,
+   "near_miss": 35,
+   "wrong_place": 77,
    "no_output": 21
   },
   "Qwen3.5-27B thinking": {
@@ -103,28 +103,28 @@
  },
  "line": {
   "Gemini": {
-   "ok": 64,
+   "ok": 65,
    "too_short": 0,
    "too_long": 1,
-   "offset": 6,
+   "offset": 5,
    "drew_box": 4,
    "wrong_place": 0,
    "no_output": 0
   },
   "Sol": {
    "ok": 63,
-   "too_short": 1,
+   "too_short": 2,
    "too_long": 1,
-   "offset": 6,
+   "offset": 5,
    "drew_box": 4,
    "wrong_place": 0,
    "no_output": 0
   },
   "Claude": {
-   "ok": 56,
+   "ok": 55,
    "too_short": 1,
    "too_long": 2,
-   "offset": 8,
+   "offset": 9,
    "drew_box": 7,
    "wrong_place": 1,
    "no_output": 0
@@ -205,8 +205,8 @@
     "2": {
      "n": 40,
      "location": 2,
-     "extent": 25,
-     "ok": 12
+     "extent": 26,
+     "ok": 11
     },
     "3": {
      "n": 51,
@@ -225,8 +225,8 @@
     "2": {
      "n": 40,
      "location": 3,
-     "extent": 22,
-     "ok": 14
+     "extent": 23,
+     "ok": 13
     },
     "3": {
      "n": 51,
@@ -264,8 +264,8 @@
     },
     "2": {
      "n": 40,
-     "location": 19,
-     "extent": 18,
+     "location": 18,
+     "extent": 19,
      "ok": 2
     },
     "3": {
@@ -313,8 +313,8 @@
     "3": {
      "n": 25,
      "location": 0,
-     "extent": 2,
-     "ok": 22
+     "extent": 1,
+     "ok": 23
     }
    },
    "Sol": {
@@ -353,8 +353,8 @@
     "3": {
      "n": 25,
      "location": 0,
-     "extent": 4,
-     "ok": 20
+     "extent": 5,
+     "ok": 19
     }
    },
    "Qwen3.5-27B": {
@@ -469,7 +469,8 @@
     "NC2-SP-039",
     "NC2-SP-047",
     "NC2-SP-054",
-    "NC2-SP-057"
+    "NC2-SP-057",
+    "Z0002"
    ],
    "closed3": [
     "MF0006",
@@ -541,7 +542,8 @@
     "NC2-SP-039",
     "NC2-SP-047",
     "NC2-SP-054",
-    "NC2-SP-057"
+    "NC2-SP-057",
+    "Z0002"
    ]
   },
   "line": {

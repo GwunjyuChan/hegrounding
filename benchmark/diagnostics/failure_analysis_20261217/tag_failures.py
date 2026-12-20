@@ -28,6 +28,12 @@ Line items (gold polyline, 75), from item_metrics.csv (tau = map line rule):
   Manual check (check_sample.csv) showed "offset" is mostly a neighbouring parallel or crossing street /
   road, not a shifted copy of the right one.
 
+Update 2026-12-20: the five main models use the 12-17 main table (final260_main_20261217: Z0002/Z0009/Z0010
+re-run on the Becker Croquis map with Lukaka's new gold, gold/line rules from z_croquis_rerun_20261217, line
+metrics from by_type_20261217). Supplementary models were not re-run on those 3 items and keep the old map, old gold
+and their old tags. The Croquis map had no OCR cache, so it was OCRed with the same vision_ocr binary into
+ocr_cache_extra/ (the frozen ocr_baseline cache is untouched).
+
 Usage (repo root):  .venv/bin/python benchmark/diagnostics/failure_analysis_20261217/tag_failures.py
 """
 import csv
@@ -51,17 +57,23 @@ spec = importlib.util.spec_from_file_location("bt", ROOT / "benchmark/diagnostic
 src = (ROOT / "benchmark/diagnostics/by_type_20261209/compute.py").read_text()
 ns = {}
 exec(src[src.index("MAIN = {"):src.index("ALL = {")], ns)
-MAIN, SUPP = ns["MAIN"], ns["SUPP"]
+MAIN, SUPP = {k: v.replace("final260_main_20261208", "final260_main_20261217") for k, v in ns["MAIN"].items()}, ns["SUPP"]
 SUPP = {k: v for k, v in SUPP.items() if k not in ("OCR oracle",)}
 ALL = {**MAIN, **SUPP}
 
 jl = lambda p: [json.loads(l) for l in open(p, encoding="utf-8") if l.strip()]
 items = {r["event_id"]: r for r in csv.DictReader(open(ROOT / "benchmark/diagnostics/dataset_analysis_20261124/items_260.csv", encoding="utf-8"))}
 ids = sorted(items)
-gold = {g["event_id"]: g for g in jl(PKG / "gold/gold_polygon.jsonl")}
+GOLD = {"old": {g["event_id"]: g for g in jl(PKG / "gold/gold_polygon.jsonl")},
+        "new": {g["event_id"]: g for g in jl(PKG / "z_croquis_rerun_20261217/gold_polygon_20261217.jsonl")}}
+TASKS = {"old": ({t["event_id"]: t for t in jl(PKG / "tasks.jsonl")}, PKG),
+         "new": ({t["event_id"]: t for t in jl(PKG / "final260_main_20261217/tasks.jsonl")}, PKG / "final260_main_20261217")}
+gold = GOLD["old"]
 tasks = {t["event_id"]: t for t in jl(PKG / "tasks.jsonl")}
 metrics = {}
 for r in csv.DictReader(open(ROOT / "benchmark/diagnostics/by_type_20261209/item_metrics.csv", encoding="utf-8")):
+    if r["model"] not in MAIN: metrics[(r["model"], r["event_id"])] = r
+for r in csv.DictReader(open(ROOT / "benchmark/diagnostics/by_type_20261217/item_metrics.csv", encoding="utf-8")):
     metrics[(r["model"], r["event_id"])] = r
 
 _ocr, _ocrt = {}, {}
@@ -81,7 +93,8 @@ def named_in_pred(eid, pb):
     """OCR words inside the predicted box that match a place name from the question or passage."""
     stem = Path(tasks[eid]["image"]).stem
     if stem not in _ocrt:
-        o = json.load(open(PKG / f"ocr_baseline_20261203/ocr_cache/{stem}.json"))
+        f = PKG / f"ocr_baseline_20261203/ocr_cache/{stem}.json"
+        o = json.load(open(f if f.exists() else HERE / f"ocr_cache_extra/{stem}.json"))
         _ocrt[stem] = [(ob["bbox"], norm(ob["text"])) for ob in o["observations"]]
     ml = _ml.get(eid, {})
     cands = list(dict.fromkeys((ml.get("question_candidates") or []) + (ml.get("passage_candidates") or [])))
@@ -95,7 +108,8 @@ def named_in_pred(eid, pb):
 def ocr_boxes(eid):
     stem = Path(tasks[eid]["image"]).stem
     if stem not in _ocr:
-        o = json.load(open(PKG / f"ocr_baseline_20261203/ocr_cache/{stem}.json"))
+        f = PKG / f"ocr_baseline_20261203/ocr_cache/{stem}.json"
+        o = json.load(open(f if f.exists() else HERE / f"ocr_cache_extra/{stem}.json"))
         _ocr[stem] = [ob["bbox"] for ob in o["observations"]]
     return _ocr[stem]
 
@@ -156,6 +170,8 @@ def tag_line(model, eid):
 
 rows = []
 for model, stem in ALL.items():
+    ver = "new" if model in MAIN else "old"
+    gold = GOLD[ver]; tasks = TASKS[ver][0]
     sev = {e["event_id"]: e for e in json.load(open(PKG / f"{stem}.score_polygon.json"))["events"]}
     pred = {p["event_id"]: p for p in json.load(open(PKG / f"{stem}.pred.json"))["predictions"]}
     for eid in ids:

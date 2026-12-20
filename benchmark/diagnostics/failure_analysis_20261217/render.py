@@ -17,10 +17,13 @@ PKG = ROOT / "benchmark/exports/eval_v2_20261119"
 ns = {}
 src = (ROOT / "benchmark/diagnostics/by_type_20261209/compute.py").read_text()
 exec(src[src.index("MAIN = {"):src.index("ALL = {")], ns)
-ALL = {**ns["MAIN"], **ns["SUPP"]}
+MAIN_NEW = {k: v.replace("final260_main_20261208", "final260_main_20261217") for k, v in ns["MAIN"].items()}
+ALL = {**ns["SUPP"], **MAIN_NEW}
 jl = lambda p: [json.loads(l) for l in open(p, encoding="utf-8") if l.strip()]
-gold = {g["event_id"]: g for g in jl(PKG / "gold/gold_polygon.jsonl")}
-tasks = {t["event_id"]: t for t in jl(PKG / "tasks.jsonl")}
+GOLD = {"old": {g["event_id"]: g for g in jl(PKG / "gold/gold_polygon.jsonl")},
+        "new": {g["event_id"]: g for g in jl(PKG / "z_croquis_rerun_20261217/gold_polygon_20261217.jsonl")}}
+TASKS = {"old": ({t["event_id"]: t for t in jl(PKG / "tasks.jsonl")}, PKG),
+         "new": ({t["event_id"]: t for t in jl(PKG / "final260_main_20261217/tasks.jsonl")}, PKG / "final260_main_20261217")}
 rows = list(csv.DictReader(open(HERE / "item_tags.csv", encoding="utf-8")))
 _pred = {}
 
@@ -32,7 +35,9 @@ def pred_geom(model, eid):
 
 
 def draw(ax, model, eid, title=None, pad=0.6):
-    g = gold[eid]; img = Image.open(PKG / tasks[eid]["image"]).convert("RGB")
+    ver = "new" if model in MAIN_NEW else "old"
+    f = TASKS[ver][1] / TASKS[ver][0][eid]["image"]
+    g = GOLD[ver][eid]; img = Image.open(f if f.exists() else PKG / TASKS[ver][0][eid]["image"]).convert("RGB")
     W, H = img.size
     gc = g["geometry"]["coordinates"]; pg = pred_geom(model, eid)
     pts = list(gc) + (list(pg["coordinates"]) if pg and pg.get("coordinates") else [])
